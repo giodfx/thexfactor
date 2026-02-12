@@ -1,0 +1,128 @@
+{
+  "lessonId": "lesson-2-2",
+  "videoTitle": "The Overload Trap",
+  "totalDuration": 164,
+  "sceneCount": 10,
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "heading": "The Overload Trap",
+      "bullets": [],
+      "narration": "Your brain has two processing channels, but both share a hard limit. Working memory holds roughly four to seven chunks of new information at once, fading within twenty seconds. Every piece of training content must pass through this bottleneck. The question is whether your design respects that limit or overwhelms it.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An Asian American male cognitive scientist in his 30s with warm skin and dark hair pulled back, wearing a navy blazer with white shirt. A translucent crystalline funnel of amber light floats before him — streams of luminous information particles pour in from all directions, but only a narrow thread of glowing teal orbs passes through the narrow neck, while excess particles dissolve and fade into soft mist above. His expression is one of focused clarity, brow slightly raised in knowing awareness. Warm open workspace with frosted glass walls and tall windows filtering golden hour light. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered commanding composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "intro",
+      "duration": 15
+    },
+    {
+      "sceneNumber": 2,
+      "heading": "Cognitive Load Theory",
+      "bullets": [
+        "Sweller published his landmark framework in 1988",
+        "Working memory capacity is fixed but allocation is not",
+        "How information is structured determines learning outcomes",
+        "Three types of load compete for the same limited resource"
+      ],
+      "narration": "In 1988, John Sweller published Cognitive Load Theory, arguing that instructional design either respects or overwhelms limited working memory. His core insight: working memory capacity is fixed, but how that capacity gets used is not. Two training modules can cover identical content yet produce vastly different outcomes based solely on how information is structured.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Caucasian female learning strategist in her 40s with warm skin and auburn hair, wearing a teal blazer over cream top. Two translucent floating architectural models hover at her side — one a chaotic tangle of misaligned glowing amber beams collapsing under its own weight, the other a graceful lattice of teal light with clean geometric harmony, both built from identical luminous components arranged differently. Her expression is analytically engaged, a slight knowing tilt of the head. Softly-lit research laboratory with warm wood surfaces and architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 3,
+      "heading": "Three Competing Loads",
+      "bullets": [
+        "Intrinsic load reflects the material's inherent complexity",
+        "Extraneous load is caused entirely by poor design choices",
+        "Germane load is the productive processing that builds understanding",
+        "All three share one fixed working memory pool"
+      ],
+      "narration": "Sweller identified three types of cognitive load. Intrinsic load comes from the material's inherent complexity. Extraneous load is caused by how material is presented, the clutter and noise of poor design. Germane load is the productive processing that builds real understanding. These three loads share one fixed pool, and that creates a critical tradeoff.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A South Asian male cognitive scientist in his 50s with warm brown skin and dark hair with silver at temples, wearing a charcoal blazer over teal shirt. Three luminous ribbons of different character spiral into a single glowing vessel — one ribbon dense and intricate like a braided cord of warm amber (intrinsic), one jagged and noisy with scattered cool gray shards (extraneous), and one smooth and flowing in radiant teal (germane) — all competing to fill the same finite translucent container. His expression is contemplative and serious, eyes tracing the convergence point. Warm analytics space with frosted glass walls, soft golden hour light spilling through tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 4,
+      "heading": "The Inverse Relationship",
+      "bullets": [],
+      "narration": "Here is the relationship that changes everything: when extraneous load goes up, germane load must go down. Most training fails not because the content is too hard, but because the design is too noisy. Every decorative image, every cluttered sidebar, every unnecessary animation steals cognitive budget from actual learning.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Middle Eastern female data scientist in her 60s with warm olive skin and dark hair pulled back, wearing a charcoal blazer over ivory blouse. Two interconnected vessels of soft light float before her like a luminous hourglass tilted on its side — noisy chaotic particles in cool gray pour into one vessel, swelling it, while warm amber light drains visibly from the other vessel, shrinking and dimming as the gray mass grows, a glowing teal thread between them showing the direct inverse connection. Her expression is grave and knowing, lips pressed with conviction. Modern research workspace with warm wood surfaces, frosted glass walls, architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Dynamic centered composition with diagonal energy. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "diagonal",
+      "duration": 14
+    },
+    {
+      "sceneNumber": 5,
+      "heading": "Overload in Practice",
+      "bullets": [
+        "Cluttered screens burn cognitive budget on navigation noise",
+        "Sidebars and stock photos steal from learning capacity",
+        "Background music competes for limited auditory processing",
+        "Redesigning the same content can free resources for understanding"
+      ],
+      "narration": "Picture a typical compliance module: the screen is packed with dense legal text, a sidebar of trivia, a stock photo, twelve navigation buttons, and background music. Every one of those elements costs working memory. Now picture the same content with one concept per screen, clear headings, and a single relevant diagram. Same material, but the freed-up capacity now goes to understanding.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A multiracial male instructional designer in his 30s with warm skin tones and curly dark hair, wearing a crisp white shirt with sleeves rolled. Two translucent floating panels shimmer side by side — the left panel is a fractured storm of overlapping amber shards, tangled glowing lines, and dense clustered orbs all fighting for space in a chaotic mass, while the right panel shows a single luminous teal form breathing in open space, clean and calm with gentle radiance. His expression is one of clear-eyed realization, eyebrows lifted with discovery. Warm design studio with soft wood furniture, frosted glass partitions, and tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 6,
+      "heading": "Cut the Noise",
+      "bullets": [
+        "Mayer's Coherence Principle targets extraneous material directly",
+        "Seductive details feel engaging but measurably hurt learning",
+        "Effect size of d equals 0.97 across controlled experiments",
+        "Clean design outperformed cluttered design for 83 percent of learners"
+      ],
+      "narration": "Richard Mayer built the evidence-based playbook. His Coherence Principle states that people learn more deeply when extraneous material is excluded. Fun anecdotes, mood-setting stock photos, atmospheric soundtracks: Mayer calls these seductive details. They feel engaging, but the median effect size is d equals 0.97. Clean design outperformed cluttered design for approximately eighty-three percent of learners.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An African American female evidence analyst in her 40s with warm dark skin and natural silver hair, wearing a navy blazer over cream top. A constellation of alluring glowing ornaments — sparkling amber baubles, swirling decorative ribbons, luminous novelty shapes — drift seductively in the air, but each one trails a thin gray tendril that visibly siphons light from a pure teal core of concentrated radiance at the center, dimming it with every attachment. Her expression is discerning and resolute, eyes narrowed with critical precision. Warm gallery-like space with soft ambient lighting and frosted glass walls. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 7,
+      "heading": "The Power of Signals",
+      "bullets": [
+        "Mayer's Signaling Principle uses cues to highlight structure",
+        "Headings, bold terms, arrows, and color coding guide attention",
+        "Meta-analysis of 103 studies confirmed retention improvement",
+        "Small design decisions produce measurable learning gains"
+      ],
+      "narration": "Even when content is relevant, learners struggle without guidance. Mayer's Signaling Principle shows that adding organizational cues, like headings, bold terms, and arrows, significantly improves learning. A meta-analysis by Schneider and colleagues across one hundred three studies and over twelve thousand participants found that signaling improved retention. These are small changes that cost almost nothing yet produce measurable gains.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Hispanic Latino male design researcher in his 50s with warm brown skin and dark hair swept back, wearing a dark blazer with cream shirt. A web of softly glowing teal threads stretches across floating translucent layers of amber light — each thread pulses at key intersection points, acting like luminous guideposts that draw the eye along branching pathways, transforming an otherwise undifferentiated field of warm light into a clearly navigable map of glowing nodes and connections. His expression is thoughtful and assured, a gentle confidence in his gaze. Warm open workspace with frosted glass walls and tall windows filtering golden hour light. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 8,
+      "heading": "Design as Architecture",
+      "bullets": [],
+      "narration": "This is what we mean when we say design is not decoration. Design is cognitive architecture. Every layout decision, every visual element, every navigation choice either adds to or subtracts from your learner's ability to process and remember content. The effect sizes are not trivial. They translate directly into whether people remember what they learned.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An Asian American female cognitive scientist in her 60s with warm skin and dark hair in a low bun, wearing a charcoal blazer over white blouse. A luminous architectural blueprint floats in the air — not a building but a structure of the mind, with translucent teal arches and amber load-bearing beams forming an elegant cognitive framework, each beam glowing brighter where it supports understanding and dimming where decorative elements hang from it like unnecessary weight. Her expression is commanding and wise, radiating quiet authority. Softly-lit research laboratory with warm wood surfaces and architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Dynamic centered composition with diagonal energy. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "diagonal",
+      "duration": 14
+    },
+    {
+      "sceneNumber": 9,
+      "heading": "Practice What We Teach",
+      "bullets": [
+        "This course uses generous white space and minimal navigation",
+        "Every visual element connects directly to the learning content",
+        "One concept per section reduces extraneous processing",
+        "You are experiencing cognitive load management right now"
+      ],
+      "narration": "Notice something: this course practices what it teaches. Generous white space, one concept per section, no decorative images, every visual element tied directly to the content. The layout minimizes extraneous load so your germane processing can focus on understanding these very principles. You have been experiencing evidence-based design this entire time.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Caucasian male training director in his 30s with warm skin and brown hair, wearing a charcoal blazer over white shirt. A single pristine teal drop of light hangs suspended in generous empty space — around its edges, faint traces of decorative clutter dissolve away like morning frost, leaving only clean open air and a soft amber glow emanating from the drop itself, the emptiness around it feeling intentional, purposeful, and alive with potential. His expression is warmly reflective, a subtle smile of recognition. Warm analytics space with frosted glass walls, soft golden hour light spilling through tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 16
+    },
+    {
+      "sceneNumber": 10,
+      "heading": "Your New Lens",
+      "bullets": [],
+      "narration": "You now have research-backed vocabulary for every design conversation. When someone asks why decorative photos should go or why headings need to be clearer, you can point to the data: d equals 0.97 for coherence, g equals 0.53 for signaling. This is not opinion. This is cognitive architecture. Use it.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A South Asian female learning strategist in her 40s with warm brown skin and dark hair in a loose braid, wearing a teal blazer over white top. A radiant lens of translucent amber light hovers before her outstretched hand — through it, a chaotic scene of scattered design elements on one side resolves into crystalline clarity on the other, every element snapping into purposeful alignment as teal and amber light refracts through the lens, casting organized patterns of warm illumination forward into the space ahead. Her expression is empowered and forward-looking, chin lifted with confident purpose. Modern research workspace with warm wood surfaces, frosted glass walls, architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered empowering composition with forward momentum. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "final",
+      "duration": 15
+    }
+  ]
+}

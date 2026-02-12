@@ -1,0 +1,194 @@
+{
+  "moduleId": "module-1",
+  "title": "Study 1: The Hidden Problem",
+  "description": "The Briefing — Setting the context for the investigation. Billions are spent on training each year, yet most of it fails to produce results. Why? The answer is hiding in plain sight.",
+  "weekNumber": 0,
+  "learningOutcomes": [
+    "Recognize the scale of the training effectiveness gap",
+    "Identify design as the primary — and overlooked — driver of training outcomes"
+  ],
+  "lessons": [
+    {
+      "lessonId": "lesson-1-1",
+      "title": "The Training Paradox",
+      "duration": 8,
+      "objectives": [
+        "Quantify the gap between training investment and training effectiveness",
+        "Identify completion rates, retention failures, and engagement deficits as symptoms of a design problem",
+        "Reframe design from 'making things look nice' to 'cognitive architecture that determines learning outcomes'"
+      ],
+      "contentBlocks": [
+        {
+          "id": "block-1-1-hero",
+          "type": "hero-banner",
+          "imagePrompt": "Syd Mead inspired futurism, industrial design illustration of a vast research laboratory interior with floor-to-ceiling glass panels, warm amber lighting filtering through translucent data displays, a single researcher standing at a holographic workstation examining floating charts and graphs that show a dramatic gap between investment (rising green line) and results (flat red line), chrome and brushed metal surfaces, atmospheric perspective, volumetric light beams, the mood is contemplative discovery, wide cinematic composition, teal and amber color palette against deep charcoal background",
+          "imageRatio": "21:9",
+          "overlayText": "Study 1: The Hidden Problem"
+        },
+        {
+          "id": "block-1-1-001",
+          "type": "text",
+          "content": "## Welcome to The Design Lab\n\nYou are about to begin a research program that will change how you think about training — not by teaching you another framework, but by showing you something hiding in plain sight inside every course your organization has ever produced.\n\nHere is the situation: organizations worldwide spend enormous sums on training. They build LMS platforms, hire instructional designers, and invest in onboarding, compliance, leadership, and skills programs. The investment is real. The results are not matching the effort.\n\nCourses launch with optimism, engagement drops within weeks, completion rates plateau, and six months later, barely anyone recalls what they learned. Most organizations blame the content, the learners, or the technology. They reorganize, switch platforms, buy different vendors. The pattern repeats.\n\nThis research program investigates a specific hypothesis: the problem is not what organizations are teaching — it is how it is designed. And the evidence, as you will discover across five studies, is overwhelming."
+        },
+        {
+          "id": "block-1-1-002",
+          "type": "callout",
+          "calloutType": "notice-this",
+          "content": "**Notice this:** You are a researcher in The Design Lab now. We will not tell you what to believe — we will show you the evidence and let the data guide your conclusions. Every claim will be sourced. Your job is to examine, question, and draw your own findings."
+        },
+        {
+          "id": "block-1-1-003",
+          "type": "text",
+          "content": "## The Scale of the Investment\n\nLet's begin where any good investigation starts: with the facts.\n\nAccording to Training Magazine's 2024 Training Industry Report, total U.S. training expenditures reached $98 billion in a single year. To put that in perspective, it exceeds the annual GDP of over 120 countries. The ATD 2025 State of the Industry Report found that organizations spent an average of $1,254 per employee on direct learning costs, while the average cost per learning hour rose 34 percent year-over-year to $165 — even as formal learning hours per employee dropped from 17.4 to 13.7.\n\nOrganizations are spending more per hour while delivering fewer hours. That combination should raise immediate questions about the return on investment. For example, the average cost per learning hour now exceeds what many organizations spend on an hour of external consulting — yet consulting engagements are scrutinized relentlessly while training spend often goes unexamined. In practice, this means organizations are paying a premium for less exposure to learning content, with no corresponding evidence that the reduced hours are more effective than the hours they replaced."
+        },
+        {
+          "id": "block-1-1-004",
+          "type": "callout",
+          "calloutType": "data-point",
+          "content": "**$98 billion** — Total U.S. training expenditures in 2024, a figure that exceeds the GDP of over 120 countries. The average organization spent **$1,254 per employee** on direct learning costs.\n\n*Sources: Training Magazine 2024 Training Industry Report (trainingmag.com/2024-training-industry-report); ATD 2025 State of the Industry Report (td.org/content/press-release/atd-research-optimism-remains-strong-for-future-of-learning-in-organizations)*"
+        },
+        {
+          "id": "block-1-1-005",
+          "type": "text",
+          "content": "## The Effectiveness Gap: Where the Money Goes to Disappear\n\nIf organizations are spending $98 billion a year, you would expect evidence that this investment is producing results. Instead, the data reveals a chasm.\n\nA Harvard Business Review article, \"Where Companies Go Wrong with Learning and Development,\" reported that only 12 percent of employees apply new skills learned in L&D programs to their jobs. For every hundred people who complete training, eighty-eight change nothing about how they work.\n\nHermann Ebbinghaus's forgetting curve research — first published in 1885 and successfully replicated by Murre and Dros in 2015 — demonstrates that people forget 50 to 70 percent of new information within 24 hours without reinforcement. Robert Brinkerhoff, professor emeritus at Western Michigan University, estimates that only 15 percent of learners make sustained behavior change after training.\n\nFifteen percent sustained behavior change from a $98 billion industry. If any other business function delivered a 15 percent success rate, it would be considered a crisis."
+        },
+        {
+          "id": "block-1-1-006",
+          "type": "callout",
+          "calloutType": "research-note",
+          "content": "**Research Note — The 12% Application Rate:** The HBR article \"Where Companies Go Wrong with Learning and Development\" (October 2019) found that only 12% of employees apply new skills from L&D programs to their jobs.\n\nFull article: https://hbr.org/2019/10/where-companies-go-wrong-with-learning-and-development"
+        },
+        {
+          "id": "block-1-1-007",
+          "type": "callout",
+          "calloutType": "data-point",
+          "content": "**The Effectiveness Gap in Numbers:**\n- **12%** of employees apply new skills from training to their jobs (HBR, 2019)\n- **15%** of learners make sustained behavior changes after training (Brinkerhoff)\n- **50–70%** of new information is forgotten within 24 hours without reinforcement (Ebbinghaus forgetting curve)\n\n*Sources: Harvard Business Review (hbr.org/2019/10/where-companies-go-wrong-with-learning-and-development); Murre & Dros, Replication and Analysis of Ebbinghaus' Forgetting Curve, PLOS ONE (journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644)*"
+        },
+        {
+          "id": "block-1-1-008",
+          "type": "text",
+          "content": "## The Three Symptoms: Completion, Retention, Engagement\n\nThree symptoms appear so consistently across industries that most L&D professionals have accepted them as normal.\n\n**Symptom 1: Low completion rates.** Conventional e-learning courses average roughly 20 percent completion. Elena Vasquez, an L&D Director at a regional healthcare system, sees this firsthand — her voluntary courses sit at 18 percent despite solid, SME-validated content. \"The content is solid,\" she says. \"But people just... stop.\"\n\n**Symptom 2: Poor retention.** Even among completers, memory decays exponentially. Without reinforcement, learners lose the majority of what they encountered within days.\n\n**Symptom 3: Disengagement.** Nearly 60 percent of employees express interest in upskilling, yet engagement during training remains low. When 40 percent cite poor user experience and boring content as obstacles, the design — not the information — becomes the obvious variable. Think about what this means in practice: organizations have a workforce that wants to learn and is actively telling leadership why the current experience is failing — yet the feedback is rarely directed to the people who design the courses. When these three symptoms are treated as inevitable rather than solvable, the cycle of underperformance becomes self-reinforcing."
+        },
+        {
+          "id": "block-1-1-009",
+          "type": "callout",
+          "calloutType": "research-note",
+          "content": "**Research Note — The Forgetting Curve Replicated:** Murre and Dros (2015) successfully replicated Ebbinghaus's 1885 forgetting curve, confirming that memory decay follows an exponential pattern with the most dramatic losses within 24 hours.\n\nFull study: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644"
+        },
+        {
+          "id": "block-1-1-010",
+          "type": "text",
+          "content": "## The Usual Suspects — and Why They Are Not the Real Answer\n\nWhen organizations notice these symptoms, they reach for familiar explanations. None hold up.\n\n**\"The content needs to be better.\"** In many organizations, the content is perfectly adequate. David Kim, a Senior Instructional Designer at a SaaS company, captures the frustration: \"The content is bulletproof. But our engagement scores never move. It's like a restaurant with incredible food but a dining room that drives people away.\"\n\n**\"Employees don't want to learn.\"** The data contradicts this. LinkedIn's 2024 Workplace Learning Report found that learners who set career goals engage 4x more with learning content. People are not resistant to learning — they are resistant to poorly designed experiences.\n\n**\"We need a new LMS.\"** Platform changes address infrastructure while leaving the design problem untouched.\n\n**\"We need to make it shorter.\"** A five-minute course can be just as poorly designed as a five-hour one. The difference is design quality, not duration."
+        },
+        {
+          "id": "block-1-1-011",
+          "type": "callout",
+          "calloutType": "research-note",
+          "content": "**Research Note — LinkedIn Learning Data:** LinkedIn's 2024 Workplace Learning Report found that 9 out of 10 executives plan to maintain or increase L&D investment, and learners who set career goals engage 4x more with learning content.\n\nReport: https://learning.linkedin.com/resources/workplace-learning-report"
+        },
+        {
+          "id": "block-1-1-012",
+          "type": "text",
+          "content": "## The Variable No One Is Examining\n\nIf content is sound, learners are willing, and technology is capable — what is left? One variable sits at the center of every training experience yet rarely receives scrutiny: **design**.\n\nNot design as in \"making things look nice.\" Design as cognitive architecture — the structure, visual hierarchy, pacing, and interactivity that determine whether a brain can process, encode, and retrieve information.\n\nSweller's Cognitive Load Theory demonstrates that design directly controls how much working memory is consumed by navigating material versus actually learning. Mayer's Cognitive Theory of Multimedia Learning identifies experimentally validated principles that determine whether combining words and visuals helps or hinders learning.\n\nDesign is not a nice-to-have. It is the mechanism through which learning either happens or fails. Cluttered layouts, walls of text, passive click-through interactions — these consume the brain's processing capacity before learning can begin. For instance, a screen dense with unstructured text forces working memory to sort, group, and prioritize information simultaneously — leaving little capacity for the actual encoding that produces lasting knowledge."
+        },
+        {
+          "id": "block-1-1-013",
+          "type": "callout",
+          "calloutType": "notice-this",
+          "content": "**Notice this:** The generous white space around this text, the clear visual hierarchy between headings and body content, the way callout boxes like this one separate different types of information — such as research notes, data points, and reflective prompts — these are not decorative choices. They are deliberate applications of the cognitive architecture principles we are discussing. The Design Lab practices what it researches."
+        },
+        {
+          "id": "block-1-1-014",
+          "type": "text",
+          "content": "## Reframing Design: From Decoration to Cognitive Architecture\n\nThe prevailing view in most organizations treats design as cosmetic — the last step where someone \"makes it look professional.\" Marcus Chen, VP of People Operations at a 300-person startup, captures this honestly: \"Design is the last thing on my list. I figure we get the content right first, then worry about how it looks. Isn't that just polish?\"\n\nThe research says otherwise. Design is not polish. Design is architecture — specifically, the architecture of how information flows into a human brain. You can have excellent content, but if the design forces learners to fight through cluttered layouts and passive formats, none of that content quality matters.\n\nMcKinsey's research on capability building found that when organizations apply research-based design principles — active learning, spaced reinforcement, experiential practice — the results are dramatic: companies with effective capability-building programs are 4.1 times as likely to succeed in their transformations. The evidence does not whisper. It shouts.\n\nThe question is not whether design matters. The research has settled that. The question is why so few organizations are paying attention."
+        },
+        {
+          "id": "block-1-1-015",
+          "type": "callout",
+          "calloutType": "research-note",
+          "content": "**Research Note — McKinsey Capability Building:** Companies with effective capability-building programs are **4.1x more likely to succeed** in transformations and derive **2.2x the financial benefits**.\n\nSource: https://www.mckinsey.com/capabilities/transformation/our-insights/how-capability-building-can-power-transformation"
+        },
+        {
+          "id": "block-1-1-016",
+          "type": "callout",
+          "calloutType": "data-point",
+          "content": "**The Design Disconnect:**\n- **~20%** completion rate for conventional long-form e-learning courses\n- **~80%** completion rate when courses apply deliberate instructional design and micro-learning principles\n- **4.1x** more likely to succeed in transformations when effective capability-building design is applied (McKinsey)\n\n*Sources: eLearning Industry (elearningindustry.com/employee-training-statistics-trends-and-data); McKinsey (mckinsey.com/capabilities/transformation/our-insights/how-capability-building-can-power-transformation)*"
+        },
+        {
+          "id": "block-1-1-017",
+          "type": "reflection",
+          "placement": "after-section",
+          "sectionId": "block-1-1-016",
+          "content": "## Researcher Reflection: Your Own Evidence\n\nBefore we proceed to the next study, consider your own experience as evidence in this investigation.",
+          "entryChoice": {
+            "prompt": "Think about the last training course you abandoned. What pushed you away first?",
+            "options": [
+              {"id": "a", "label": "Walls of text with no visual structure", "followUp": "That is a visual hierarchy and cognitive load failure — the design consumed your working memory before the content had a chance. In Study 2, you will learn exactly why this happens at the neural level."},
+              {"id": "b", "label": "Confusing navigation or clunky interface", "followUp": "That is extraneous cognitive load caused by poor behavioral design. Every click you spent figuring out where to go was a click stolen from actual learning. Norman's three levels of design (Study 4) will explain why this matters more than most organizations realize."},
+              {"id": "c", "label": "Boring, passive click-through with no real interaction", "followUp": "You experienced the interactivity gap firsthand. The brain learns by doing, not by watching. Study 4 will show you Freeman's data: passive learners are 1.5 times more likely to fail — and the Harvard finding that this boredom you felt is actually a design signal, not a content problem."},
+              {"id": "d", "label": "It felt cheap or generic — like no one cared about the quality", "followUp": "That is a visceral-level design failure. Your brain made a judgment about the course's value in milliseconds — before you read a single word. The Aesthetic-Usability Effect (Study 3) explains exactly why this first impression shapes everything that follows."}
+            ]
+          },
+          "openEndedPrompt": "Now go deeper: if you were evaluating your organization's current training, what percentage of courses would you describe as *well-designed* — meaning the visual structure, interactivity, and information architecture were deliberately crafted to support how your brain actually processes information? Your answer is a data point. The studies that follow will show you how precisely your personal experience matches the research."
+        },
+        {
+          "id": "block-1-1-018",
+          "type": "knowledge-check",
+          "placement": "end-of-lesson",
+          "title": "Analysis Check: Training Investment Data",
+          "prompt": "According to the 2024 Training Industry Report, U.S. organizations spent approximately how much on training in 2024?",
+          "options": [
+            {"label": "$42 billion", "correct": false, "feedback": "Not quite. The actual figure was significantly higher, reflecting the enormous scale of corporate training investment in the United States."},
+            {"label": "$98 billion", "correct": true, "feedback": "Correct. Training Magazine's 2024 Training Industry Report found that total U.S. training expenditures in 2024 were $98 billion, a 3.7% decrease from the prior year's $101.8 billion."},
+            {"label": "$156 billion", "correct": false, "feedback": "Not quite. While training investment is enormous, the actual 2024 figure was lower than this estimate."},
+            {"label": "$210 billion", "correct": false, "feedback": "Not quite. The actual figure, while still staggering, was considerably lower than $210 billion."}
+          ],
+          "correctAnswer": 1,
+          "explanation": "Training Magazine's 2024 Training Industry Report found that total U.S. training expenditures in 2024 were $98 billion, a 3.7% decrease from the prior year's $101.8 billion. Despite this enormous investment, the data shows a significant gap between spending and effectiveness."
+        },
+        {
+          "id": "block-1-1-018b",
+          "type": "knowledge-check",
+          "placement": "end-of-lesson",
+          "title": "Analysis Check: The Effectiveness Gap",
+          "prompt": "The Harvard Business Review article 'Where Companies Go Wrong with Learning and Development' found that what percentage of employees apply new skills learned in L&D programs to their jobs?",
+          "options": [
+            {"label": "42%", "correct": false, "feedback": "Not quite. The actual percentage is much lower, which is part of what makes the effectiveness gap so alarming."},
+            {"label": "31%", "correct": false, "feedback": "Not quite. The actual figure is lower still, highlighting the severity of the training effectiveness problem."},
+            {"label": "12%", "correct": true, "feedback": "Correct. The HBR article reported that only 12% of employees apply new skills learned in L&D programs to their jobs."},
+            {"label": "25%", "correct": false, "feedback": "Not quite. While a McKinsey survey found that 25% of respondents believed training improved performance, the HBR application rate was even lower."}
+          ],
+          "correctAnswer": 2,
+          "explanation": "The HBR article reported that only 12% of employees apply new skills learned in L&D programs to their jobs. This statistic — combined with Gartner's finding that employees apply only 54% of newly learned skills, and Brinkerhoff's estimate of just 15% sustained behavior change — paints a consistent picture of a massive effectiveness gap."
+        },
+        {
+          "id": "block-1-1-019",
+          "type": "text",
+          "content": "## Initial Findings: What Study 1 Reveals\n\nThe data tells a clear story:\n\n**Finding 1: The investment is enormous.** $98 billion annually in the U.S. alone, with costs per hour rising even as hours decline.\n\n**Finding 2: The return is alarmingly low.** Only 12 percent apply what they learn (HBR). Only 15 percent sustain behavior change (Brinkerhoff). 50 to 70 percent forgotten within 24 hours (Ebbinghaus).\n\n**Finding 3: The usual explanations fail.** Content quality, learner motivation, technology, and course length do not explain why the gap persists.\n\n**Finding 4: Design — cognitive architecture, not decoration — is the overlooked variable.** Organizations applying research-based design are 4.1x more likely to succeed (McKinsey).\n\nIn the studies ahead, you will investigate cognitive science, specific design principles, why active design succeeds where passive content fails, and the evidence base you can apply to your own work. In the next study, for example, we will examine how specific cognitive load principles translate into measurable differences in learner retention — moving from the problem identified here to the mechanisms that explain it."
+        },
+        {
+          "id": "block-1-1-020",
+          "type": "exercise",
+          "placement": "after-section",
+          "sectionId": "block-1-1-019",
+          "content": "## Lab Exercise: The Training Audit\n\nBefore you move to Study 2, complete this quick audit of a training experience in your own organization. This exercise will serve as a baseline measurement that you can revisit after completing the full research program.\n\nSelect one training course from your organization — ideally one with completion data you can access — and answer the following:\n\n**1. Investment Data**\n- Estimated cost to develop this course (internal time + any external costs): $_____\n- Number of intended learners: _____\n- Actual completion rate: _____% \n\n**2. Effectiveness Indicators**\n- Is there any data on whether learners applied what they learned? (Y/N)\n- If yes, what percentage applied the skills? _____%\n- Was the training measured beyond completion? (e.g., behavior change, performance improvement) (Y/N)\n\n**3. Design Assessment**\n- Was the visual design created by a trained designer, or assembled from templates? \n- Were research-based design principles (cognitive load, multimedia learning, visual hierarchy) explicitly applied?\n- If you showed this course to someone unfamiliar with the topic, would the design alone communicate professionalism and quality?\n\n**4. Your Hypothesis**\nBased on what you have learned in Study 1, write a one-sentence hypothesis about why this course achieved the completion rate it did. We will revisit this hypothesis at the end of the research program.\n\nKeep your answers. They are your first set of field notes as a researcher in The Design Lab."
+        },
+        {
+          "id": "block-1-1-021",
+          "type": "knowledge-check",
+          "placement": "end-of-lesson",
+          "title": "Analysis Check: Reframing Design",
+          "prompt": "In this research program, the term 'design' is best understood as:",
+          "options": [
+            {"label": "The process of selecting brand colors and fonts to match corporate identity guidelines", "correct": false, "feedback": "Not quite. This describes brand identity work, which is only a surface-level aspect of design. The research program defines design much more broadly and fundamentally."},
+            {"label": "The final polish applied after content development is complete to make courses look professional", "correct": false, "feedback": "Not quite. This is exactly the misconception that Study 1 challenges. Design is not a finishing step — it is the foundational architecture of the learning experience."},
+            {"label": "The cognitive architecture that determines how information flows into and is processed by the brain", "correct": true, "feedback": "Correct. Design in this research program refers to the deliberate application of research-based principles that determine whether a learner's brain can effectively process, encode, and retain information."},
+            {"label": "The selection of a learning management system and technology platform for content delivery", "correct": false, "feedback": "Not quite. Technology platform selection is an infrastructure decision, not a design decision. As the research shows, changing platforms without changing design produces negligible improvements."}
+          ],
+          "correctAnswer": 2,
+          "explanation": "A central finding of Study 1 is that design should be understood not as cosmetic polish or brand alignment, but as the cognitive architecture of the learning experience — the deliberate application of research-based principles (from Sweller's Cognitive Load Theory, Mayer's Multimedia Learning, and others) that determine whether a learner's brain can effectively process, encode, and retain information."
+        }
+      ]
+    }
+  ]
+}

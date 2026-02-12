@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "timestamp": "2026-02-10T16:04:12.160Z",
+  "checks": [
+    {
+      "name": "Terminology Compliance",
+      "status": "PASS",
+      "message": "No forbidden terms found (12 terms checked)"
+    },
+    {
+      "name": "Placeholder Content",
+      "status": "PASS",
+      "message": "No placeholder content found"
+    },
+    {
+      "name": "Persona Usage",
+      "status": "PASS",
+      "message": "100% of lessons reference personas"
+    },
+    {
+      "name": "Tone and Voice Profile",
+      "status": "PASS",
+      "message": "Tone profile defined: Knowledgeable peer and research guide — not a lecturer, not a salesperson (Intellectually engaging, evidence-driven, warm, subtly provocative)"
+    }
+  ],
+  "summary": "PASS",
+  "details": {
+    "forbiddenTermsFound": [],
+    "placeholdersFound": [],
+    "personaUsage": {
+      "filesWithPersonas": 8,
+      "totalFiles": 8,
+      "personasReferenced": [
+        "Elena Vasquez",
+        "David Kim",
+        "Marcus Chen",
+        "Rachel Okonkwo"
+      ]
+    }
+  }
+}

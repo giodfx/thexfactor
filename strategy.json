@@ -1,0 +1,171 @@
+{
+  "id": "strategy-TheXFactor-2026",
+  "projectId": "TheXFactor",
+  "createdAt": "2026-02-10",
+  "version": "1.0",
+
+  "courseTitle": "The X-Factor: Why Design Is the Missing Piece in Learning",
+  "courseSubtitle": "A Research-Based Exploration of Design's Impact on Learning Outcomes",
+  "client": "z-custom",
+  "sourceType": "new-development",
+  "contentStrategy": "rewrite",
+  "imageGenerationProvider": "qwen",
+
+  "imageStrategy": {
+    "sourceHasImages": false,
+    "sourceImageLocation": null,
+    "reviewSourceImages": false,
+    "reuseApprovedImages": false,
+    "generateForGapsOnly": false
+  },
+
+  "description": "A one-hour, research-backed course that explores why visual and experience design is essential to effective training development. Grounded in cognitive science (Mayer, Sweller, Paivio) and supported by industry data, this course positions design not as decoration but as cognitive architecture — the invisible force that determines whether learners retain, engage with, and apply what they are taught. The course itself serves as a living demonstration of every principle it teaches.",
+
+  "personas": [
+    {
+      "name": "Elena Vasquez",
+      "role": "L&D Director at a mid-size healthcare organization",
+      "description": "Oversees training for 2,000+ employees. Frustrated by low completion rates and disengaged learners. Knows something is wrong but can't articulate why courses aren't working."
+    },
+    {
+      "name": "David Kim",
+      "role": "Senior Instructional Designer at a tech company",
+      "description": "Skilled at content development but has limited design background. Wants to advocate for better visual design investment to leadership but needs data to support the argument."
+    },
+    {
+      "name": "Rachel Okonkwo",
+      "role": "Training Manager at a financial services firm",
+      "description": "Evaluating external training vendors and trying to understand what separates mediocre from exceptional course development. Needs a framework for assessing design quality."
+    },
+    {
+      "name": "Marcus Chen",
+      "role": "VP of People Operations at a growing startup",
+      "description": "Building the company's first formal training program. Has budget but limited knowledge of instructional design. Wants to understand what 'good' looks like before investing."
+    }
+  ],
+
+  "targetAudience": {
+    "primary": [
+      "L&D professionals and training managers",
+      "Instructional designers seeking to elevate their practice",
+      "HR and People Operations leaders evaluating training solutions"
+    ],
+    "secondary": [
+      "Corporate decision-makers approving training budgets",
+      "Subject matter experts involved in course development",
+      "Anyone curious about the science of effective learning"
+    ],
+    "prerequisites": "None — accessible to all professional levels",
+    "experienceLevel": "Beginner to Intermediate"
+  },
+
+  "learningObjectives": {
+    "terminal": "Upon completion, learners will be able to articulate why visual and experience design is essential to effective training — supported by cognitive science, data, and real-world evidence — and evaluate the design quality of learning content.",
+    "enabling": [
+      "Explain how the brain processes visual information and why design directly affects learning (Dual Coding Theory, Cognitive Load Theory)",
+      "Identify the key visual design principles that reduce cognitive load and improve retention (typography, white space, color, visual hierarchy)",
+      "Describe how themed metaphors and analogies create deeper comprehension and engagement",
+      "Distinguish between passive content delivery and meaningful interactivity, and explain why it matters for learning outcomes",
+      "Recognize the measurable business impact of well-designed training (completion rates, retention, ROI)",
+      "Evaluate learning content through the lens of evidence-based design principles"
+    ]
+  },
+
+  "instructionalApproach": {
+    "methodology": "Research-based discovery learning through a scientific investigation metaphor. Learners are researchers in The Design Lab, examining evidence and arriving at conclusions.",
+    "engagement": [
+      "Data visualization of research findings throughout",
+      "Before/after design comparisons as 'lab specimens'",
+      "Interactive analysis checks that test interpretation of evidence",
+      "Self-reflective prompts connecting research to learner's own experience",
+      "Meta-layer moments where the course calls attention to its own design choices",
+      "Real-world case studies demonstrating design impact"
+    ],
+    "assessmentStrategy": {
+      "formative": "Analysis Checks embedded after each Study — testing interpretation of evidence, not just recall",
+      "summative": "Final Findings assessment synthesizing all research into practical evaluation skills",
+      "practiceOpportunities": "Design evaluation exercises, before/after comparisons, data interpretation activities"
+    }
+  },
+
+  "contentStructure": {
+    "estimatedDuration": "55-65 minutes",
+    "modules": 5,
+    "lessonsPerModule": "1-2",
+    "totalLessons": 8,
+    "quizzesPerModule": 1,
+    "finalAssessment": true
+  },
+
+  "designNotes": {
+    "theme": {
+      "primary": "#1A1A2E",
+      "accent": "#00B4D8",
+      "secondary": "#F7A325",
+      "typography": "Inter — clean, modern, scientific",
+      "mood": "Modern research lab meets design studio — precise, aspirational, warm"
+    },
+    "branding": "Design X-Factor brand identity. The course IS the portfolio piece — it must exemplify everything it teaches.",
+    "accessibility": "WCAG 2.1 AA compliance required. Full keyboard navigation, screen reader support, reduced motion support.",
+    "metaDesignNotes": [
+      "The course must be a living example of its own content",
+      "Module 2 teaches cognitive load → course uses clean, minimal layouts",
+      "Module 3 teaches color and hierarchy → course uses deliberate color system",
+      "Module 4 teaches interactivity → course features genuine interaction, not just clicking Next",
+      "Module 5 shows data → presented through the data visualization principles discussed in Module 3",
+      "At key moments, the course subtly references its own design choices to reinforce learning"
+    ]
+  },
+
+  "academicContent": true,
+
+  "researchFoundations": {
+    "primaryResearchers": [
+      "Richard E. Mayer — Cognitive Theory of Multimedia Learning (15 principles, 200+ studies)",
+      "John Sweller — Cognitive Load Theory (1988+)",
+      "Allan Paivio — Dual Coding Theory (1971/1986)",
+      "George Lakoff & Mark Johnson — Conceptual Metaphor Theory",
+      "Don Norman — Emotional Design, Aesthetic-Usability Effect",
+      "Noam Tractinsky — 'What is beautiful is usable' (2000)"
+    ],
+    "keyStudies": [
+      "Mayer's Coherence Principle: d = 0.97 effect size — extraneous material harms learning",
+      "Picture Superiority Effect: 10% recall (verbal) → 65% recall (verbal + visual) at 3 days",
+      "MIT Potter (2014): Brain identifies images in 13 milliseconds",
+      "CMU (2021): 54% higher test scores in active learning vs. passive",
+      "Wichita State (2004): White space increases reading comprehension by 20%",
+      "Dzulkifli & Mustafar (2013): Color significantly enhances memory performance",
+      "Tractinsky (2000): Beauty-usability correlation strengthens with actual use",
+      "Harvard/PNAS (2019): Students in active learning feel they learn less but actually learn more"
+    ],
+    "industryData": [
+      "Average training spend: $1,254/employee (ATD 2024)",
+      "Industry average completion rate: 20-30%",
+      "Gamified training completion: 90% (vs. 25% non-gamified)",
+      "Microlearning: 130% increase in engagement, 6x retention improvement",
+      "Forrester UX ROI: $100 return for every $1 invested in UX design",
+      "Companies with strong training: 218% higher income per employee"
+    ]
+  },
+
+  "existingAssets": {
+    "fromSource": [],
+    "toGenerate": [
+      "Hero images for each Study — modern lab/research aesthetic",
+      "Data visualizations for research findings",
+      "Before/after design comparison specimens",
+      "Concept illustrations (cognitive load, dual coding, etc.)",
+      "Interactive component imagery",
+      "Brain/cognition diagrams — modern, editorial style"
+    ]
+  },
+
+  "metadata": {
+    "phase": "0-strategy",
+    "status": "draft",
+    "scormExtractionComplete": false,
+    "imageCatalogComplete": false,
+    "totalImagesExtracted": 0,
+    "imageCatalogSuccessRate": "N/A"
+  }
+}

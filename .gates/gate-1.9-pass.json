@@ -1,0 +1,224 @@
+{
+  "passed": true,
+  "timestamp": "2026-02-10T16:17:12.812Z",
+  "totalLessons": 8,
+  "lessonsChecked": 8,
+  "issues": [
+    {
+      "lessonId": "lesson-1-1",
+      "severity": "WARNING",
+      "category": "Section Depth",
+      "message": "8/17 sections below recommended 250 words",
+      "details": {
+        "belowRecommended": 8,
+        "totalSections": 17,
+        "recommendedWordsPerSection": 250
+      }
+    },
+    {
+      "lessonId": "lesson-1-1",
+      "severity": "WARNING",
+      "category": "Example Density",
+      "message": "Has 12 examples across 17 sections (0.7 per section, recommended 1+)",
+      "details": {
+        "exampleCount": 12,
+        "sectionCount": 17,
+        "examplesPerSection": 0.7058823529411765,
+        "recommendedExamples": 1
+      }
+    },
+    {
+      "lessonId": "lesson-2-1",
+      "severity": "WARNING",
+      "category": "Section Depth",
+      "message": "5/11 sections below recommended 250 words",
+      "details": {
+        "belowRecommended": 5,
+        "totalSections": 11,
+        "recommendedWordsPerSection": 250
+      }
+    },
+    {
+      "lessonId": "lesson-2-1",
+      "severity": "WARNING",
+      "category": "Example Density",
+      "message": "Has 8 examples across 11 sections (0.7 per section, recommended 1+)",
+      "details": {
+        "exampleCount": 8,
+        "sectionCount": 11,
+        "examplesPerSection": 0.7272727272727273,
+        "recommendedExamples": 1
+      }
+    },
+    {
+      "lessonId": "lesson-2-2",
+      "severity": "WARNING",
+      "category": "Section Depth",
+      "message": "5/12 sections below recommended 250 words",
+      "details": {
+        "belowRecommended": 5,
+        "totalSections": 12,
+        "recommendedWordsPerSection": 250
+      }
+    },
+    {
+      "lessonId": "lesson-2-2",
+      "severity": "WARNING",
+      "category": "Example Density",
+      "message": "Has 10 examples across 12 sections (0.8 per section, recommended 1+)",
+      "details": {
+        "exampleCount": 10,
+        "sectionCount": 12,
+        "examplesPerSection": 0.8333333333333334,
+        "recommendedExamples": 1
+      }
+    },
+    {
+      "lessonId": "lesson-3-1",
+      "severity": "WARNING",
+      "category": "Section Depth",
+      "message": "3/21 sections below recommended 250 words",
+      "details": {
+        "belowRecommended": 3,
+        "totalSections": 21,
+        "recommendedWordsPerSection": 250
+      }
+    },
+    {
+      "lessonId": "lesson-3-1",
+      "severity": "WARNING",
+      "category": "Example Density",
+      "message": "Has 18 examples across 21 sections (0.9 per section, recommended 1+)",
+      "details": {
+        "exampleCount": 18,
+        "sectionCount": 21,
+        "examplesPerSection": 0.8571428571428571,
+        "recommendedExamples": 1
+      }
+    },
+    {
+      "lessonId": "lesson-3-2",
+      "severity": "WARNING",
+      "category": "Example Density",
+      "message": "Has 12 examples across 15 sections (0.8 per section, recommended 1+)",
+      "details": {
+        "exampleCount": 12,
+        "sectionCount": 15,
+        "examplesPerSection": 0.8,
+        "recommendedExamples": 1
+      }
+    },
+    {
+      "lessonId": "lesson-4-1",
+      "severity": "WARNING",
+      "category": "Section Depth",
+      "message": "6/15 sections below recommended 250 words",
+      "details": {
+        "belowRecommended": 6,
+        "totalSections": 15,
+        "recommendedWordsPerSection": 250
+      }
+    },
+    {
+      "lessonId": "lesson-4-2",
+      "severity": "WARNING",
+      "category": "Example Density",
+      "message": "Has 11 examples across 13 sections (0.8 per section, recommended 1+)",
+      "details": {
+        "exampleCount": 11,
+        "sectionCount": 13,
+        "examplesPerSection": 0.8461538461538461,
+        "recommendedExamples": 1
+      }
+    },
+    {
+      "lessonId": "lesson-5-1",
+      "severity": "WARNING",
+      "category": "Section Depth",
+      "message": "5/25 sections below recommended 250 words",
+      "details": {
+        "belowRecommended": 5,
+        "totalSections": 25,
+        "recommendedWordsPerSection": 250
+      }
+    },
+    {
+      "lessonId": "lesson-5-1",
+      "severity": "WARNING",
+      "category": "Example Density",
+      "message": "Has 17 examples across 25 sections (0.7 per section, recommended 1+)",
+      "details": {
+        "exampleCount": 17,
+        "sectionCount": 25,
+        "examplesPerSection": 0.68,
+        "recommendedExamples": 1
+      }
+    },
+    {
+      "lessonId": "COURSE-WIDE",
+      "severity": "WARNING",
+      "category": "Practical Activity Ratio",
+      "message": "13% practical activities (5/38), recommended 20%+",
+      "details": {
+        "practicalCount": 5,
+        "totalActivities": 38,
+        "ratio": 13.157894736842104,
+        "threshold": 20
+      }
+    }
+  ],
+  "metrics": {
+    "contentVolume": {
+      "totalLessons": 8,
+      "averageWordsPerLesson": 1757,
+      "targetWordsPerLesson": 1500,
+      "percentageOfTarget": 117,
+      "lessonsUnderTarget": 0,
+      "lessonsAtTarget": 7,
+      "lessonsAboveTarget": 1,
+      "status": "PASS"
+    },
+    "activityTypes": {
+      "totalActivities": 38,
+      "knowledgeChecks": 17,
+      "practicalActivities": 21,
+      "percentagePractical": 55,
+      "activityTypeBreakdown": {
+        "reflection": 3,
+        "knowledge-check": 17,
+        "exercise": 2,
+        "infographic": 6,
+        "interactive": 5,
+        "audio-narration": 2,
+        "interactive-placeholder": 2,
+        "assessment": 1
+      },
+      "status": "PASS"
+    },
+    "toolIntegration": {
+      "lessonsWithTools": 1,
+      "totalLessons": 8,
+      "percentageWithTools": 13,
+      "toolMentions": {
+        "otter": 5
+      },
+      "status": "PASS"
+    },
+    "sectionDepth": {
+      "totalSections": 129,
+      "sectionsUnder200Words": 80,
+      "sectionsUnder300Words": 118,
+      "averageWordsPerSection": 105,
+      "targetWordsPerSection": 250,
+      "status": "FAIL"
+    },
+    "exampleDensity": {
+      "totalExamples": 53,
+      "totalSections": 129,
+      "examplesPerSection": 0.4108527131782946,
+      "targetExamplesPerSection": 1,
+      "status": "FAIL"
+    }
+  },
+  "summary": "PASS with 14 warnings"
+}

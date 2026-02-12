@@ -1,0 +1,38 @@
+{
+  "passed": false,
+  "timestamp": "2026-02-10T14:22:30.090Z",
+  "checks": [
+    {
+      "name": "Content Strategy",
+      "status": "PASS",
+      "message": "contentStrategy set to: rewrite"
+    },
+    {
+      "name": "Output Directory",
+      "status": "PASS",
+      "message": "output/ folder exists"
+    },
+    {
+      "name": "Content Completeness",
+      "status": "PASS",
+      "message": "All 8 lessons have required content structure"
+    },
+    {
+      "name": "Fidelity Check",
+      "status": "PASS",
+      "message": "No fidelity checks required for generate-from-scratch strategy"
+    },
+    {
+      "name": "Image Distribution",
+      "status": "PASS",
+      "message": "Images are well-distributed across sections (max 2 per section)"
+    },
+    {
+      "name": "Activity Placement",
+      "status": "FAIL",
+      "message": "9 activities missing required placement metadata. All activities MUST have \"placement\" field."
+    }
+  ],
+  "summary": "FAIL: 1 critical issues",
+  "metrics": {}
+}

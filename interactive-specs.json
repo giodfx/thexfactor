@@ -1,0 +1,417 @@
+{
+  "projectPath": "clients/z-custom/TheXFactor",
+  "generatedAt": "2026-02-10T16:22:35.165Z",
+  "totalSpecs": 7,
+  "sourceFile": "interactive-opportunities.json",
+  "specs": [
+    {
+      "specId": "lesson-1-1-accordio-0",
+      "componentType": "accordion",
+      "lessonId": "lesson-1-1",
+      "title": "The Effectiveness Gap in Numbers:",
+      "description": "Navigate detailed content from \"The Training Paradox\" using expandable/collapsible sections",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "2-3 hours",
+      "placement": {
+        "position": "replace-list",
+        "anchorText": "Replace list under \"The Effectiveness Gap in Numbers:\""
+      },
+      "content": {
+        "items": [
+          {
+            "id": "item-1",
+            "title": "**12%** of employees apply new skills from training to their jobs (HBR, 2019)",
+            "icon": "📋",
+            "content": "**12%** of employees apply new skills from training to their jobs (HBR, 2019)"
+          },
+          {
+            "id": "item-2",
+            "title": "**15%** of learners make sustained behavior changes after training (Brinkerhoff)",
+            "icon": "📋",
+            "content": "**15%** of learners make sustained behavior changes after training (Brinkerhoff)"
+          },
+          {
+            "id": "item-3",
+            "title": "**50–70%** of new information is forgotten within 24 hours without reinforcem...",
+            "icon": "📋",
+            "content": "**50–70%** of new information is forgotten within 24 hours without reinforcement (Ebbinghaus forgetting curve)"
+          }
+        ]
+      },
+      "behavior": {
+        "defaultState": "all-collapsed",
+        "allowMultiple": true,
+        "animation": "smooth-expand"
+      },
+      "styling": {
+        "variant": "neutral-gray",
+        "colorScheme": "teal-accent"
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Expandable list. Press Enter or Space to toggle items."
+      }
+    },
+    {
+      "specId": "lesson-1-1-dragdro-1",
+      "componentType": "drag-drop",
+      "lessonId": "lesson-1-1",
+      "title": "Categorization Activity: The Training Paradox",
+      "description": "Categorize or match key concepts from \"The Training Paradox\" using drag-and-drop interaction",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "3-4 hours",
+      "placement": {
+        "position": "after-intro",
+        "anchorText": "Place after \"The Effectiveness Gap in Numbers:\" section"
+      },
+      "content": {
+        "items": [
+          {
+            "id": "item-1",
+            "text": "**12%** of employees apply new skills from training to their jobs (HBR, 2019)",
+            "correctCategory": "category-1"
+          },
+          {
+            "id": "item-2",
+            "text": "**15%** of learners make sustained behavior changes after training (Brinkerhoff)",
+            "correctCategory": "category-1"
+          },
+          {
+            "id": "item-3",
+            "text": "**50–70%** of new information is forgotten within 24 hours without reinforcement (Ebbinghaus forg...",
+            "correctCategory": "category-1"
+          },
+          {
+            "id": "item-4",
+            "text": "**~20%** completion rate for conventional long-form e-learning courses",
+            "correctCategory": "category-2"
+          },
+          {
+            "id": "item-5",
+            "text": "**~80%** completion rate when courses apply deliberate instructional design and micro-learning pr...",
+            "correctCategory": "category-2"
+          },
+          {
+            "id": "item-6",
+            "text": "**4.1x** more likely to succeed in transformations when effective capability-building design is a...",
+            "correctCategory": "category-2"
+          }
+        ],
+        "categories": [
+          {
+            "id": "category-1",
+            "label": "The Effectiveness Gap in Numbers:",
+            "color": "#3b82f6"
+          },
+          {
+            "id": "category-2",
+            "label": "The Design Disconnect:",
+            "color": "#ef4444"
+          }
+        ],
+        "feedback": {
+          "correct": "Great job! You correctly categorized the items.",
+          "incorrect": "Not quite. Review the definitions and try again.",
+          "complete": "Excellent work! You've categorized all items correctly."
+        }
+      },
+      "behavior": {
+        "defaultState": "items-unplaced",
+        "validateOnDrop": true,
+        "allowRetry": true,
+        "animation": "smooth-drag"
+      },
+      "styling": {
+        "variant": "card-based",
+        "categoryLayout": "horizontal"
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Drag and drop activity. Use Tab to select items, Space to pick up, Arrow keys to move, Space to drop."
+      }
+    },
+    {
+      "specId": "lesson-1-1-spectrum-2",
+      "componentType": "spectrum-continuum",
+      "lessonId": "lesson-1-1",
+      "title": "Reframing Design:: Decoration to Cognitive Architecture",
+      "description": "Visualize scales and ranges from \"The Training Paradox\" with interactive spectrum",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "3-4 hours",
+      "placement": {
+        "position": "mid-content",
+        "anchorText": "Place where \"Decoration to Cognitive Architecture\" is discussed"
+      },
+      "content": {
+        "spectrumLabel": "Reframing Design:",
+        "points": [
+          {
+            "id": "point-1",
+            "label": "Decoration",
+            "position": 0,
+            "description": "The Decoration end of the spectrum",
+            "color": "#10b981"
+          },
+          {
+            "id": "point-2",
+            "label": "Middle",
+            "position": 50,
+            "description": "The midpoint between Decoration and Cognitive Architecture",
+            "color": "#f59e0b"
+          },
+          {
+            "id": "point-3",
+            "label": "Cognitive Architecture",
+            "position": 100,
+            "description": "The Cognitive Architecture end of the spectrum",
+            "color": "#dc2626"
+          }
+        ]
+      },
+      "behavior": {
+        "defaultState": "all-visible",
+        "expandOnClick": true,
+        "animation": "fade-expand"
+      },
+      "styling": {
+        "variant": "horizontal-bar",
+        "showGradient": true
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Interactive spectrum. Use Tab to navigate points, Enter to expand details."
+      }
+    },
+    {
+      "specId": "lesson-3-1-spectrum-8",
+      "componentType": "spectrum-continuum",
+      "lessonId": "lesson-3-1",
+      "title": "Spectrum: one line to the next without accidentally rereading",
+      "description": "Visualize scales and ranges from \"What You See Is What You Learn\" with interactive spectrum",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "3-4 hours",
+      "placement": {
+        "position": "mid-content",
+        "anchorText": "Place where \"one line to the next without accidentally rereading\" is discussed"
+      },
+      "content": {
+        "spectrumLabel": "Spectrum",
+        "points": [
+          {
+            "id": "point-1",
+            "label": "one line",
+            "position": 0,
+            "description": "The one line end of the spectrum",
+            "color": "#10b981"
+          },
+          {
+            "id": "point-2",
+            "label": "Middle",
+            "position": 50,
+            "description": "The midpoint between one line and the next without accidentally rereading",
+            "color": "#f59e0b"
+          },
+          {
+            "id": "point-3",
+            "label": "the next without accidentally rereading",
+            "position": 100,
+            "description": "The the next without accidentally rereading end of the spectrum",
+            "color": "#dc2626"
+          }
+        ]
+      },
+      "behavior": {
+        "defaultState": "all-visible",
+        "expandOnClick": true,
+        "animation": "fade-expand"
+      },
+      "styling": {
+        "variant": "horizontal-bar",
+        "showGradient": true
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Interactive spectrum. Use Tab to navigate points, Enter to expand details."
+      }
+    },
+    {
+      "specId": "lesson-4-1-clickre-15",
+      "componentType": "click-reveal-scenario",
+      "lessonId": "lesson-4-1",
+      "title": "Scenario: imagine how badly it fails in a corporate LMS where the lear",
+      "description": "Explore response strategies and outcomes from \"The Interactivity Gap\" in a simplified scenario format",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "2-3 hours",
+      "placement": {
+        "position": "before-knowledge-check",
+        "anchorText": "Place in practice/application section"
+      },
+      "content": {
+        "scenarios": [
+          {
+            "id": "scenario-1",
+            "title": "imagine how badly it fails in a corporate LMS where the lear",
+            "description": "how badly it fails in a corporate LMS where the learner's primary motivation is to click through as fast as possible so they can get back to their real work. The interactivity gap in corporate learning is not a small crack — it is a canyon.",
+            "responses": [
+              {
+                "id": "response-1",
+                "text": "Recommended approach",
+                "type": "helpful",
+                "feedback": "This approach is effective because it aligns with best practices."
+              },
+              {
+                "id": "response-2",
+                "text": "Alternative approach",
+                "type": "neutral",
+                "feedback": "This approach may work but consider the recommended alternative."
+              }
+            ]
+          }
+        ]
+      },
+      "behavior": {
+        "defaultState": "responses-hidden",
+        "revealOnClick": true,
+        "animation": "slide-down"
+      },
+      "styling": {
+        "variant": "card-grid",
+        "helpfulColor": "green",
+        "harmfulColor": "red"
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Interactive scenarios. Click or press Enter on responses to reveal feedback."
+      }
+    },
+    {
+      "specId": "lesson-4-2-clickre-19",
+      "componentType": "click-reveal-scenario",
+      "lessonId": "lesson-4-2",
+      "title": "Scenario: Think about what this means for the training you build, appr",
+      "description": "Explore response strategies and outcomes from \"Designing Experiences, Not Slides\" in a simplified scenario format",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "2-3 hours",
+      "placement": {
+        "position": "before-knowledge-check",
+        "anchorText": "Place in practice/application section"
+      },
+      "content": {
+        "scenarios": [
+          {
+            "id": "scenario-1",
+            "title": "Think about what this means for the training you build, appr",
+            "description": "what this means for the training you build, approve, or evaluate. Every visual design decision — every color choice, every shape, every layout — is not just an aesthetic preference. It is an emotional input that directly modulates cognitive processing. A course designed with cold, institutional colo",
+            "responses": [
+              {
+                "id": "response-1",
+                "text": "Recommended approach",
+                "type": "helpful",
+                "feedback": "This approach is effective because it aligns with best practices."
+              },
+              {
+                "id": "response-2",
+                "text": "Alternative approach",
+                "type": "neutral",
+                "feedback": "This approach may work but consider the recommended alternative."
+              }
+            ]
+          }
+        ]
+      },
+      "behavior": {
+        "defaultState": "responses-hidden",
+        "revealOnClick": true,
+        "animation": "slide-down"
+      },
+      "styling": {
+        "variant": "card-grid",
+        "helpfulColor": "green",
+        "harmfulColor": "red"
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Interactive scenarios. Click or press Enter on responses to reveal feedback."
+      }
+    },
+    {
+      "specId": "lesson-5-1-clickre-23",
+      "componentType": "click-reveal-scenario",
+      "lessonId": "lesson-5-1",
+      "title": "Scenario: Think about what you have observed so far: the brain process",
+      "description": "Explore response strategies and outcomes from \"The Numbers Don't Lie\" in a simplified scenario format",
+      "priority": "high",
+      "complexity": "low",
+      "estimatedImplementationTime": "2-3 hours",
+      "placement": {
+        "position": "before-knowledge-check",
+        "anchorText": "Place in practice/application section"
+      },
+      "content": {
+        "scenarios": [
+          {
+            "id": "scenario-1",
+            "title": "Think about what you have observed so far: the brain process",
+            "description": "what you have observed so far: the brain processes visual and verbal information through separate channels, white space and color serve as cognitive tools rather than decoration, metaphor reduces processing effort, and active learning produces dramatically better outcomes than passive delivery. Each",
+            "responses": [
+              {
+                "id": "response-1",
+                "text": "Recommended approach",
+                "type": "helpful",
+                "feedback": "This approach is effective because it aligns with best practices."
+              },
+              {
+                "id": "response-2",
+                "text": "Alternative approach",
+                "type": "neutral",
+                "feedback": "This approach may work but consider the recommended alternative."
+              }
+            ]
+          }
+        ]
+      },
+      "behavior": {
+        "defaultState": "responses-hidden",
+        "revealOnClick": true,
+        "animation": "slide-down"
+      },
+      "styling": {
+        "variant": "card-grid",
+        "helpfulColor": "green",
+        "harmfulColor": "red"
+      },
+      "accessibility": {
+        "keyboardNav": true,
+        "ariaLabels": true,
+        "screenReaderText": "Interactive scenarios. Click or press Enter on responses to reveal feedback."
+      }
+    }
+  ],
+  "implementationSummary": {
+    "byType": {
+      "accordion": 1,
+      "drag-drop": 1,
+      "spectrum-continuum": 2,
+      "click-reveal-scenario": 3
+    },
+    "byPriority": {
+      "high": 7
+    },
+    "byComplexity": {
+      "low": 7
+    },
+    "totalEstimatedHours": "17-24 hours"
+  }
+}

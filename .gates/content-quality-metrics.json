@@ -1,0 +1,79 @@
+{
+  "courseId": "strategy-TheXFactor-2026",
+  "courseTitle": "The X-Factor: Why Design Is the Missing Piece in Learning",
+  "timestamp": "2026-02-10T16:17:12.812Z",
+  "overallStatus": "PASS",
+  "sourceDensity": {
+    "density": "outline",
+    "totalWords": 0,
+    "contentStrategy": "rewrite"
+  },
+  "thresholdsUsed": {
+    "minWordsPerLesson": 800,
+    "targetWordsPerLesson": 1500,
+    "minWordsPerSection": 150,
+    "recommendedWordsPerSection": 250,
+    "minExamplesPerSection": 0.5,
+    "recommendedExamplesPerSection": 1,
+    "minPracticalActivityRatio": 10,
+    "warnPracticalActivityRatio": 20,
+    "minBranchingScenarioWords": 500
+  },
+  "metrics": {
+    "contentVolume": {
+      "totalLessons": 8,
+      "averageWordsPerLesson": 1757,
+      "targetWordsPerLesson": 1500,
+      "percentageOfTarget": 117,
+      "lessonsUnderTarget": 0,
+      "lessonsAtTarget": 7,
+      "lessonsAboveTarget": 1,
+      "status": "PASS"
+    },
+    "activityTypes": {
+      "totalActivities": 38,
+      "knowledgeChecks": 17,
+      "practicalActivities": 21,
+      "percentagePractical": 55,
+      "activityTypeBreakdown": {
+        "reflection": 3,
+        "knowledge-check": 17,
+        "exercise": 2,
+        "infographic": 6,
+        "interactive": 5,
+        "audio-narration": 2,
+        "interactive-placeholder": 2,
+        "assessment": 1
+      },
+      "status": "PASS"
+    },
+    "toolIntegration": {
+      "lessonsWithTools": 1,
+      "totalLessons": 8,
+      "percentageWithTools": 13,
+      "toolMentions": {
+        "otter": 5
+      },
+      "status": "PASS"
+    },
+    "sectionDepth": {
+      "totalSections": 129,
+      "sectionsUnder200Words": 80,
+      "sectionsUnder300Words": 118,
+      "averageWordsPerSection": 105,
+      "targetWordsPerSection": 250,
+      "status": "FAIL"
+    },
+    "exampleDensity": {
+      "totalExamples": 53,
+      "totalSections": 129,
+      "examplesPerSection": 0.4108527131782946,
+      "targetExamplesPerSection": 1,
+      "status": "FAIL"
+    }
+  },
+  "recommendations": [
+    "Deepen section content from 105 to 250 words per section",
+    "Add more examples (0.4 → 1 per section)"
+  ]
+}

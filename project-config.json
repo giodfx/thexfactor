@@ -1,0 +1,65 @@
+{
+  "projectId": "TheXFactor",
+  "clientName": "z-custom",
+  "courseName": "The X-Factor: Why Design Is the Missing Piece in Learning",
+  "courseAbbreviation": "TheXFactor",
+  "template": "professional-modern",
+  "sourceType": "new-development",
+  "sourcePages": 0,
+  "targetDuration": "1 hour",
+  "reviewerSlug": "the-x-factor",
+
+  "contentRetrieval": {
+    "method": "ai-generated",
+    "ingestedPath": null,
+    "keyFiles": {}
+  },
+
+  "mediaAssets": {
+    "images": 0,
+    "audio": 0,
+    "video": 0,
+    "totalSizeMB": 0
+  },
+
+  "structure": {
+    "modules": 5,
+    "lessons": 8,
+    "includesIntro": true,
+    "includesSummary": true
+  },
+
+  "branding": {
+    "primaryColor": "#1A1A2E",
+    "secondaryColor": "#00B4D8",
+    "accentColor": "#F7A325",
+    "organization": "Design X-Factor",
+    "website": "designxfactor.com"
+  },
+
+  "localization": {
+    "country": "US",
+    "language": "en",
+    "demographics": {
+      "allowed": ["African American", "Hispanic Latino", "Asian American", "Caucasian", "South Asian", "Middle Eastern", "multiracial"],
+      "excluded": [],
+      "focus": "L&D professionals and training decision-makers"
+    }
+  },
+
+  "imageStyle": {
+    "primary": "editorial-photography",
+    "secondary": "data-visualization",
+    "heroFormat": "16:9 landscape",
+    "resolution": "1920x800"
+  },
+
+  "compliance": {
+    "wcagLevel": "AA",
+    "section508": false,
+    "scormVersion": "1.2"
+  },
+
+  "createdAt": "2026-02-10T00:00:00.000Z",
+  "lastModified": "2026-02-10T00:00:00.000Z"
+}

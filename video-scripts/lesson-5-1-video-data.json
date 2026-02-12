@@ -1,0 +1,179 @@
+{
+  "lessonId": "lesson-5-1",
+  "videoTitle": "The Numbers Don't Lie",
+  "totalDuration": 238,
+  "sceneCount": 14,
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "heading": "The Numbers Don't Lie",
+      "bullets": [],
+      "narration": "Across four studies you built the scientific case. Now it is time to follow the money. Study five translates that science into completion rates, return on investment, and the real cost of poor design. By the end, you will be able to prove it to anyone who asks.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An African American male data scientist in his 30s with warm dark skin and short dark hair, wearing a navy blazer with white shirt. Before him, four completed translucent amber research volumes float in an arc behind him like closed chapters, while a fifth volume opens forward in brilliant teal and gold, releasing streams of luminous currency-like ribbons and crystalline data facets that flow toward the viewer — science transforming into financial proof. The open volume pulses brightest, its contents still unfolding. His expression is one of commanding readiness, preparing to deliver irrefutable evidence. Warm open workspace with frosted glass walls and tall windows filtering golden hour light. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered commanding composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "intro",
+      "duration": 15
+    },
+    {
+      "sceneNumber": 2,
+      "heading": "The Scale of Investment",
+      "bullets": [
+        "U.S. organizations spent $102.8 billion on training in 2025",
+        "Average direct learning cost reaches $1,254 per employee annually",
+        "Cost per learning hour rose 34 percent to $165 in 2024",
+        "Formal training hours per employee dropped from 17.4 to 13.7"
+      ],
+      "narration": "Training Magazine's 2025 report shows U.S. organizations spent $102.8 billion on training. ATD found the average direct learning cost reached $1,254 per employee. Organizations are spending more per hour but delivering fewer hours. That is an enormous investment. The question is whether it produces results.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Hispanic Latino female analyst in her 40s with warm brown skin and dark hair in a loose bun, wearing a charcoal blazer over ivory blouse. A towering translucent column of warm amber light rises from the floor like a massive pillar of investment — immense in scale and glowing intensely. Yet the column narrows as it ascends, its upper portion tapering and thinning into fewer and fewer luminous threads, representing shrinking hours delivered despite growing spend. Tiny teal droplets fall away from the narrowing top, each representing lost training hours. Her expression is one of analytical concern studying the disproportion. Softly-lit research laboratory with warm wood surfaces and architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 3,
+      "heading": "The Completion Rate Crisis",
+      "bullets": [
+        "Traditional self-paced eLearning achieves only 20 to 30 percent completion",
+        "Seven or eight of every ten learners never finish the training",
+        "At 20 percent completion a $500,000 program loses $400,000 in value",
+        "The problem is not the content — it is the design and delivery"
+      ],
+      "narration": "The data is stark. Average completion for traditional self-paced eLearning hovers around 20 to 30 percent. If your organization spent half a million on compliance training and only 20 percent complete it, you have lost $400,000 in unrealized value. The content is not the problem. The design is.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An Asian American male evidence analyst in his 50s with warm skin and dark hair pulled back, wearing a charcoal blazer over white shirt. A cluster of ten translucent humanoid silhouettes stands before him — only two glow with warm amber and teal vitality, having crossed a luminous finish threshold. The remaining eight fade into cool gray dissolution, their forms fragmenting into drifting particles that scatter downward like ash, representing the massive attrition. A faint river of golden light flows beneath all of them, most of it pooling uselessly around the unfinished figures. His expression is grave and unflinching, confronting the waste. Warm analytics space with frosted glass walls, soft golden hour light spilling through tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 4,
+      "heading": "Design Transforms Completion",
+      "bullets": [
+        "Microlearning-designed courses achieve approximately 80 percent completion",
+        "Gamified eLearning reaches up to 90 percent completion rates",
+        "Cohort-based courses with community support land at 70 to 85 percent",
+        "The variable across all improvements is design approach, not content"
+      ],
+      "narration": "When design enters the equation, everything changes. Microlearning-designed courses achieve 80 percent completion — a fourfold improvement. Gamified eLearning reaches 90 percent. TalentLMS found 83 percent of gamified learners felt motivated. The content does not change. The design does.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Caucasian female learning strategist in her 60s with warm skin and silver-streaked hair, wearing a navy blazer over cream top. Two contrasting floating visualizations hover in the air — on the left, a sparse scattering of dim cool-gray orbs barely glowing, loosely arranged and disconnected, representing the old completion rates. On the right, a dense vibrant constellation of luminous teal and amber spheres packed closely together and interconnected by glowing golden filaments, pulsing with energy and life — the same content, transformed by design. A single translucent design key floats between them, the catalyst of transformation. Her expression radiates triumphant clarity. Modern research workspace with warm wood surfaces, frosted glass walls, architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 5,
+      "heading": "The Forrester UX Return",
+      "bullets": [],
+      "narration": "Forrester Research found every dollar invested in UX design returns one hundred dollars on average — a 9,900 percent return. Well-designed interfaces increase conversion rates by up to 200 percent. Translate that into learning completion and the implications are unmistakable.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A South Asian male researcher in his 30s with warm brown skin and dark hair with silver at temples, wearing a charcoal blazer over teal shirt. A single luminous amber seed sits at the base of a translucent vertical structure, tiny and humble. From it, a vast branching canopy of interconnected teal and golden nodes erupts upward and outward — each branch splitting into further branches, each node glowing brighter than the last, until the canopy fills the upper space with a hundred points of warm radiant light. The ratio between the tiny seed and the enormous canopy is dramatic and unmistakable. His expression is one of astonished appreciation at the magnitude of return. Warm design studio with soft wood furniture, frosted glass partitions, and tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Dynamic centered composition with diagonal energy. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "diagonal",
+      "duration": 14
+    },
+    {
+      "sceneNumber": 6,
+      "heading": "Training Drives Shareholder Returns",
+      "bullets": [
+        "ASTD study of 575 firms: $680 more per employee yielded 6 percent higher returns",
+        "Top-quarter training investors achieved 24 percent higher profit margins",
+        "Income per employee was 218 percent higher for top investors",
+        "Training investment functions as a profit driver, not a cost center"
+      ],
+      "narration": "The ASTD study tracked 575 publicly traded firms. A $680 per-employee increase in training spending generated a six percentage point improvement in total shareholder return. Top-quarter investors had 24 percent higher profit margins and 218 percent higher income per employee. Design quality determines whether investment produces returns or waste.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Middle Eastern female data scientist in her 40s with warm olive skin and dark hair pulled back, wearing a charcoal blazer over white blouse. A translucent ascending staircase of luminous amber platforms rises diagonally through the scene — each step wider and more radiant than the last, with warm teal light cascading down from each higher platform like waterfalls of profit flowing back to the base. At the top, the highest platform blazes with brilliant golden light. Beneath the staircase, faint ghostly outlines of firms that did not invest remain at ground level in cool gray. Her expression conveys strategic authority and conviction. Warm gallery-like space with soft ambient lighting and frosted glass walls. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 20
+    },
+    {
+      "sceneNumber": 7,
+      "heading": "Billions in Annual Waste",
+      "bullets": [
+        "At 20 to 30 percent completion, $70 to $82 billion is wasted annually",
+        "Training fails to reach its audience due to design failure",
+        "Organizations below 70 percent compliance completion face 3.5 times more violations",
+        "Fines and legal costs far exceed the original training budget"
+      ],
+      "narration": "At 20 to 30 percent completion, $70 to $82 billion of the annual spend never reaches its audience — because the design fails to hold attention. CloudShare found organizations below 70 percent compliance completion are 3.5 times more likely to face violations, with consequences that dwarf the training budget.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A multiracial male analyst in his 50s with warm skin tones and curly dark hair, wearing a dark blazer with cream shirt. A vast translucent river of amber light flows through the air from left to right, immense in volume — but most of it dissipates into gray mist and dissolving particles before reaching its destination on the far side, with only a thin bright stream of teal and gold arriving intact. The dissipating portion dwarfs the surviving stream. Below the dissolving mist, faint cracking patterns spread like fractures in glass, representing compliance violations cascading from the waste. His expression is sober and resolute, bearing witness to the scale of loss. Warm open workspace with frosted glass walls and tall windows filtering golden hour light. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "stats",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 8,
+      "heading": "Learning Culture and Retention",
+      "bullets": [
+        "Companies with strong learning culture achieve 57 percent retention",
+        "Strong learning cultures produce 23 percent internal mobility",
+        "Seven in ten employees say learning improves organizational connection",
+        "Employee replacement costs range from 50 to 200 percent of salary"
+      ],
+      "narration": "LinkedIn's 2024 data shows companies with strong learning culture achieve 57 percent retention and 23 percent internal mobility. Seven in ten employees say learning improves their organizational connection. Every departing employee costs 50 to 200 percent of annual salary to replace. Poor design drives disengagement with cascading costs.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An African American female training director in her 60s with warm dark skin and natural silver hair, wearing a teal blazer over cream top. A luminous web of interconnected teal threads forms a warm orbital structure — people-shaped nodes of amber light nestled within it, held in place by the learning culture web. Some nodes glow steadily, rooted and connected. But at the edges, several nodes detach and drift away into cool gray emptiness, each trailing a long expensive wake of dissolving golden particles representing the enormous replacement cost bleeding away. Her expression conveys urgent wisdom about what is at stake. Softly-lit research laboratory with warm wood surfaces and architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 20
+    },
+    {
+      "sceneNumber": 9,
+      "heading": "The Design Quality Scorecard",
+      "bullets": [
+        "Five evidence-based dimensions drawn from all five studies",
+        "Evaluates design quality before deployment, not outcomes after",
+        "Predicts training success using research-backed criteria",
+        "Transforms opinion into structured evidence-based analysis"
+      ],
+      "narration": "The Design Quality Scorecard synthesizes evidence from all five studies into five predictive dimensions. Instead of waiting to measure results after delivery, you evaluate whether the design makes success likely before deployment. Opinion becomes evidence-based analysis.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Hispanic Latino male cognitive scientist in his 30s with warm brown skin and dark hair swept back, wearing a crisp white shirt with sleeves rolled. Five translucent crystalline facets arranged like a prism float before him — each face catching and refracting teal and amber light differently, each facet representing a distinct evaluative dimension. Together they form a complete lens, and where all five refractions converge on the far side, a single beam of pure warm golden light emerges — prediction crystallized from evidence. Faint ghost-like opinion clouds dissolve in the light's path. His expression is one of inventive pride, presenting a new instrument. Warm analytics space with frosted glass walls, soft golden hour light spilling through tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 10,
+      "heading": "Five Dimensions of Quality",
+      "bullets": [
+        "Cognitive Design — dual coding and cognitive load management",
+        "Visual Design — typography, white space, color, and hierarchy",
+        "Conceptual Framework — coherent metaphor and schema activation",
+        "Interactivity and Engagement Architecture complete the model"
+      ],
+      "narration": "Five dimensions. Cognitive Design: dual coding and load management. Visual Design: typography, white space, and hierarchy. Conceptual Framework: coherent metaphor reducing processing effort. Interactivity Architecture: meaningful CCAF-based interactions. Engagement Architecture: emotional design, personalization, and motivation mechanics.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An Asian American female instructional designer in her 40s with warm skin and dark hair in a low bun, wearing a charcoal blazer over ivory blouse. Five distinct floating translucent elements orbit slowly around a central luminous core — a dual-channel ribbon of intertwined visual and verbal streams for cognitive design, a precisely layered transparent panel with harmonious spacing for visual design, a glowing metaphorical key-shape for conceptual framework, interlocking teal gears for interactivity architecture, and a warm pulsing amber heartbeat wave for engagement architecture. Each element is unique in form yet connected to the core by golden threads. Her expression is one of systematic mastery surveying the complete model. Modern research workspace with warm wood surfaces, frosted glass walls, architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "stats",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 11,
+      "heading": "The Full Body of Evidence",
+      "bullets": [
+        "Dual coding and load management dictate what the brain retains",
+        "White space, color, and hierarchy serve as cognitive tools",
+        "Passive learners are 1.5 times more likely to fail across 225 studies",
+        "Design-invested approaches achieve three to four times higher completion"
+      ],
+      "narration": "The picture is remarkably clear. Dual coding and load management dictate retention. White space and color are cognitive tools. Metaphor reduces processing effort. Freeman's 225 studies showed passive learners are 1.5 times more likely to fail. Design-invested approaches achieve three to four times higher completion.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Caucasian male design researcher in his 50s with warm skin and auburn hair, wearing a charcoal blazer over white shirt. A translucent mosaic wall assembles itself in the air — dozens of evidence fragments from different studies clicking into place like puzzle pieces, each glowing with its own hue of teal or amber. On one side, passive figures sit motionless in cool gray, slowly dimming. On the other side, actively engaged figures move through the luminous mosaic, their forms brightening with each piece they interact with, growing three to four times more radiant than their passive counterparts. His expression is one of synthesizing conviction, seeing the full picture come together. Warm design studio with soft wood furniture, frosted glass partitions, and tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 12,
+      "heading": "Design Is the X-Factor",
+      "bullets": [],
+      "narration": "Design is not decoration. It is not a nice-to-have. It is the mechanism through which training either works or fails — the variable that determines whether billions of dollars produce skilled employees or expensive shelf-ware that no one completes.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A South Asian female engagement specialist in her 60s with warm brown skin and dark hair with silver at temples, wearing a teal blazer over white top. A massive translucent lever mechanism floats in the scene — on one side of the fulcrum, a heavy mass of dull gray investment sits inert and unmoving. On the other side, a single luminous amber and teal element shaped like a design compass presses down, and the entire gray mass lifts and transforms into radiant golden light as it rises. The small design element moves mountains of investment from waste to impact. The fulcrum itself glows where force is applied. Her expression is fierce and unwavering, embodying the certainty that design is the decisive variable. Warm gallery-like space with soft ambient lighting and frosted glass walls. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Dynamic centered composition with diagonal energy. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "diagonal",
+      "duration": 15
+    },
+    {
+      "sceneNumber": 13,
+      "heading": "You Experienced the Evidence",
+      "bullets": [],
+      "narration": "Traditional eLearning achieves 20 to 30 percent completion — yet here you are, nearly finished. This course was designed using every principle it teaches: dual coding, load management, metaphor, interactivity, and emotional design. You did not just read about them. You experienced them. Your engagement is the final data point.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Middle Eastern male researcher in his 30s with warm olive skin and dark hair neatly styled, wearing a navy blazer with white shirt. He stands at the near end of a long translucent pathway that stretches behind him — almost entirely traversed, glowing warmly with amber and teal light along its full length. Far behind at the start, faint ghostly outlines of those who abandoned the journey have dissolved away. He remains solid and luminous, a living data point. Around him, five translucent principle-icons orbit gently — a dual channel, balanced scales, a metaphor bridge, interlocking gears, and a warm heartbeat wave — the very tools that carried him here. His expression is one of reflective realization, understanding he is the proof. Warm open workspace with frosted glass walls and tall windows filtering golden hour light. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "quote-floating",
+      "duration": 14
+    },
+    {
+      "sceneNumber": 14,
+      "heading": "Take What You Found",
+      "bullets": [],
+      "narration": "You entered The Design Lab asking why training fails despite massive investment. Now you have the answer and evidence to prove it. You carry the scorecard, the ROI data, and the cognitive science to speak evidence instead of opinion. Your research is complete. Go change how your organization designs training.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A multiracial female experience designer in her 40s with warm skin tones and wavy hair, wearing a teal blazer over cream top. She strides forward through open double doors of frosted glass, stepping from the warm interior of the Design Lab into a vast bright horizon beyond. In her wake, five luminous artifacts float alongside her like carried treasures — a crystalline scorecard prism, a branching ROI canopy in miniature, a dual-coding ribbon, a constellation of evidence nodes, and a warm engagement pulse. The light ahead is golden and expansive, full of possibility. Behind her, the lab glows with warm gratitude for the journey completed. Her expression is empowered and forward-looking, carrying evidence into the world. Softly-lit research laboratory with warm wood surfaces and architectural plants giving way to open golden horizon. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered empowering composition with forward momentum. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "final",
+      "duration": 14
+    }
+  ]
+}

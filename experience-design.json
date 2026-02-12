@@ -1,0 +1,492 @@
+{
+  "version": "1.0",
+  "projectId": "TheXFactor",
+  "courseTitle": "The X-Factor: Why Design Is the Missing Piece in Learning",
+  "createdAt": "2026-02-10T00:00:00Z",
+
+  "experienceMetaphor": {
+    "name": "The Design Lab",
+    "concept": "A modern research facility where learning design is studied like a science",
+    "worldDescription": "Learners are researchers entering The Design Lab — an aspirational, glass-and-light workspace where evidence about learning design is examined, tested, and proven. Each module is a Study. Each lesson is an Observation. The lab is not cold or sterile — it is the kind of environment you'd see in a Netflix documentary about innovation: precise, warm, modern, and deeply human. The lab mirrors what Design X-Factor does when working with clients — research the audience, analyze the content, experiment with metaphors, and design the experience.",
+    "emotionalArc": {
+      "beginning": "Curiosity — 'Something is wrong with how we build training. Let's investigate.'",
+      "middle": "Discovery — 'The research is overwhelming. Design is not decoration — it is how the brain works.'",
+      "end": "Conviction — 'The evidence is clear. I know what to look for and why it matters.'"
+    },
+    "progressionNarrative": "Researchers move through five Studies, each building on the last. They start with the problem (Study 1), understand the science (Study 2), examine the tools (Study 3), experience the difference (Study 4), and confront the evidence (Study 5). Each Study concludes with an Analysis Check — not a quiz, but a test of whether the researcher can correctly interpret the data."
+  },
+
+  "toneAndVoice": {
+    "voice": "Knowledgeable peer and research guide — not a lecturer, not a salesperson",
+    "voiceDescription": "Speaks like a respected colleague sharing fascinating research findings over coffee. Confident but not arrogant. Curious but not naive. The kind of voice that says 'Let me show you what the research says' rather than 'You should do this.'",
+    "tone": "Intellectually engaging, evidence-driven, warm, subtly provocative",
+    "toneDescription": "The tone of a compelling documentary narrator who respects the audience's intelligence. Asks questions before giving answers. Lets data speak first, then interprets. Occasionally challenges assumptions with a raised eyebrow, not a pointed finger.",
+    "formalityLevel": 3,
+    "formalityDescription": "Professional but conversational — the formality of a well-written article in Harvard Business Review, not a textbook or a blog post. Smart without being academic.",
+    "person": "second",
+    "personUsage": "Address the learner as 'you' when guiding discovery. Use 'we' when discussing shared professional challenges. Use 'researchers have found' when citing evidence — letting the data carry authority, not the narrator.",
+    "readingLevel": "10th grade",
+    "readingLevelNotes": "Accessible to all professionals. Technical terms (cognitive load, dual coding, etc.) are always introduced with plain-language definitions. The research should feel illuminating, not intimidating."
+  },
+
+  "contentLanguageGuidelines": {
+    "metaphorConsistency": {
+      "study1": "Use 'investigate,' 'examine,' 'the data shows,' 'initial findings suggest'",
+      "study2": "Use 'the evidence reveals,' 'research confirms,' 'under the microscope,' 'when we look closer'",
+      "study3": "Use 'our analysis shows,' 'the specimens demonstrate,' 'side by side,' 'observe the difference'",
+      "study4": "Use 'the experiment proves,' 'in practice,' 'when applied,' 'the results are clear'",
+      "study5": "Use 'our findings confirm,' 'the evidence is conclusive,' 'the data speaks for itself'"
+    },
+    "colorPsychologyMapping": {
+      "teal": "#00B4D8 — Discovery, clarity, the 'aha' moment. Used for highlights, active states, key data points, and moments of insight.",
+      "amber": "#F7A325 — Breakthrough, importance, warning. Used sparingly for critical findings, important callouts, and 'pay attention' moments.",
+      "charcoal": "#1A1A2E — Sophistication, the dark room of the lab, depth. Used for backgrounds and primary containers.",
+      "white": "#F8F9FA — Lab precision, clarity, breathing room. Used for content areas and whitespace.",
+      "emerald": "#2E7D32 — Confirmed hypothesis, correct analysis. Used for success states and confirmed findings.",
+      "coral": "#E63946 — Disproven hypothesis, try again. Used for error states and common misconceptions."
+    },
+    "imageryToContent": {
+      "style": "Syd Mead futurism illustration — every visual is part of the illustrated world, not photography. Content imagery shows concepts as physical specimens, holographic displays, and interactive artifacts within the lab environment.",
+      "mood": "Aspirational, futuristic, warm, wonder-driven. The lab is a place of discovery — chrome precision with golden hour warmth.",
+      "metaphoricalConcepts": "Course concepts as suspended glass cylinder specimens, holographic brain models with glowing neural pathways, before/after design comparisons as side-by-side specimens, data visualizations as floating teal/amber holographic panels, design principles as physical artifacts on observation rails"
+    },
+    "visualDensityToContent": {
+      "whitespace": "Generous — the course must practice what it preaches. If Module 3 teaches white space, the layout must embody it.",
+      "typography": "Clean Inter font with strong visual hierarchy. Headings are bold and clear. Body text is readable and well-spaced. The hierarchy itself teaches the principle.",
+      "contentPacing": "Short paragraphs (3-4 sentences max). Frequent visual breaks. Data visualizations serve as both content and breathing room. Every principle is demonstrated, not just described."
+    },
+    "metaDesignRules": [
+      "Every visual design choice in this course must be intentional and defensible by the research it presents",
+      "When the course discusses a principle, the current page should exemplify it",
+      "Subtle callout moments: 'Notice how the layout you're looking at right now uses the spatial contiguity principle we just discussed.'",
+      "These meta-moments should feel like discoveries, not lectures — the learner notices, then the course confirms"
+    ]
+  },
+
+  "terminologySubstitutions": [
+    { "generic": "course", "custom": "research program", "rationale": "Aligns with lab metaphor" },
+    { "generic": "module", "custom": "study", "rationale": "Each module is a research study" },
+    { "generic": "lesson", "custom": "observation", "rationale": "Each lesson is an observation within a study" },
+    { "generic": "quiz", "custom": "analysis check", "rationale": "Testing interpretation of evidence, not recall" },
+    { "generic": "student", "custom": "researcher", "rationale": "Learner is a researcher, not a passive student" },
+    { "generic": "teacher", "custom": "research guide", "rationale": "Voice is a guide, not an instructor" },
+    { "generic": "introduction", "custom": "briefing", "rationale": "Lab briefing before investigation" },
+    { "generic": "summary", "custom": "findings", "rationale": "Conclusion of research" },
+    { "generic": "next", "custom": "proceed to next observation", "rationale": "Navigation language" },
+    { "generic": "complete", "custom": "findings confirmed", "rationale": "Completion language" },
+    { "generic": "progress", "custom": "research progress", "rationale": "Progress language" },
+    { "generic": "final exam", "custom": "final findings assessment", "rationale": "Final assessment framing" }
+  ],
+
+  "visualIdentity": {
+    "colorPalette": {
+      "primary": {
+        "main": "#1A1A2E",
+        "light": "#2D2D44",
+        "dark": "#0F0F1A",
+        "name": "Lab Dark — Sophistication & Depth"
+      },
+      "secondary": {
+        "main": "#00B4D8",
+        "light": "#48CAE4",
+        "dark": "#0096B7",
+        "name": "Discovery Teal — Clarity & Insight"
+      },
+      "accent": {
+        "main": "#F7A325",
+        "light": "#F9B84D",
+        "dark": "#D98D1B",
+        "name": "Insight Amber — Breakthrough & Importance"
+      },
+      "neutral": {
+        "white": "#F8F9FA",
+        "lightGray": "#ECEFF1",
+        "midGray": "#B0BEC5",
+        "coolGray": "#6C7A89",
+        "darkGray": "#37474F"
+      },
+      "semantic": {
+        "success": "#2E7D32",
+        "successLight": "#E8F5E9",
+        "warning": "#F7A325",
+        "warningLight": "#FFF8E1",
+        "error": "#E63946",
+        "errorLight": "#FFEBEE",
+        "info": "#00B4D8",
+        "infoLight": "#E0F7FA"
+      },
+      "backgrounds": {
+        "primary": "#F8F9FA",
+        "secondary": "#ECEFF1",
+        "dark": "#1A1A2E",
+        "card": "#FFFFFF",
+        "codeBlock": "#2D2D44"
+      }
+    },
+
+    "typography": {
+      "headingFont": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "bodyFont": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "monoFont": "'JetBrains Mono', 'Fira Code', 'Consolas', monospace",
+      "headingWeight": "700",
+      "subheadingWeight": "600",
+      "bodyWeight": "400",
+      "captionWeight": "300",
+      "scale": {
+        "h1": "clamp(2rem, 4vw, 3rem)",
+        "h2": "clamp(1.5rem, 3vw, 2.25rem)",
+        "h3": "clamp(1.25rem, 2.5vw, 1.75rem)",
+        "body": "1rem (16px)",
+        "caption": "0.875rem (14px)",
+        "small": "0.75rem (12px)"
+      }
+    },
+
+    "imagery": {
+      "styleName": "Syd Mead Futurism — Illustrated",
+      "styleDescription": "Syd Mead-inspired futurism meets warm character-driven illustration. NOT photography, NOT photorealistic renders, NOT stock imagery. This is a fully illustrated world — architectural precision with human warmth, marker rendering style, clean linework. Think: concept art for a utopian research facility, rendered with the soul of Studio Ghibli and the precision of Syd Mead.",
+      "productionTool": "z-image (primary), supplemented by other AI image generation as needed",
+      "rendering": "Illustrated — clean linework with marker rendering style. Precise architectural perspective for environments. Warm color washes. Visible brushwork where appropriate. Character faces are expressive and distinctive, not generic.",
+      "subjects": "Researchers (diverse professionals) interacting with suspended glass specimen cylinders, holographic data displays, chrome observation rails, curved glass control surfaces. Each module's content visualized as a physical specimen the researcher examines.",
+      "mood": "Aspirational, futuristic, warm, intellectually stimulating. The lab is a place of wonder and discovery — not sterile or cold. Golden hour warmth balances the chrome precision.",
+      "colorTreatment": "Deep charcoal (#1A1A2E) architectural environments. Discovery teal (#00B4D8) holographic glow on specimens and data displays. Insight amber (#F7A325) from sunset lighting and accent elements. Chrome and brushed aluminum surfaces catch both warm and cool light.",
+
+      "primaryStyle": {
+        "name": "Syd Mead Futurism",
+        "promptPrefix": "Syd Mead inspired futurism, industrial design illustration, marker rendering style, precise perspective",
+        "useFor": "Landing page, lesson hero images, module illustrations, marketing materials, video thumbnails",
+        "keyElements": [
+          "Suspended glass specimen cylinders containing holographic visualizations",
+          "Chrome observation rails and brushed aluminum fixtures",
+          "Curved glass control surfaces and workstations",
+          "Floor-to-ceiling windows with golden hour cityscape",
+          "Floating holographic data panels with teal/amber glow",
+          "Character(s) present and actively engaged with specimens"
+        ]
+      },
+      "secondaryStyle": {
+        "name": "Loish Painterly",
+        "promptPrefix": "Loish inspired illustration, soft painterly brushwork, warm skin tones, flowing curves, character-focused composition",
+        "useFor": "Emotional/transitional moments, course intro, completion scenes, persona illustrations, reflection prompts",
+        "keyElements": [
+          "Softer, warmer atmosphere than primary style",
+          "Stronger character focus — personality and expression",
+          "Floating design elements as organic/magical forms (jellyfish-like)",
+          "Threshold/doorway compositions for entry moments",
+          "Warm golden light diffusing through the space"
+        ]
+      },
+      "navigationStyle": {
+        "name": "Dark Blueprint Schematic",
+        "description": "Top-down architectural blueprint of the lab facility, dark background with teal wireframe lines. Module stations shown as glowing circular nodes connected by a progression path. Active module glows amber, completed modules glow teal, locked modules are dimmed. Research progress gauge in corner.",
+        "useFor": "Course navigation/map component",
+        "implementation": "Can be built as interactive SVG overlay on a static illustrated background"
+      },
+
+      "approvedStyles": [
+        "Syd Mead futurism — character at observation rail examining specimens",
+        "Loish painterly — character entering or discovering the lab",
+        "Dark blueprint schematic — top-down navigation map",
+        "Holographic data visualization — floating teal/amber displays",
+        "Glass cylinder specimens — course concepts as physical artifacts to examine",
+        "Before/after specimen comparison — two cylinders side by side",
+        "Blueprint-to-reality transformation — wireframe materializing into 3D (for video/animation)"
+      ],
+
+      "avoidList": [
+        "Stock photography of any kind — no real photos of offices, people, or workspaces",
+        "Photorealistic renders — this is an illustrated world, not a 3D render",
+        "Generic UI/UX mockup screenshots — the course IS the UI, don't show fake interfaces",
+        "Flat vector illustrations or clipart — too simple, no atmosphere",
+        "Standard corporate imagery — conference rooms, handshakes, laptops on desks",
+        "Text rendered within hero images — text lives in the UI layer, not the illustration",
+        "Overly busy compositions — the illustration should have clear focal points",
+        "Literal lab coats and test tubes — this is a design research lab, not a chemistry lab",
+        "Dark/moody cyberpunk — the futurism here is warm and utopian, not dystopian"
+      ],
+
+      "promptTemplates": {
+        "moduleHero": "Syd Mead inspired futurism, industrial design illustration. A professional [character description] stands at/inside [location in lab]. [Key visual element — what specimen or display they're examining, specific to the module topic]. [Secondary visual details — supporting elements, other displays visible]. Sunset cityscape visible through floor-to-ceiling curved windows. Chrome fixtures, brushed aluminum, warm golden hour lighting mixing with cool teal holographic glow. Clean illustration linework, marker rendering style, precise perspective. Color palette: deep charcoal (#1A1A2E) environment, discovery teal (#00B4D8) and insight amber (#F7A325) as accent lighting.",
+        "emotionalMoment": "Loish inspired illustration, soft painterly brushwork. A [character description] [action — entering, discovering, reflecting]. [Environment description with warm lighting]. [Floating design elements as organic/magical forms]. Warm skin tones, flowing curves, character-focused composition with personality. Soft cyan and amber holographic glow. Golden hour light filtering through [architectural element].",
+        "specimenComparison": "Syd Mead inspired futurism, industrial design illustration. Two large suspended glass specimen cylinders side by side. The left cylinder contains [the 'before' version — described specifically]. The right cylinder contains [the 'after' version — described specifically]. [Character observing/comparing]. Floating holographic comparison panel between them. Chrome lab environment, teal and amber holographic glow, marker rendering style."
+      }
+    }
+  },
+
+  "terminology": {
+    "course": "Research Program",
+    "module": "Study",
+    "lesson": "Observation",
+    "quiz": "Analysis Check",
+    "progress": "Research Progress",
+    "complete": "Findings Confirmed",
+    "resources": "Research References",
+    "custom": {
+      "studyLabel": "Study {N}",
+      "observationLabel": "Observation {N}.{M}",
+      "analysisCheck": "Analysis Check",
+      "briefing": "The Briefing",
+      "findings": "The Findings",
+      "metaMoment": "Notice This",
+      "labExercise": "Lab Exercise",
+      "labSpecimen": "Lab Specimen",
+      "researchNote": "Research Note",
+      "dataPoint": "Data Point"
+    }
+  },
+
+  "learnerJourney": {
+    "navigationModel": "linear-progressive",
+    "progressionType": "study-based-sequential",
+    "levels": [
+      {
+        "id": "briefing",
+        "title": "The Briefing",
+        "study": "Study 1",
+        "unlockedAt": "course-start",
+        "description": "The Hidden Problem — investigating why training fails"
+      },
+      {
+        "id": "study-2",
+        "title": "Study 2: How the Brain Learns",
+        "study": "Study 2",
+        "unlockedAt": "study-1-complete",
+        "description": "Cognitive science foundations"
+      },
+      {
+        "id": "study-3",
+        "title": "Study 3: The Design Principles That Matter",
+        "study": "Study 3",
+        "unlockedAt": "study-2-complete",
+        "description": "Visual design elements and metaphor"
+      },
+      {
+        "id": "study-4",
+        "title": "Study 4: From Watching to Doing",
+        "study": "Study 4",
+        "unlockedAt": "study-3-complete",
+        "description": "Interactivity and experience design"
+      },
+      {
+        "id": "findings",
+        "title": "The Findings",
+        "study": "Study 5",
+        "unlockedAt": "study-4-complete",
+        "description": "The evidence and your evaluation framework"
+      }
+    ],
+    "motivationalMechanics": [
+      "Progressive study completion with research progress indicator",
+      "Each Analysis Check reveals a 'finding' — building toward a complete evidence portfolio",
+      "Meta-design moments create a sense of discovery throughout",
+      "The final exercise gives learners a practical tool they can use immediately"
+    ]
+  },
+
+  "lessonDesign": {
+    "layout": "clean-editorial-focused",
+    "headerStyle": {
+      "type": "illustrated-hero-with-specimen",
+      "aspectRatio": "16:9",
+      "style": "Syd Mead futurism illustration — each lesson has a unique hero showing a researcher examining that lesson's specific concept as a glass cylinder specimen or holographic display. The illustration is the entry point into the lesson's world.",
+      "overlay": "gradient-dark-to-transparent from bottom, allowing UI text to sit over the illustration",
+      "titlePosition": "bottom-left over gradient overlay",
+      "studyNumber": "Floating holographic study number integrated into the illustration (not overlaid as text)"
+    },
+    "contentWidth": "720px",
+    "readingExperience": {
+      "fontSize": "16px",
+      "lineHeight": "1.7",
+      "paragraphSpacing": "1.5rem",
+      "fontFamily": "Inter",
+      "maxWidth": "65ch per line for optimal readability"
+    },
+    "specialPatterns": {
+      "dataPoint": {
+        "placement": "inline-highlighted",
+        "style": "Teal left-border card with prominent statistic and source citation",
+        "purpose": "Highlight key research data points"
+      },
+      "labSpecimen": {
+        "placement": "full-width-comparison",
+        "style": "Side-by-side before/after with 'under examination' frame",
+        "purpose": "Design comparison exercises"
+      },
+      "metaMoment": {
+        "placement": "inline-callout",
+        "style": "Amber left-border card with 'Notice This' label",
+        "purpose": "Moments where the course references its own design"
+      },
+      "researchNote": {
+        "placement": "inline-aside",
+        "style": "Light gray background with researcher/study citation",
+        "purpose": "Academic source references"
+      }
+    }
+  },
+
+  "interactionPatterns": {
+    "preferredComponents": [
+      {
+        "component": "before-after-comparison",
+        "useCase": "Showing same content with different design treatments as 'lab specimens'"
+      },
+      {
+        "component": "design-evaluation",
+        "useCase": "Learner evaluates a design against principles just learned"
+      },
+      {
+        "component": "data-interpretation",
+        "useCase": "Presenting research data and asking learner to draw conclusions"
+      },
+      {
+        "component": "reflection-prompt",
+        "useCase": "Connecting research findings to the learner's own professional experience"
+      },
+      {
+        "component": "design-scorecard",
+        "useCase": "Final exercise: comprehensive evaluation using the full framework"
+      }
+    ],
+    "feedbackStyle": {
+      "correct": "Affirming with evidence — 'Correct. The research confirms that...'",
+      "incorrect": "Redirecting with curiosity — 'Not quite. Consider what Mayer's research tells us about...'",
+      "tone": "Collegial and evidence-based — treating the learner as a fellow researcher"
+    },
+    "assessmentPhilosophy": {
+      "formative": "Analysis Checks after each Study — testing evidence interpretation, not memorization",
+      "summative": "Final Findings assessment synthesizing all research into applied evaluation",
+      "passingScore": 70,
+      "retryPolicy": "unlimited-with-evidence-based-feedback"
+    }
+  },
+
+  "accessibilityRequirements": {
+    "wcagLevel": "AA",
+    "colorContrast": {
+      "normalText": "4.5:1 minimum",
+      "largeText": "3:1 minimum",
+      "uiComponents": "3:1 minimum"
+    },
+    "keyboardNavigation": "Full support required",
+    "screenReaderSupport": {
+      "imageDescriptions": "Describe both the visual content and its instructional purpose",
+      "dataVisualizations": "Full text description of data and findings",
+      "interactiveComponents": "ARIA labels describing the exercise purpose and instructions"
+    },
+    "motionPreferences": "Respect prefers-reduced-motion for all transitions and animations",
+    "readingLevel": "10th grade or below for core content; technical terms always defined in context"
+  },
+
+  "brandingContext": {
+    "primaryBrand": "Design X-Factor",
+    "website": "designxfactor.com",
+    "logoPlacement": "Top left: Design X-Factor logo",
+    "brandColors": {
+      "primary": "#1A1A2E",
+      "accent": "#00B4D8"
+    },
+    "brandVoice": "The course demonstrates the brand's capability through its own quality — it never directly sells or promotes. The existence of the course IS the proof."
+  },
+
+  "audienceAdaptation": {
+    "primary": "L&D professionals and training decision-makers",
+    "secondary": ["Instructional designers", "HR leaders", "Corporate executives"],
+    "adaptationNotes": {
+      "ldProfessionals": "Speak to their daily frustrations — they know something is wrong but need the vocabulary and data to name it",
+      "instructionalDesigners": "Give them the research ammunition to advocate for design investment",
+      "hrLeaders": "Lead with business impact — ROI, completion rates, measurable outcomes",
+      "executives": "Frame as competitive advantage and cost reduction through effectiveness"
+    }
+  },
+
+  "sourceContentPreservation": {
+    "approach": "new-development-research-based",
+    "preserveExactly": [],
+    "enhanceWithMetaphor": [
+      "All content framed through The Design Lab investigation metaphor",
+      "Research findings presented as lab discoveries",
+      "Design principles demonstrated through the course's own design"
+    ],
+    "replaceWithNewStyle": []
+  },
+
+  "visualStyleGuide": {
+    "overview": "This course uses a fully illustrated visual language — no photography, no stock images, no photorealistic renders. Every image exists within the same illustrated world: The Design Lab, a utopian research facility rendered in Syd Mead-inspired futurism with warm character-driven energy.",
+    "productionPipeline": {
+      "primaryTool": "z-image",
+      "fallbackTools": ["Gemini image generation", "other AI image generation"],
+      "outputFormat": "PNG, minimum 1920x1080 for hero images, 1080x1080 for square specimens",
+      "consistencyNotes": "All images must share the same illustrated style, color palette, and environmental vocabulary (chrome, glass cylinders, holographic displays, golden hour lighting). Characters should be diverse professionals — not the same person repeated."
+    },
+    "imageCategories": {
+      "landingHero": {
+        "count": 1,
+        "style": "Syd Mead futurism — wide establishing shot of the full lab with 5 visible research stations",
+        "aspectRatio": "16:9 or 21:9"
+      },
+      "moduleHeroes": {
+        "count": 5,
+        "style": "Syd Mead futurism — researcher examining module-specific specimen",
+        "aspectRatio": "16:9"
+      },
+      "lessonHeroes": {
+        "count": 8,
+        "style": "Syd Mead futurism — zoomed into specific station, lesson-specific content visible",
+        "aspectRatio": "16:9"
+      },
+      "emotionalMoments": {
+        "count": "2-3",
+        "style": "Loish painterly — threshold/entry, completion, reflection",
+        "aspectRatio": "16:9"
+      },
+      "navigationMap": {
+        "count": 1,
+        "style": "Dark blueprint schematic — top-down lab map with module nodes",
+        "aspectRatio": "16:9"
+      },
+      "specimenComparisons": {
+        "count": "3-5 as needed",
+        "style": "Syd Mead futurism — side-by-side glass cylinders with before/after content",
+        "aspectRatio": "16:9 or 1:1"
+      }
+    }
+  },
+
+  "designResearchRequirement": {
+    "purpose": "MANDATORY step before defining any visual direction for a new course. The visual style must emerge from studying existing course designs across the portfolio, NOT from generic design assumptions.",
+    "process": [
+      "Step 1: Review ALL existing course design folders (designideas, design, etc.) across the portfolio",
+      "Step 2: Review the ImageStyleIdeas folder for approved illustration styles and production tool capabilities",
+      "Step 3: Identify the company's design DNA — immersive illustrated worlds, NOT stock photography or flat UI",
+      "Step 4: Study how each existing course creates a unique environment metaphor with distinctive navigation",
+      "Step 5: Propose visual direction that is CONSISTENT with the portfolio's creative standard but UNIQUE to this course's metaphor",
+      "Step 6: Generate test images with the ACTUAL production tool (z-image) before finalizing the style guide"
+    ],
+    "referencePaths": {
+      "imageStyleIdeas": "G:/z-CUSTOM_DEV/CourseFuture/designideas/ImageStyleIdeas/",
+      "existingCourseDesigns": [
+        "G:/z-CUSTOM_DEV/CourseFuture/clients/EIE/design-ideas/",
+        "G:/z-CUSTOM_DEV/CourseFuture/clients/AIC/LifeHealthVA/designideas/",
+        "G:/z-CUSTOM_DEV/CourseFuture/clients/FuneralHome/designideas/",
+        "G:/z-CUSTOM_DEV/CourseFuture/clients/VetCourse/design/",
+        "G:/z-CUSTOM_DEV/CourseFuture/clients/z-custom/IPV/designideas/"
+      ]
+    },
+    "criticalRule": "NEVER default to stock photography, photorealistic renders, or generic UI mockups. Every course in this portfolio is an illustrated immersive world. The visual direction must reflect this standard."
+  },
+
+  "designFilesLocation": {
+    "mockups": "designideas/",
+    "htmlPrototypes": [],
+    "imageStyleSamples": [
+      "designideas/Gemini_Generated_Image_14yysa14yysa14yy.png — Landing page cinematic render (Gemini, reference only)",
+      "designideas/Gemini_Generated_Image_q12l9sq12l9sq12l.png — Lesson page dual coding station (Gemini, reference only)",
+      "designideas/Gemini_Generated_Image_kjx08mkjx08mkjx0.png — Navigation map dark blueprint (Gemini, reference only)",
+      "designideas/Gemini_Generated_Image_r3qcx8r3qcx8r3qc.png — Blueprint comes alive concept (Gemini, reference only)",
+      "designideas/Gemini_Generated_Image_ietmtsietmtsietm.png — Loish painterly entry (Gemini, reference only)"
+    ],
+    "approvedGenerations": "z-image generations in Syd Mead and Loish styles — these define the actual production visual language",
+    "portfolioReferences": "See designResearchRequirement.referencePaths for existing course design references"
+  }
+}

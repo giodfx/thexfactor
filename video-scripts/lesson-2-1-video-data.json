@@ -1,0 +1,128 @@
+{
+  "lessonId": "lesson-2-1",
+  "videoTitle": "Two Channels, One Brain",
+  "totalDuration": 152,
+  "sceneCount": 10,
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "heading": "Your Brain Has Two Front Doors",
+      "bullets": [],
+      "narration": "Your brain does not process all incoming information through a single system. It has two specialized channels, one for language and one for images. The researcher who mapped them changed how we think about learning. In this observation, you will discover why this dual architecture transforms everything about how we should design training.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Hispanic Latino male neuroscience researcher in his 30s with warm brown skin and dark hair swept back, wearing a navy blazer with white shirt. A luminous translucent brain floats before him with two distinct glowing doorways carved into its surface — one doorway pulses with flowing teal ribbons representing language streaming inward, the other radiates warm amber light with imagery-like fragments drifting through, both channels distinct yet converging into a shared interior glow. His expression is inviting and intellectually eager, as though welcoming the viewer into a discovery. A warm open workspace with frosted glass walls and tall windows filtering golden hour light. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered commanding composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "intro",
+      "duration": 14
+    },
+    {
+      "sceneNumber": 2,
+      "heading": "Paivio's Dual Coding Theory",
+      "bullets": [
+        "The brain runs two distinct processing subsystems simultaneously",
+        "The verbal system encodes language through mental word representations",
+        "The visual system encodes images through spatial and pictorial representations",
+        "Both systems can work independently or together for stronger memory"
+      ],
+      "narration": "In 1971, cognitive psychologist Allan Paivio proposed something radical. The brain runs two distinct subsystems: one for verbal information and one for nonverbal, image-based information. He called this Dual Coding Theory. The verbal system operates through mental representations of words and linguistic structures. The visual system operates through representations of images and spatial information. When both systems fire on the same concept, you get two separate memory traces instead of one.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An Asian American female cognitive scientist in her 40s with warm skin and dark hair pulled back, wearing a teal blazer over cream top. Two parallel translucent rivers of light flow side by side through the air — one river is composed of flowing teal filaments woven into linguistic structures resembling sentence rhythms and word cadences, the other river streams with warm amber spatial forms, pictorial fragments, and dimensional shapes, and where thin luminous bridges connect the two rivers, each bridge point glows with intensified brilliance showing dual encoding in action. Her expression is fascinated and precise, studying where the two streams intersect. A softly-lit research laboratory with warm wood surfaces and architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 3,
+      "heading": "Why Two Codes Beat One",
+      "bullets": [
+        "Words alone activate a single channel creating one memory trace",
+        "Words paired with relevant visuals activate both channels simultaneously",
+        "Referential connections bind verbal and visual traces together",
+        "The result is a richer, more retrievable memory structure"
+      ],
+      "narration": "When training presents a concept using words alone, only the verbal channel engages. One memory trace. One chance for the concept to stick. But when those words are paired with a relevant diagram or visual model, both channels engage simultaneously. The verbal system encodes the explanation. The visual system encodes spatial relationships and imagery. Referential connections form between the two, binding them into a richer, more retrievable memory. This is not about aesthetics. It is cognitive architecture.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Caucasian male design researcher in his 50s with warm skin and auburn hair, wearing a charcoal blazer over teal shirt. Two floating memory spheres hang in contrast — one sphere is thin and translucent with a single fragile teal thread inside representing a lone verbal trace, while beside it a second sphere is dense and luminous, woven with interlocking teal and amber filaments that cross-reference each other in a rich three-dimensional web, glowing with retrievable warmth, visibly stronger and more resilient than the solitary strand. His expression is measured and persuasive, gesturing between the two spheres to illustrate the contrast. A warm analytics space with frosted glass walls, soft golden hour light spilling through tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 17
+    },
+    {
+      "sceneNumber": 4,
+      "heading": "The Picture Superiority Effect",
+      "bullets": [
+        "Hear information alone and recall drops to ten percent after three days",
+        "Pair that information with a relevant image and retention reaches sixty-five percent",
+        "A six point five times improvement from one design decision",
+        "Replicated across decades of cognitive psychology research"
+      ],
+      "narration": "Dual Coding Theory tells you why visuals matter. The Picture Superiority Effect shows you how much. John Medina, developmental molecular biologist and author of Brain Rules, synthesized the research. Hear a piece of information and you will remember about ten percent of it three days later. But pair a relevant image with that information, and retention jumps to approximately sixty-five percent. That is a six point five times improvement from adding one design element.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A South Asian female data scientist in her 60s with warm brown skin and dark hair in a loose braid, wearing a charcoal blazer over ivory blouse. Two luminous towers rise from the same base — the first tower is stunted and pale, a thin column of fading cool gray light that barely rises before tapering off, while beside it the second tower erupts upward in a magnificent pillar of layered amber and teal light, soaring dramatically higher, its surface alive with embedded pictorial fragments that shimmer and reinforce the structure from within. Her expression is struck with the magnitude of difference, eyebrows lifted in emphasis. A modern research workspace with warm wood surfaces, frosted glass walls, architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 17
+    },
+    {
+      "sceneNumber": 5,
+      "heading": "Thirteen Milliseconds",
+      "bullets": [],
+      "narration": "The speed advantage of visual processing is even more dramatic. In 2014, MIT researchers led by Mary Potter found that the brain can identify complex visual scenes in as little as thirteen milliseconds. For context, a single eye blink takes three hundred milliseconds. The visual channel is not secondary. It is extraordinarily fast, processing meaning before conscious awareness even begins.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Middle Eastern male researcher in his 30s with warm olive skin and dark hair neatly styled, wearing a crisp white shirt with sleeves rolled. A burst of translucent imagery exploding outward from a single luminous point — abstract scene fragments radiating like a shattered prism catching teal and amber light, each fragment a fleeting snapshot of visual meaning that the eye captures instantly, the whole explosion frozen in a split-second moment of recognition far faster than the slow blink of an amber eyelid shape drifting closed nearby. His expression is awestruck and energized, caught in the revelation of speed. A warm design studio with soft wood furniture, frosted glass partitions, and tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Dynamic centered composition with diagonal energy. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "diagonal",
+      "duration": 13
+    },
+    {
+      "sceneNumber": 6,
+      "heading": "First Impressions Are Instant",
+      "bullets": [
+        "The visual system processes meaning before conscious awareness activates",
+        "Previous estimates placed visual recognition at one hundred milliseconds",
+        "The MIT study cut that threshold by nearly an order of magnitude",
+        "A cluttered training screen creates a negative impression in milliseconds"
+      ],
+      "narration": "The implication for learning design is profound. When a learner opens a cluttered, text-heavy training module, their visual system has already processed that chaos and formed a first impression in milliseconds, before they read a single word. Previous research placed the minimum visual recognition time at around one hundred milliseconds. Potter's study cut that by nearly an order of magnitude, providing evidence that the brain identifies complex stimuli through an initial neural wave that does not require a feedback loop.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A multiracial female learning strategist in her 40s with warm skin tones and wavy hair, wearing a navy blazer over cream top. A translucent rectangular screen floats before her showing a dense, chaotic mass of overlapping gray shapes and cluttered noise — and from the viewer's eye a single lightning-fast neural pulse of amber light shoots toward the screen, instantly painting the chaos with a visceral reaction glow of harsh red-orange at the edges before a single word can be processed, the first impression already formed in the flash of a teal synaptic spark. Her expression is knowing and concerned, understanding the millisecond judgment that just occurred. A warm gallery-like space with soft ambient lighting and frosted glass walls. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 16
+    },
+    {
+      "sceneNumber": 7,
+      "heading": "Most Training Ignores the Evidence",
+      "bullets": [
+        "The majority of corporate training is built around walls of text",
+        "Stock photos of smiling people do not create meaningful dual coding",
+        "Relevant explanatory visuals encode concepts through the visual channel",
+        "Process diagrams and annotated illustrations trigger the dual-code advantage"
+      ],
+      "narration": "If the evidence is this clear, two channels, six point five times retention improvement, thirteen millisecond visual processing, why does most training still look like walls of text? Because organizations treat visuals as decoration. A stock photo here, a corporate logo there. But a stock photo of smiling businesspeople does not create a second memory trace for a compliance procedure. Effective design means creating relevant, explanatory visuals that encode the same concept the text teaches through the visual channel.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An African American male instructional designer in his 50s with warm dark skin and close-cropped hair, wearing a dark blazer with cream shirt. Two contrasting floating panels drift side by side — the left panel is a dull, flat rectangle filled with dense uniform gray blocks and a shallow decorative image that sits disconnected and inert, casting no cognitive light, while the right panel glows with an integrated teal and amber process diagram whose visual elements are woven directly into the content structure, each explanatory illustration sending luminous referential threads into the surrounding knowledge web. His expression is pointed and impassioned, directing attention from the hollow panel to the meaningful one. A warm open workspace with frosted glass walls and tall windows filtering golden hour light. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 16
+    },
+    {
+      "sceneNumber": 8,
+      "heading": "The Measurable Difference",
+      "bullets": [],
+      "narration": "Consider two vendor proposals for the same training content. One delivers text modules with stock photos. The other delivers custom diagrams and annotated process flows tied to each concept. The research is clear. The second vendor is not delivering better-looking content. They are delivering content the brain will encode more deeply and retrieve more reliably. That is a measurable difference, not an aesthetic preference.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Hispanic Latino female evidence analyst in her 60s with warm brown skin and dark hair in a loose bun, wearing a teal blazer over white top. Two translucent proposal documents float at different heights — the lower one is flat and lifeless with a shallow glossy sheen on its surface, its contents fading quickly into gray vapor as it drifts, while the upper one radiates with layered amber and teal depth, annotated visual flows glowing within its pages like living circuitry, sending strong luminous roots downward into a crystalline memory structure that holds firm and bright. Her expression is decisive and authoritative, weighing the two with the precision of measured evidence. A softly-lit research laboratory with warm wood surfaces and architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject on RIGHT SIDE with diagonal visual flow. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "diagonal-badge",
+      "duration": 11
+    },
+    {
+      "sceneNumber": 9,
+      "heading": "This Is Neuroscience, Not Opinion",
+      "bullets": [
+        "Paivio's Dual Coding Theory established in 1971 and refined in 1986",
+        "The Picture Superiority Effect replicated across decades of research",
+        "MIT Potter study confirmed thirteen millisecond visual recognition",
+        "Combining channels creates stronger encoding than either channel alone"
+      ],
+      "narration": "Let us be precise about what you have learned. Paivio's Dual Coding Theory, established in 1971 and refined in 1986, shows the brain processes verbal and visual information through separate channels. The Picture Superiority Effect demonstrates retention jumps from ten percent to sixty-five percent with relevant images. MIT confirmed the brain identifies scenes in thirteen milliseconds. This is not opinion about good design. This is neuroscience about how the brain builds and stores knowledge.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An Asian American male analyst in his 30s with warm skin and dark hair, wearing a charcoal blazer over white shirt. Three luminous evidence pillars stand in a row like scientific monuments — the first is a double helix of intertwined teal and amber strands representing dual coding channels, the second is a soaring amber column with embedded pictorial fragments that dwarf a faint baseline beside it representing the picture superiority effect, and the third is a brilliant pinpoint flash of teal light with radiating speed lines representing millisecond recognition, all three pillars connected at their bases by a unified foundation of warm golden light. His expression is precise and assured, presenting established fact with the calm authority of settled science. A warm analytics space with frosted glass walls, soft golden hour light spilling through tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 16
+    },
+    {
+      "sceneNumber": 10,
+      "heading": "Activate Both Channels",
+      "bullets": [],
+      "narration": "Every key concept deserves both a verbal explanation and a relevant visual that encodes the same information through the second channel. That is the dual coding advantage. In the next observation, you will discover what happens when those two channels hit their processing limits, and how design either respects or overwhelms the brain's working memory. The investigation continues.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Caucasian female design researcher in her 40s with warm skin and auburn hair, wearing a charcoal blazer over white blouse. A luminous concept sphere floats before her, and from opposite sides two channels of light converge upon it — a flowing stream of teal linguistic energy from one side and a stream of warm amber pictorial energy from the other, merging into the sphere and causing it to pulse with amplified brilliance, then ahead of her a corridor opens revealing the faint silhouette of a working memory gateway with both channels pressing toward it, hinting at the challenge to come. Her expression is purposeful and forward-looking, one hand extended toward the glowing sphere as she steps confidently ahead into the next investigation. A modern research workspace with warm wood surfaces, frosted glass walls, architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered empowering composition with forward momentum. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "final",
+      "duration": 14
+    }
+  ]
+}

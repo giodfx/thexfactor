@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "timestamp": "2026-02-11T15:37:54.627Z",
+  "checks": [
+    {
+      "name": "Image File Sizes",
+      "status": "PASS",
+      "message": "All images properly sized (<500KB)"
+    },
+    {
+      "name": "Videos",
+      "status": "WARNING",
+      "message": "No media/videos/ directory found"
+    },
+    {
+      "name": "Audio File Sizes",
+      "status": "PASS",
+      "message": "Audio sizes acceptable"
+    },
+    {
+      "name": "File Naming",
+      "status": "PASS",
+      "message": "All files follow naming conventions"
+    },
+    {
+      "name": "Media Presence",
+      "status": "PASS",
+      "message": "533 media files present"
+    }
+  ],
+  "summary": "PASS with 1 warnings",
+  "details": {
+    "totalImages": 98,
+    "totalVideos": 0,
+    "totalAudio": 435,
+    "oversizedImages": 0,
+    "lowResImages": 0,
+    "largeVideos": 0,
+    "averageImageSize": 194.06967474489795,
+    "averageVideoSize": 0,
+    "averageAudioSize": 1.018728229917329
+  }
+}

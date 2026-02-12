@@ -1,0 +1,65 @@
+{
+  "passed": false,
+  "timestamp": "2026-02-10T16:40:23.401Z",
+  "totalPrompts": 13,
+  "promptsChecked": 13,
+  "issues": [
+    {
+      "promptId": "lesson-1-1",
+      "severity": "ERROR",
+      "category": "Forbidden Text",
+      "message": "Contains text-related keywords: presentation screen",
+      "suggestion": "Remove all text-related keywords. Images should not contain readable text, signs, labels, or charts."
+    },
+    {
+      "promptId": "lesson-1-1",
+      "severity": "ERROR",
+      "category": "Missing Diversity",
+      "message": "Image includes people but lacks diversity keywords",
+      "suggestion": "Add diversity keywords like \"diverse group showing various ethnicities and backgrounds\" or \"inclusive representation with different skin tones\""
+    },
+    {
+      "promptId": "lesson-1-1",
+      "severity": "ERROR",
+      "category": "Forbidden Text",
+      "message": "Contains text-related keywords: slide",
+      "suggestion": "Remove all text-related keywords. Images should not contain readable text, signs, labels, or charts."
+    },
+    {
+      "promptId": "lesson-1-1",
+      "severity": "WARNING",
+      "category": "Missing Positioning",
+      "message": "Template \"split-left\" requires subject on left side",
+      "suggestion": "Add positioning instruction: \"subject positioned on left side\""
+    },
+    {
+      "promptId": "lesson-2-1",
+      "severity": "WARNING",
+      "category": "Missing Positioning",
+      "message": "Template \"split-right\" requires subject on right side",
+      "suggestion": "Add positioning instruction: \"subject positioned on right side\""
+    },
+    {
+      "promptId": "lesson-3-1",
+      "severity": "WARNING",
+      "category": "Missing Positioning",
+      "message": "Template \"split-left\" requires subject on left side",
+      "suggestion": "Add positioning instruction: \"subject positioned on left side\""
+    },
+    {
+      "promptId": "lesson-3-2",
+      "severity": "WARNING",
+      "category": "Missing Positioning",
+      "message": "Template \"split-right\" requires subject on right side",
+      "suggestion": "Add positioning instruction: \"subject positioned on right side\""
+    },
+    {
+      "promptId": "lesson-5-1",
+      "severity": "ERROR",
+      "category": "Forbidden Text",
+      "message": "Contains text-related keywords: data visualization, numbers",
+      "suggestion": "Remove all text-related keywords. Images should not contain readable text, signs, labels, or charts."
+    }
+  ],
+  "summary": "FAIL: 4 errors must be fixed before generation"
+}

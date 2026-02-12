@@ -1,0 +1,114 @@
+{
+  "projectId": "TheXFactor",
+
+  "personas": [
+    {
+      "id": "persona-1",
+      "name": "Elena Vasquez",
+      "role": "L&D Director, Healthcare",
+
+      "demographics": {
+        "age": 42,
+        "gender": "female",
+        "ethnicity": "Latina"
+      },
+
+      "background": "Oversees training for 2,000+ employees at a regional healthcare system. Has 12 years in L&D. Frustrated by low completion rates despite investing in content. Knows courses need to improve but can't pinpoint why.",
+
+      "goals": [
+        "Understand why current training underperforms despite good content",
+        "Build a case for investing in better course design to executive leadership",
+        "Develop criteria for evaluating training vendors and design quality"
+      ],
+
+      "challenges": [
+        "Budget constraints — needs data to justify design investment",
+        "Leadership views design as cosmetic, not functional",
+        "High volume of mandatory compliance training drowns out quality"
+      ],
+
+      "visualRepresentation": "Professional woman in her early 40s, confident posture, business professional attire, modern office environment with screens showing training dashboards"
+    },
+    {
+      "id": "persona-2",
+      "name": "David Kim",
+      "role": "Senior Instructional Designer, Technology",
+
+      "demographics": {
+        "age": 35,
+        "gender": "male",
+        "ethnicity": "Korean-American"
+      },
+
+      "background": "6 years as an instructional designer at a SaaS company. Strong pedagogical skills but limited formal design training. Creates content in authoring tools but relies on templates. Wants to level up the visual quality of his work.",
+
+      "goals": [
+        "Learn the research behind why design matters — not just 'make it pretty'",
+        "Advocate to stakeholders for design time and budget with evidence",
+        "Develop a sharper eye for evaluating and improving visual learning design"
+      ],
+
+      "challenges": [
+        "No formal visual design education",
+        "Stakeholders push for speed over quality",
+        "Authoring tools limit creative expression"
+      ],
+
+      "visualRepresentation": "Professional man in mid-30s, casual-professional attire, working at a modern desk with multiple screens showing course development tools"
+    },
+    {
+      "id": "persona-3",
+      "name": "Rachel Okonkwo",
+      "role": "Training Manager, Financial Services",
+
+      "demographics": {
+        "age": 38,
+        "gender": "female",
+        "ethnicity": "Nigerian-American"
+      },
+
+      "background": "Manages a team of 4 training coordinators at a financial services firm. Currently evaluating vendors for a major compliance training overhaul. Needs to distinguish between vendors who just deliver content and those who create genuine learning experiences.",
+
+      "goals": [
+        "Develop a framework for evaluating training vendor quality",
+        "Understand what separates mediocre from exceptional course design",
+        "Make confident, evidence-based vendor selection recommendations"
+      ],
+
+      "challenges": [
+        "All vendors claim to be 'innovative' — hard to differentiate",
+        "Limited technical knowledge of design principles",
+        "Pressure to choose the lowest-cost option"
+      ],
+
+      "visualRepresentation": "Professional woman in late 30s, sharp business attire, reviewing training materials at a conference table with vendor proposals spread out"
+    },
+    {
+      "id": "persona-4",
+      "name": "Marcus Chen",
+      "role": "VP of People Operations, Startup",
+
+      "demographics": {
+        "age": 45,
+        "gender": "male",
+        "ethnicity": "Chinese-American"
+      },
+
+      "background": "Building the first formal training program at a 300-person startup that just received Series C funding. Has budget but no L&D background. Wants to understand what 'good' training looks like before committing resources.",
+
+      "goals": [
+        "Understand what makes training effective at a fundamental level",
+        "Avoid common mistakes when building a training program from scratch",
+        "Learn enough to make informed decisions about training investments"
+      ],
+
+      "challenges": [
+        "No L&D background — learning from zero",
+        "Board expects measurable ROI on training spend",
+        "Fast-growth environment leaves little time for deep research"
+      ],
+
+      "visualRepresentation": "Professional man in mid-40s, polished but startup-casual style, standing in a modern open office with a whiteboard showing organizational growth plans"
+    }
+  ]
+}

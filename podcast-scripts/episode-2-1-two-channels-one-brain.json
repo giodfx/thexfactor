@@ -1,0 +1,215 @@
+{
+  "episodeId": "episode-2-1",
+  "title": "Two Channels, One Brain",
+  "subtitle": "How dual coding theory reveals why most training ignores half the brain",
+  "basedOnLesson": "lesson-2-1",
+  "estimatedDuration": 420,
+  "metadata": {
+    "moduleId": "module-2",
+    "moduleTitle": "Study 2: How the Brain Learns",
+    "courseTitle": "The X-Factor: Why Design Is the Missing Piece in Learning",
+    "generatedFrom": "video-scripts + content-phase1"
+  },
+
+  "characters": [
+    {
+      "id": "host",
+      "name": "Alex",
+      "description": "Sharp, curious podcast host who makes complex research accessible. Asks the questions listeners are thinking and bridges between topics with genuine intellectual excitement.",
+      "voiceProfile": {
+        "mode": "clone",
+        "referenceAudioPath": "voices/FemaleJessica.mp3",
+        "defaultInstruction": "curious and engaging, conversational podcast host with intellectual energy"
+      }
+    },
+    {
+      "id": "expert",
+      "name": "Dr. Marcus",
+      "description": "Learning science researcher who presents evidence with authority and genuine passion. Cites studies precisely and draws powerful conclusions from the data.",
+      "voiceProfile": {
+        "mode": "clone",
+        "referenceAudioPath": "voices/MaleAmerican.mp3",
+        "defaultInstruction": "authoritative yet passionate, speaking from deep research expertise"
+      }
+    }
+  ],
+
+  "dialogue": [
+    {
+      "lineId": "001",
+      "characterId": "host",
+      "text": "Welcome back to The X-Factor. I am Alex, and today we are going inside the brain. Last episode we uncovered the training paradox, ninety-eight billion dollars spent, twelve percent actually sticking. Dr. Marcus, you promised we would look at how the brain actually processes information. So let us start at the foundation. What does the science say about how we take in new information?",
+      "instruction": "energized, recapping briefly and diving in with intellectual hunger",
+      "segmentType": "intro",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "002",
+      "characterId": "expert",
+      "text": "It starts with a researcher named Allan Paivio. In nineteen seventy-one, Paivio published what became known as Dual Coding Theory. And the core idea is elegant in its simplicity. The brain does not have one channel for processing information. It has two. A verbal channel that processes language, words, narration, text. And a visual channel that processes images, spatial relationships, diagrams. Two separate systems, working in parallel.",
+      "instruction": "measured, laying the theoretical foundation with clarity and respect for the science",
+      "segmentType": "teaching",
+      "silenceAfter": 900
+    },
+    {
+      "lineId": "003",
+      "characterId": "host",
+      "text": "Two channels. Not one. So when someone is learning something new, their brain is essentially running two processing systems at the same time?",
+      "instruction": "making sure the listener grasps the key distinction, genuine curiosity",
+      "segmentType": "question",
+      "silenceAfter": 500
+    },
+    {
+      "lineId": "004",
+      "characterId": "expert",
+      "text": "Exactly. And here is why that matters so much for learning design. When information comes in through both channels simultaneously, the brain creates two codes, two memory traces, instead of one. Those two codes reinforce each other. They form a richer, more interconnected representation in memory. And critically, they create more retrieval pathways. Two codes beat one. Not by a little. By a lot.",
+      "instruction": "building excitement as the implications become clear, passionate about the elegance of the science",
+      "segmentType": "teaching",
+      "silenceAfter": 900
+    },
+    {
+      "lineId": "005",
+      "characterId": "host",
+      "text": "More retrieval pathways. So it is not just that you are encoding the information twice. You are creating more ways for the brain to find it later when it needs it.",
+      "instruction": "articulating the insight for the audience, intellectual excitement building",
+      "segmentType": "reflection",
+      "silenceAfter": 600
+    },
+    {
+      "lineId": "006",
+      "characterId": "expert",
+      "text": "That is precisely right. Think of it like having two different roads leading to the same destination. If one road is blocked, you can still get there via the other. Single coding gives you one road. Dual coding gives you two. And the data on this is striking.",
+      "instruction": "warm analogy, then pivoting to evidence with authority",
+      "segmentType": "teaching",
+      "silenceAfter": 800
+    },
+    {
+      "lineId": "007",
+      "characterId": "host",
+      "text": "All right, give me the numbers. What does the research show?",
+      "instruction": "eager, leaning in, wanting the hard data",
+      "segmentType": "question",
+      "silenceAfter": 400
+    },
+    {
+      "lineId": "008",
+      "characterId": "expert",
+      "text": "This is what researchers call the Picture Superiority Effect. When learners receive information through audio alone, retention after three days sits at around ten percent. Just ten percent. But when you pair that same audio with a relevant image, retention jumps to sixty-five percent. That is a six and a half times improvement. Not from changing the content. Not from adding a quiz. Just from activating the second channel.",
+      "instruction": "delivering the key statistic with controlled intensity, letting each number land",
+      "segmentType": "teaching",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "009",
+      "characterId": "host",
+      "text": "Ten percent to sixty-five percent. Six and a half times better retention just by adding a relevant visual. That is not a marginal gain. That is a completely different outcome.",
+      "instruction": "genuine amazement, emphasizing the magnitude for the listener",
+      "segmentType": "reflection",
+      "silenceAfter": 700
+    },
+    {
+      "lineId": "010",
+      "characterId": "expert",
+      "text": "And the brain's capacity for visual processing is almost hard to believe. There is a remarkable study from MIT, led by Mary Potter, that found the brain can identify and process a visual scene in just thirteen milliseconds. To give you a sense of scale, a single eye blink takes about three hundred milliseconds. The brain is recognizing what it sees more than twenty times faster than you can blink.",
+      "instruction": "wonder in his voice, sharing a fact that still amazes him, precise with the citation",
+      "segmentType": "teaching",
+      "silenceAfter": 900
+    },
+    {
+      "lineId": "011",
+      "characterId": "host",
+      "text": "Thirteen milliseconds. That is almost instantaneous. So when a learner opens a training module or lands on a slide, their brain has already processed the visual environment before they have read a single word?",
+      "instruction": "connecting the science to practical reality, slightly awed",
+      "segmentType": "question",
+      "silenceAfter": 500
+    },
+    {
+      "lineId": "012",
+      "characterId": "expert",
+      "text": "Before they have read a single word. First impressions form at the speed of visual processing, not at the speed of reading. The brain has already decided whether this looks credible, whether it looks engaging, whether it looks worth paying attention to. All of that happens before the verbal channel has even begun to decode the first sentence.",
+      "instruction": "deliberate pacing, emphasizing the profound implication for design",
+      "segmentType": "teaching",
+      "silenceAfter": 800
+    },
+    {
+      "lineId": "013",
+      "characterId": "host",
+      "text": "That completely reframes how we should think about training design. So given everything we know about dual coding and the Picture Superiority Effect, what does most training actually look like right now?",
+      "instruction": "pivoting to the gap between science and practice, slightly skeptical",
+      "segmentType": "transition",
+      "silenceAfter": 600
+    },
+    {
+      "lineId": "014",
+      "characterId": "expert",
+      "text": "Walls of text. Bullet points stacked on top of each other. And when visuals are included, they are almost always stock photos. A group of smiling professionals around a conference table. A handshake. A laptop on a desk. Images that have absolutely no relationship to the concept being taught.",
+      "instruction": "a note of frustration, cataloging the failures with precision",
+      "segmentType": "teaching",
+      "silenceAfter": 800
+    },
+    {
+      "lineId": "015",
+      "characterId": "host",
+      "text": "But wait. Those stock photos are images. They are visual. So does the brain not still process them through the visual channel? Why would that not count as dual coding?",
+      "instruction": "playing devil's advocate, asking what the listener is thinking",
+      "segmentType": "question",
+      "silenceAfter": 500
+    },
+    {
+      "lineId": "016",
+      "characterId": "expert",
+      "text": "That is one of the biggest misconceptions in learning design and I am glad you asked it. The visual channel is active, yes. But dual coding only works when the visual and verbal information are meaningfully connected. A stock photo of a handshake next to a paragraph about project management does not create a second code. It creates visual noise. The brain processes the image, finds no meaningful connection to the verbal content, and discards it. You have activated the channel but wasted it.",
+      "instruction": "passionate correction, this is a point he cares deeply about, building clarity",
+      "segmentType": "teaching",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "017",
+      "characterId": "host",
+      "text": "So it is not just about having visuals. It is about having the right visuals. Relevant, explanatory visuals that actually map to what is being taught.",
+      "instruction": "crystallizing the distinction, making sure it lands",
+      "segmentType": "reflection",
+      "silenceAfter": 700
+    },
+    {
+      "lineId": "018",
+      "characterId": "expert",
+      "text": "Exactly. Relevant explanatory visuals. A diagram that shows a process. An illustration that makes an abstract concept concrete. A visual that works with the narration so the learner is building two connected codes in memory simultaneously. That is what Paivio's research calls for. That is what produces the six and a half times improvement. And that is what most training programs are failing to do.",
+      "instruction": "emphatic and precise, driving the prescription home with authority",
+      "segmentType": "teaching",
+      "silenceAfter": 900
+    },
+    {
+      "lineId": "019",
+      "characterId": "host",
+      "text": "And this is not a matter of opinion or aesthetic preference. This is what the neuroscience says.",
+      "instruction": "underscoring the scientific foundation, direct",
+      "segmentType": "reflection",
+      "silenceAfter": 600
+    },
+    {
+      "lineId": "020",
+      "characterId": "expert",
+      "text": "This is neuroscience, not opinion. Paivio's Dual Coding Theory. The Picture Superiority Effect. Potter's thirteen-millisecond finding at MIT. These are decades of replicated research telling us the same thing. The brain has two channels. Use both of them, and learning gets dramatically stronger. Ignore one, and you are leaving more than half the brain's capacity on the table.",
+      "instruction": "commanding summary, speaking with the full weight of the evidence behind him",
+      "segmentType": "teaching",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "021",
+      "characterId": "host",
+      "text": "Two channels, one brain, and a massive opportunity that most training is completely missing. Dr. Marcus, this has been incredibly eye-opening. The research is clear, and I think anyone designing learning experiences needs to hear this.",
+      "instruction": "genuinely impressed, warm and energized in the wrap-up",
+      "segmentType": "reflection",
+      "silenceAfter": 800
+    },
+    {
+      "lineId": "022",
+      "characterId": "host",
+      "text": "That is a wrap on this episode of The X-Factor. We have gone from the paradox of a ninety-eight billion dollar industry to the neuroscience of how the brain actually encodes information. Next time, we go deeper into cognitive load and what happens when you overwhelm those two channels. Until then, keep questioning the design.",
+      "instruction": "warm sign-off, threading the narrative arc forward with enthusiasm",
+      "segmentType": "outro",
+      "silenceAfter": 1100
+    }
+  ]
+}

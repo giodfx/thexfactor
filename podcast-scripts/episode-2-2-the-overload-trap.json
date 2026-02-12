@@ -1,0 +1,215 @@
+{
+  "episodeId": "episode-2-2",
+  "title": "The Overload Trap",
+  "subtitle": "Why most training fails from bad design, not bad content",
+  "basedOnLesson": "lesson-2-2",
+  "estimatedDuration": 420,
+  "metadata": {
+    "moduleId": "module-2",
+    "moduleTitle": "Study 2: How the Brain Learns",
+    "courseTitle": "The X-Factor: Why Design Is the Missing Piece in Learning",
+    "generatedFrom": "video-scripts + content-phase1"
+  },
+
+  "characters": [
+    {
+      "id": "host",
+      "name": "Alex",
+      "description": "Sharp, curious podcast host who makes complex research accessible. Asks the questions listeners are thinking and bridges between topics with genuine intellectual excitement.",
+      "voiceProfile": {
+        "mode": "clone",
+        "referenceAudioPath": "voices/FemaleJessica.mp3",
+        "defaultInstruction": "curious and engaging, conversational podcast host with intellectual energy"
+      }
+    },
+    {
+      "id": "expert",
+      "name": "Dr. Marcus",
+      "description": "Learning science researcher who presents evidence with authority and genuine passion. Cites studies precisely and draws powerful conclusions from the data.",
+      "voiceProfile": {
+        "mode": "clone",
+        "referenceAudioPath": "voices/MaleAmerican.mp3",
+        "defaultInstruction": "authoritative yet passionate, speaking from deep research expertise"
+      }
+    }
+  ],
+
+  "dialogue": [
+    {
+      "lineId": "001",
+      "characterId": "host",
+      "text": "Welcome back to The X-Factor podcast. I am Alex, and today we are diving into one of the most important ideas in learning science. Dr. Marcus, the episode is called The Overload Trap, and I have to admit, even the title makes me a little nervous. What trap are we talking about?",
+      "instruction": "energetic opening, curious with a hint of playful apprehension",
+      "segmentType": "intro",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "002",
+      "characterId": "expert",
+      "text": "Alex, the trap is one that nearly every training designer falls into, and most do not even realize it. It comes down to a theory published in nineteen eighty-eight by a researcher named John Sweller. He called it Cognitive Load Theory, and it fundamentally changed how we understand what happens inside the brain during learning.",
+      "instruction": "authoritative and compelling, setting up the stakes",
+      "segmentType": "teaching",
+      "silenceAfter": 800
+    },
+    {
+      "lineId": "003",
+      "characterId": "host",
+      "text": "Cognitive Load Theory. Okay, break that down for me. What is the core insight?",
+      "instruction": "genuinely curious, leaning in",
+      "segmentType": "question",
+      "silenceAfter": 500
+    },
+    {
+      "lineId": "004",
+      "characterId": "expert",
+      "text": "The core insight is about working memory. That is the part of your brain actively processing new information right now, in real time. And here is the critical constraint. Working memory can hold only about four to seven chunks of information at once. That is it. And those chunks start fading in roughly twenty seconds unless you actively do something with them.",
+      "instruction": "precise and measured, emphasizing the numbers with weight",
+      "segmentType": "teaching",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "005",
+      "characterId": "host",
+      "text": "Wait. Four to seven items, and they fade in twenty seconds? That is shockingly small. So we are all working with this tiny bottleneck whenever we try to learn something new?",
+      "instruction": "surprised, processing the implication out loud",
+      "segmentType": "reflection",
+      "silenceAfter": 600
+    },
+    {
+      "lineId": "006",
+      "characterId": "expert",
+      "text": "Exactly. And this is where Sweller's framework gets really powerful. He identified three types of cognitive load competing for that limited space. The first is intrinsic load. That is the inherent complexity of the material itself. Some topics are just harder than others. Calculus carries more intrinsic load than basic addition. You cannot really change that.",
+      "instruction": "building systematically, professorial clarity",
+      "segmentType": "teaching",
+      "silenceAfter": 800
+    },
+    {
+      "lineId": "007",
+      "characterId": "host",
+      "text": "Okay, so intrinsic load is the difficulty of the content itself. What are the other two types?",
+      "instruction": "tracking carefully, guiding the listener through the framework",
+      "segmentType": "question",
+      "silenceAfter": 400
+    },
+    {
+      "lineId": "008",
+      "characterId": "expert",
+      "text": "The second is extraneous load, and this is the villain of the story. Extraneous load is the mental effort wasted on poor design. Confusing layouts. Decorative images that have nothing to do with the content. Walls of text with no structure. All of that forces the brain to work harder, not on learning, but on just figuring out what to look at. The third is germane load, and it is the whole point. Germane load is the productive mental effort spent actually building understanding. Making connections. Organizing new knowledge into meaningful patterns. This is where real learning happens.",
+      "instruction": "growing intensity through extraneous, then shifting to warmth for germane load",
+      "segmentType": "teaching",
+      "silenceAfter": 900
+    },
+    {
+      "lineId": "009",
+      "characterId": "host",
+      "text": "So we have the good load and the bad load fighting for the same tiny space. What happens when they collide?",
+      "instruction": "engaged, pressing for the key insight",
+      "segmentType": "question",
+      "silenceAfter": 400
+    },
+    {
+      "lineId": "010",
+      "characterId": "expert",
+      "text": "That is exactly the right question. Here is the critical tradeoff. When extraneous load goes up, germane load must come down. They are competing for the same limited space in working memory. You cannot have both. Every ounce of effort spent on navigating bad design is an ounce stolen from actual thinking.",
+      "instruction": "emphatic on the tradeoff, this is the key insight",
+      "segmentType": "teaching",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "011",
+      "characterId": "host",
+      "text": "So what you are saying is that most training does not fail because the content is too hard. It fails because the design is too noisy. The extraneous load is eating up all the room that should be going to actual thinking.",
+      "instruction": "the realization landing, restating it with conviction",
+      "segmentType": "reflection",
+      "silenceAfter": 700
+    },
+    {
+      "lineId": "012",
+      "characterId": "expert",
+      "text": "That is precisely the overload trap. And the research backs this up dramatically. Richard Mayer, one of the leading researchers in multimedia learning, established what he calls the Coherence Principle. He ran study after study showing that when you exclude extraneous material, learning improves with an effect size of zero point nine seven. That is enormous. For context, anything above zero point eight is considered a large effect in educational research.",
+      "instruction": "citing the data with authority and genuine excitement about the numbers",
+      "segmentType": "teaching",
+      "silenceAfter": 900
+    },
+    {
+      "lineId": "013",
+      "characterId": "host",
+      "text": "Zero point nine seven. So just removing the noise produces nearly a full standard deviation of improvement? That is not a minor tweak. That is a transformation. But what exactly counts as extraneous material? Can you give me an example?",
+      "instruction": "impressed by the data, pressing for specifics",
+      "segmentType": "question",
+      "silenceAfter": 500
+    },
+    {
+      "lineId": "014",
+      "characterId": "expert",
+      "text": "Mayer has a wonderful term for this. He calls them seductive details. These are facts, stories, or images that are interesting and fun but have nothing to do with the learning objective. A training module on cybersecurity that opens with a dramatic movie clip of hackers. A lesson on accounting principles decorated with stock photos of people in suits shaking hands. Those details feel engaging. They seem like they should help. But the research is clear. They actively hurt learning because they consume working memory without contributing to understanding.",
+      "instruction": "warm but firm, naming the problem with precision",
+      "segmentType": "teaching",
+      "silenceAfter": 900
+    },
+    {
+      "lineId": "015",
+      "characterId": "host",
+      "text": "Seductive details. I love that term because it captures exactly why they are so dangerous. They feel right. They feel like good design. But the brain does not care about entertainment value. It cares about processing capacity.",
+      "instruction": "connecting the dots with intellectual energy",
+      "segmentType": "reflection",
+      "silenceAfter": 700
+    },
+    {
+      "lineId": "016",
+      "characterId": "expert",
+      "text": "And when researchers tested clean design against cluttered design directly, the results were striking. Clean design outperformed cluttered for eighty-three percent of learners. That is not a subtle preference. That is an overwhelming majority telling us that when you strip away the noise, the brain can finally do its job.",
+      "instruction": "delivering the statistic with weight, letting it sink in",
+      "segmentType": "teaching",
+      "silenceAfter": 800
+    },
+    {
+      "lineId": "017",
+      "characterId": "host",
+      "text": "So we have established that removing the bad stuff works. But is there also evidence that adding the right kind of structure helps? I mean, is there a positive design principle, not just an avoidance principle?",
+      "instruction": "sharp pivot, bridging to the next concept",
+      "segmentType": "transition",
+      "silenceAfter": 600
+    },
+    {
+      "lineId": "018",
+      "characterId": "expert",
+      "text": "Absolutely. Mayer also identified the Signaling Principle. This is the idea that using visual cues, headings, bold text, arrows, numbered lists, anything that highlights the structure of the content, significantly improves retention and comprehension. And this is not just one study. A meta-analysis of one hundred and three studies confirmed that signaling consistently works. When learners can see how information is organized, they spend less effort navigating and more effort understanding.",
+      "instruction": "building momentum, layering evidence with confidence",
+      "segmentType": "teaching",
+      "silenceAfter": 900
+    },
+    {
+      "lineId": "019",
+      "characterId": "host",
+      "text": "One hundred and three studies. That is about as robust as evidence gets. So the picture coming together here is that design is not decoration. It is cognitive architecture. Every element on the screen is either helping the brain or getting in its way. And honestly, I have to point out something. This course practices what it teaches. The layout, the visual structure, all of it follows these exact principles.",
+      "instruction": "synthesizing with genuine excitement, then calling out the meta-moment with delight",
+      "segmentType": "reflection",
+      "silenceAfter": 700
+    },
+    {
+      "lineId": "020",
+      "characterId": "expert",
+      "text": "That is intentional. Every design choice in this course is built on the research we just walked through. Because if a course about learning design does not follow the science of learning design, why would anyone trust the message? There is no neutral in design. A decorative border, a background texture, an icon that does not map to meaning, each one takes a slice of precious working memory. That alignment between what we teach and how we teach it, that is the standard.",
+      "instruction": "quiet pride building to passionate conviction",
+      "segmentType": "teaching",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "021",
+      "characterId": "host",
+      "text": "What a powerful place to land. So the takeaway for today is clear. The overload trap catches designers who think more is more. But the science says the opposite. Protect working memory. Remove the noise. Signal the structure. And design as if every pixel costs cognitive currency, because it does. Dr. Marcus, thank you for walking us through this.",
+      "instruction": "warm and energized wrap-up, delivering the summary with clarity",
+      "segmentType": "outro",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "022",
+      "characterId": "expert",
+      "text": "My pleasure, Alex. And for everyone listening, remember this. The goal is not to simplify your content. The goal is to simplify everything around your content so the brain can do what it does best. Learn.",
+      "instruction": "warm, final thought delivered with quiet authority",
+      "segmentType": "outro",
+      "silenceAfter": 1200
+    }
+  ]
+}

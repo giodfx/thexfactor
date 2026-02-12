@@ -1,0 +1,156 @@
+{
+  "lessonId": "lesson-3-1",
+  "videoTitle": "What You See Is What You Learn",
+  "totalDuration": 194,
+  "sceneCount": 12,
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "heading": "What You See Is What You Learn",
+      "bullets": [],
+      "narration": "The way text looks changes how well you understand it. Not the words themselves, but their visual presentation. Typeface, size, weight, spacing: these are not cosmetic choices. They are cognitive instructions that shape how your brain processes every piece of learning content. In this observation, we examine the design principles that research proves make a measurable difference.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Caucasian male visual designer in his 30s with warm skin and brown hair, wearing a navy blazer with white shirt. Floating translucent layers of varying thickness and luminosity cascade before him like pages turning in slow motion — each layer transforms from dense and impenetrable at one end to open and breathable at the other, with warm amber light passing easily through the lighter layers while being blocked by the heavier ones, teal highlights tracing the edges where transformation occurs. His expression is one of purposeful intensity, eyes alive with the significance of what he sees. Warm open workspace with frosted glass walls and tall windows filtering golden hour light. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered commanding composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "intro",
+      "duration": 15
+    },
+    {
+      "sceneNumber": 2,
+      "heading": "Typography Shapes Comprehension",
+      "bullets": [
+        "Font choice directly affects reading speed and understanding",
+        "Rello and colleagues tested sizes from 10 to 26 points with eye tracking",
+        "Comprehension improved significantly at 18 points and above",
+        "Processing fluency determines whether learners engage or disengage"
+      ],
+      "narration": "Typography is the primary lever for processing fluency in learning. Rello, Pielot, and Marcos conducted a CHI eye-tracking study with one hundred four participants, testing font sizes from ten to twenty-six points. Comprehension scores were significantly higher at eighteen and twenty-six points. Before you read a single word, your brain estimates the effort required. When text looks dense and cramped, learners disengage before they begin.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A South Asian female neuroscience researcher in her 40s with warm brown skin and dark hair in a loose braid, wearing a teal blazer over cream top. A series of translucent amber prisms of increasing size float in an ascending arc — the smallest prisms glow dimly and appear cramped and pinched, while the larger prisms radiate expansive warm light and teal luminescence, a soft teal scanning beam gliding smoothly along the larger forms but flickering and fragmenting erratically off the smaller ones. Her expression is analytically fascinated, leaning slightly forward with engaged curiosity. Softly-lit research laboratory with warm wood surfaces and architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 3,
+      "heading": "Visual Hierarchy Guides Attention",
+      "bullets": [
+        "Different sizes and weights signal importance and reading order",
+        "Hierarchy acts as an attention map for the learner's eye",
+        "Without hierarchy all content competes equally creating noise",
+        "Bold and size distinctions help learners prioritize key information"
+      ],
+      "narration": "Visual hierarchy, the deliberate use of different sizes, weights, and styles to signal importance, acts as an attention map. When headings are distinct from body text and key terms are bolded, readers quickly identify what matters. Without hierarchy, everything competes equally, producing cognitive noise. Learners skim past critical concepts because nothing signals what is a priority.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Middle Eastern male design researcher in his 50s with warm olive skin and dark hair neatly styled, wearing a charcoal blazer over white shirt. A cascading arrangement of luminous orbs descends from a single large radiant amber sphere at the top — medium teal orbs branch beneath it, with smaller glowing drops flowing down from those, forming a clear tree of importance, each level dimmer and smaller than the one above, creating a visible map of priority through light intensity alone. His expression is measured and authoritative, one hand slightly raised as if guiding the viewer's eye downward. Warm analytics space with frosted glass walls, soft golden hour light spilling through tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 16
+    },
+    {
+      "sceneNumber": 4,
+      "heading": "White Space Is Cognitive Space",
+      "bullets": [
+        "Empty space reduces visual clutter and lowers extraneous load",
+        "Groups related elements through proximity perception",
+        "Provides micro-recovery moments during reading",
+        "Embry-Riddle research found margins directly affect comprehension"
+      ],
+      "narration": "White space is one of the most powerful and undervalued tools in learning design. It is not wasted space. It reduces visual clutter, groups related elements together, and provides cognitive breathing room. Research from Embry-Riddle Aeronautical University found that removing margins increased reading speed but measurably decreased comprehension. Adequate spacing lets the brain process information in manageable chunks.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A multiracial female learning strategist in her 60s with warm skin tones and wavy hair, wearing a charcoal blazer over ivory blouse. Clusters of soft amber light formations float in the air with generous breathing room between each group — where the clusters are spaced apart, gentle teal halos pulse calmly around them like steady heartbeats, but where clusters are pushed together without space, their edges crackle with agitated gray interference and their inner light flickers and dims. Her expression is serene and knowing, embodying the calm that good spacing creates. Modern research workspace with warm wood surfaces, frosted glass walls, architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 17
+    },
+    {
+      "sceneNumber": 5,
+      "heading": "The Misattribution Warning",
+      "bullets": [],
+      "narration": "A caution about sources. You may have encountered the widely cited claim that white space improves comprehension by twenty percent, attributed to Lin at Wichita State. When Professor Lin was asked directly, she stated her publication has nothing to do with white space. The statistic is a misattribution. The underlying principle is well-supported by legitimate research, but as researchers, we verify our sources.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An African American male evidence analyst in his 30s with warm dark skin and short dark hair, wearing a dark blazer with cream shirt. A glowing amber chain of connected citations floats before him — one link in the chain pulses with a suspicious warm red glow and, upon closer inspection, is revealed to be hollow and cracked, its luminous surface peeling away to show emptiness inside, while other links glow solidly in trustworthy teal, a magnifying lens of crystalline light hovering over the fraudulent link exposing its hollow core. His expression is cautiously skeptical, brow furrowed with investigative scrutiny. Warm design studio with soft wood furniture, frosted glass partitions, and tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Dynamic centered composition with diagonal energy. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "diagonal",
+      "duration": 15
+    },
+    {
+      "sceneNumber": 6,
+      "heading": "Color Enhances Memory",
+      "bullets": [
+        "Dzulkifli and Mustafar found color significantly boosts recognition",
+        "Color increases attention and triggers emotional arousal",
+        "Warm colors produced particularly strong memory effects",
+        "Purposeful restraint outperforms decorative rainbow palettes"
+      ],
+      "narration": "Color in learning design is a cognitive tool, not a decorative one. Dzulkifli and Mustafar, reviewing the research in 2013, found that colored elements significantly enhanced memory recognition compared to monochrome presentations. The mechanism is twofold: color increases attention and triggers emotional arousal that strengthens memory encoding. Warm colors, reds, oranges, and yellows, produced particularly strong enhancement effects.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Hispanic Latino female cognitive scientist in her 40s with warm brown skin and dark hair in a loose bun, wearing a charcoal blazer over white blouse. Two parallel streams of suspended memory fragments float side by side — one stream rendered in cool monochrome grays, its fragments fading and losing definition as they drift, the other stream alive with warm amber and rich teal hues, each colored fragment glowing with reinforced luminosity and holding its form, the warm-colored pieces visibly burning brighter and more persistent than their gray counterparts. Her expression is illuminated with scholarly excitement, eyes wide with the clarity of evidence confirmed. Warm gallery-like space with soft ambient lighting and frosted glass walls. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 17
+    },
+    {
+      "sceneNumber": 7,
+      "heading": "Color as Organization",
+      "bullets": [
+        "Consistent color creates visual categories that aid retrieval",
+        "A defined palette signals cognitive awareness in design",
+        "Strategic limited color use enhances memory encoding",
+        "Decorative arbitrary color use degrades comprehension"
+      ],
+      "narration": "Beyond memory enhancement, color serves as an organizational system. Using a consistent color for research findings creates a visual category that aids retrieval. A defined palette where each color signals something specific demonstrates cognitive awareness. But gratuitous color, rainbow palettes with no semantic meaning, increases extraneous load. The principle is purposeful restraint: deliberate, consistent, meaningful.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An Asian American male instructional designer in his 50s with warm skin and dark hair, wearing a crisp white shirt with sleeves rolled. Two contrasting arrangements of floating crystalline shapes hover before him — on one side, a disciplined set of three distinct glowing forms, each a different purposeful hue of teal, amber, and warm cream, neatly sorted into translucent compartments with clear relationships between them; on the other side, a chaotic spray of dozens of random colors — harsh greens, pinks, purples — colliding and overlapping in a noisy jumble that produces muddy gray interference where they intersect. His expression is one of deliberate discernment, lips set with purposeful restraint. Warm open workspace with frosted glass walls and tall windows filtering golden hour light. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 16
+    },
+    {
+      "sceneNumber": 8,
+      "heading": "Beautiful Is Usable",
+      "bullets": [
+        "Kurosu and Kashimura tested 26 interface variations in 1995",
+        "Aesthetic appeal correlated more with perceived than actual usability",
+        "Tractinsky replicated the finding across cultures in 2000",
+        "The perception persisted both before and after actual use"
+      ],
+      "narration": "In 1995, Kurosu and Kashimura created twenty-six interface variations with identical functionality and asked two hundred fifty-two participants to rate them. The finding was striking: people judged beautiful interfaces as easier to use, regardless of whether they actually were. Tractinsky replicated this cross-culturally in 2000. The correlation between aesthetics and perceived usability held across cultures and persisted even after actual use.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Caucasian female design researcher in her 60s with warm skin and silver-streaked hair, wearing a teal blazer over white top. Two translucent floating interface panels hover at different angles — one elegantly designed with flowing teal curves, warm amber accents, and graceful proportions that seem to invite touch, glowing with welcoming luminosity; the other functionally identical but utilitarian and rigid, with harsh edges and flat cold surfaces that repel attention, a faint gray aura suggesting difficulty despite having the same underlying structure visible through both panels. Her expression is one of knowing vindication, a slight satisfied smile at evidence confirmed. Softly-lit research laboratory with warm wood surfaces and architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 9,
+      "heading": "Norman's Emotional Design",
+      "bullets": [],
+      "narration": "Don Norman provided the cognitive framework. His three levels of design processing, visceral, behavioral, and reflective, explain why attractive designs literally work better. The visceral response comes first, setting the emotional tone for everything that follows. A positive visceral state makes the brain more creative, tolerant, and exploratory. Beauty is not separate from function. It is part of the function.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A South Asian male neuroscience researcher in his 30s with warm brown skin and dark hair with silver at temples, wearing a charcoal blazer over teal shirt. Three nested translucent shells of light surround a luminous core — the outermost shell glows with immediate visceral amber warmth like a first impression, the middle shell hums with steady functional teal light like practiced behavior, and the innermost shell radiates a deep reflective blend of both colors like contemplated meaning, each layer feeding energy inward to a brilliant warm center that represents the whole experience unified. His expression is deeply contemplative, eyes half-closed in the pleasure of understanding. Warm analytics space with frosted glass walls, soft golden hour light spilling through tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Dynamic centered composition with diagonal energy. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "diagonal",
+      "duration": 14
+    },
+    {
+      "sceneNumber": 10,
+      "heading": "Design Builds Perception",
+      "bullets": [
+        "Well-designed courses are perceived as easier and more credible",
+        "Learner perception feeds back into actual engagement",
+        "Positive affect broadens cognitive processing capacity",
+        "Aesthetics shape how learners judge training effectiveness"
+      ],
+      "narration": "For learning professionals building the case for design investment, this research is powerful evidence. A well-designed course is not just prettier. Learners genuinely perceive it as easier, more credible, and more effective. That perception feeds back into actual engagement and persistence. When positive affect broadens cognitive processing, the design literally improves how people learn.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Middle Eastern female learning strategist in her 40s with warm olive skin and dark hair pulled back, wearing a navy blazer over cream top. A luminous feedback loop spirals upward in the air — beautiful design represented by an elegant teal spiral emits warm amber light that flows into a stylized silhouette of an engaged mind, which in turn radiates broadened processing capacity as expanding concentric rings of golden light, those rings feeding back down into the spiral to make it glow even brighter, an ascending virtuous cycle of beauty and understanding reinforcing each other. Her expression is persuasively confident, gesturing toward the evidence with conviction. Modern research workspace with warm wood surfaces, frosted glass walls, architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 17
+    },
+    {
+      "sceneNumber": 11,
+      "heading": "Notice This Course",
+      "bullets": [
+        "Teal signals insight drawn from the cool clarity spectrum",
+        "Amber callouts use the warm spectrum that enhances attention",
+        "Consistent type hierarchy builds reliable processing patterns",
+        "Six purposeful colors replace twenty decorative ones"
+      ],
+      "narration": "Now turn the lens on this course itself. The teal accent signals insight, chosen from the spectrum research associates with clarity. The amber callouts use the warm spectrum that enhances attention and memory. The consistent type hierarchy reduces the cognitive effort needed to orient yourself on each screen. Six purposeful colors, not twenty decorative ones. Every visual choice serves a cognitive purpose.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A multiracial male visual designer in his 50s with warm skin tones and curly dark hair, wearing a charcoal blazer over white shirt. Six luminous drops of purposeful color hang suspended in the air like a curated palette — each drop distinct and intentional, teal for clarity, amber for attention, warm cream for rest — arranged in harmonious spacing with soft glowing threads connecting each to its specific function, while behind them a fading ghost cloud of twenty scattered random colors dissolves into irrelevance, their unnecessary complexity evaporating in the golden light. His expression is one of satisfied precision, the look of someone who has found exactly the right tools. Warm design studio with soft wood furniture, frosted glass partitions, and tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 16
+    },
+    {
+      "sceneNumber": 12,
+      "heading": "Every Choice Is Cognitive",
+      "bullets": [],
+      "narration": "You do not need to be a designer to evaluate these choices. Ask one question: is every visual choice serving a cognitive purpose, or is it just filling space. Typography guides attention. White space enables processing. Color strengthens memory. Beauty builds trust. That single question separates vendors who understand learning from those who simply produce content.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An African American female training director in her 60s with warm dark skin and natural silver hair, wearing a charcoal blazer over cream top. Four luminous pillars of light rise before her in a graceful arc — one pillar of flowing teal represents typography guiding the eye, one of open amber space represents white space enabling breath, one of rich warm color represents memory strengthened, and one of elegant iridescent beauty represents trust earned — all four converging at their peaks into a single brilliant point of unified purpose, a radiant star of combined design wisdom casting warm light forward. Her expression is commanding and empowered, stepping forward with the certainty of someone who holds the decisive question. Warm gallery-like space with soft ambient lighting and frosted glass walls. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered empowering composition with forward momentum. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "final",
+      "duration": 15
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "moduleId": "module-2",
+  "title": "Study 2: How the Brain Learns",
+  "description": "The cognitive science foundations — understanding why design is not decoration but a direct input to how the brain encodes, processes, and retrieves information.",
+  "weekNumber": 1,
+  "learningOutcomes": [
+    "Explain how visual and verbal information is processed through dual channels",
+    "Describe the three types of cognitive load and how design controls extraneous load",
+    "Apply Mayer's key multimedia principles to evaluate training design"
+  ],
+  "lessons": [
+    {
+      "lessonId": "lesson-2-1",
+      "title": "Two Channels, One Brain",
+      "description": "Observation 2.1 — How the brain processes visual and verbal information through separate but connected channels, and why this changes everything about how we design learning.",
+      "duration": 6,
+      "objectives": [
+        "Explain Paivio's Dual Coding Theory and its implication for learning design",
+        "Describe the Picture Superiority Effect and quantify its impact (10% vs. 65% retention)",
+        "Articulate why combining words and visuals creates stronger memory encoding than either alone"
+      ],
+      "contentBlocks": [
+        {
+          "id": "block-2-1-hero",
+          "type": "hero-banner",
+          "imagePrompt": "Syd Mead inspired futurism, industrial design illustration, marker rendering style, precise perspective. A professional researcher stands at a chrome observation rail inside a luminous Design Lab, examining a large suspended glass specimen cylinder. Inside the cylinder, a translucent holographic brain model floats, split into two glowing hemispheres — one side radiating discovery teal (#00B4D8) light with flowing image-like shapes and icons, the other side emitting warm insight amber (#F7A325) light with flowing text characters and word fragments. Thin luminous threads connect both hemispheres at the center, representing referential connections. The lab has floor-to-ceiling curved windows showing a golden hour cityscape. Chrome fixtures, brushed aluminum surfaces, warm golden lighting mixing with cool holographic glow. Deep charcoal (#1A1A2E) environment.",
+          "imageRatio": "21:9",
+          "overlayText": "Observation 2.1 — Two Channels, One Brain"
+        },
+        {
+          "id": "block-2-1-001",
+          "type": "text",
+          "content": "## Your Brain Has Two Front Doors\n\nYour brain does not process all incoming information through a single system. It has two specialized channels — one for language, one for images — and the researcher who mapped them changed how we think about learning.\n\nIn 1971, cognitive psychologist Allan Paivio published *Imagery and Verbal Processes*, proposing something radical for its time: the brain runs two distinct subsystems, one for verbal information and one for nonverbal, image-based information. He called this **Dual Coding Theory**. In his 1986 book *Mental Representations: A Dual Coding Approach* (Oxford University Press), Paivio named the units each system uses. The verbal system operates with **logogens** — mental representations of words and linguistic structures, organized through associations and hierarchies. The visual system operates with **imagens** — mental representations of images and spatial information, organized through part-whole relationships.\n\nCritically, these systems can work independently *or* together. Paivio identified three processing types: **representational** (activating one system directly), **referential** (one system activating the other — for example, seeing a dog and thinking the word 'dog'), and **associative** (activating related ideas within the same system). When both systems fire on the same concept, you get a **dual-code advantage** — two separate memory traces instead of one, bound together by referential connections into a richer, more retrievable memory."
+        },
+        {
+          "id": "block-2-1-002",
+          "type": "callout",
+          "calloutType": "research-note",
+          "content": "**Research Note:** Paivio, A. (1971). *Imagery and Verbal Processes.* Paivio, A. (1986). *Mental Representations: A Dual Coding Approach.* Oxford University Press.\n\n[Oxford University Press](https://global.oup.com/academic/product/mental-representations-9780195066661) | [InstructionalDesign.org](https://www.instructionaldesign.org/theories/dual-coding/)"
+        },
+        {
+          "id": "block-2-1-003",
+          "type": "text",
+          "content": "## Why Two Codes Beat One\n\nThe dual-code advantage scales directly to learning design. When training presents a concept using words alone — text on a screen or narration over a blank slide — only the verbal channel engages. One memory trace. One chance for the concept to stick. When training pairs those words with a relevant diagram or visual model, both channels engage simultaneously. The verbal system encodes the linguistic explanation; the visual system encodes spatial relationships and imagery. Critically, referential connections form between the two representations, binding them together into a richer, more retrievable memory.\n\nElena Vasquez, an L&D Director at a healthcare system, reviews two compliance module versions. Version A explains medication dosage calculation with three paragraphs of text. Version B covers the same concept using one paragraph alongside a clearly labeled diagram showing the calculation steps visually. Same content, same accuracy — but Version B activates both channels, producing measurably better retention. This is not about making things look nice. It is about the cognitive architecture of how the brain builds and stores knowledge."
+        },
+        {
+          "id": "block-2-1-004",
+          "type": "callout",
+          "calloutType": "notice-this",
+          "content": "**Notice This:** The hero image at the top of this observation activated your visual channel while this text activates your verbal channel. That two-hemisphere brain model inside a glass specimen cylinder gave you a spatial, image-based representation of the very concept being described. That is dual coding in action — and you probably did not notice it happening."
+        },
+        {
+          "id": "block-2-1-005",
+          "type": "infographic",
+          "placement": "after-section",
+          "sectionId": "block-2-1-003",
+          "title": "Dual Coding Theory — Two Channels, One Memory",
+          "description": "A visual model showing how verbal and visual information enters the brain through separate channels, is processed by distinct subsystems (logogens and imagens), and creates stronger memory traces when both channels encode the same concept simultaneously.",
+          "imagePrompt": "Syd Mead inspired futurism, industrial design illustration. A floating holographic data panel in teal (#00B4D8) and amber (#F7A325) glow against deep charcoal (#1A1A2E) background. The panel shows a dual-pathway diagram: on the left side, labeled 'Verbal Channel,' flowing text characters and word fragments enter through an ear icon and an eye-reading icon, flowing into stacked hexagonal 'logogen' nodes. On the right side, labeled 'Visual Channel,' image shapes and spatial forms enter through an eye icon, flowing into clustered circular 'imagen' nodes. In the center, luminous threads cross between the two channels labeled 'Referential Connections.' At the bottom, both channels converge into a larger glowing node labeled 'Long-Term Memory.' Clean illustration linework, marker rendering style.",
+          "imageRatio": "16:9"
+        },
+        {
+          "id": "block-2-1-006",
+          "type": "text",
+          "content": "## The Picture Superiority Effect — The Data That Changes the Conversation\n\nDual Coding Theory tells you *why* visuals matter. The Picture Superiority Effect shows you *how much*.\n\nPeople remember pictures dramatically better than words. This is not a small difference — the data is striking enough to reshape how you think about training content. John Medina, a developmental molecular biologist and author of *Brain Rules*, synthesized the research: hear a piece of information and you will remember about **10% of it** three days later. But if a relevant image is paired with that information, retention jumps to approximately **65%** three days later. That is a 6.5x improvement from adding one design element.\n\nThe Picture Superiority Effect has been replicated across decades of cognitive psychology research. It works because images are more distinctive, processed at a deeper conceptual level, and naturally activate dual coding. For instance, seeing a bridge triggers both the visual representation and the verbal label automatically. Two codes from a single visual input.\n\nFor David Kim, a Senior Instructional Designer building product training, the implication is direct: every slide of wall-to-wall bullet text delivers a 10% retention rate. Replacing some of that text with a relevant process diagram or annotated screenshot pushes toward 65%. Same effort to consume. Radically different results."
+        },
+        {
+          "id": "block-2-1-007",
+          "type": "callout",
+          "calloutType": "data-point",
+          "content": "**Data Point:** 10% retention (verbal only) → 65% retention (verbal + relevant image) after 3 days. A 6.5x improvement.\n\n*Medina, J. (2014). Brain Rules. Pear Press.* [brainrules.net/vision](https://brainrules.net/vision/)"
+        },
+        {
+          "id": "block-2-1-008",
+          "type": "text",
+          "content": "## Your Brain Processes Images Before You Know It\n\nThe speed advantage of visual processing is even more dramatic than the memory advantage. In 2014, MIT researchers led by Mary Potter published a study in *Attention, Perception, & Psychophysics* using Rapid Serial Visual Presentation (RSVP) — a technique where images flash on screen in rapid sequence. Participants viewed sequences of six or twelve images displayed for as little as 13 milliseconds each — roughly 75 images per second. They could correctly identify whether they had seen a target scene at every speed tested, including **13 milliseconds per image**. For context, a single eye blink takes 300 milliseconds.\n\nPrevious research had placed the minimum visual recognition time at around 100 milliseconds. Potter's study cut that by nearly an order of magnitude, providing evidence for **feedforward processing** — an initial neural wave through the visual cortex sufficient to identify complex stimuli without requiring a feedback loop.\n\nThe implication for learning design: the visual channel is not a secondary pathway. It is extraordinarily fast and processes meaning before conscious awareness kicks in. When a learner opens a cluttered, text-heavy training module, their visual system has already processed that chaos and formed a first impression — in milliseconds — before they read a single word."
+        },
+        {
+          "id": "block-2-1-009",
+          "type": "callout",
+          "calloutType": "research-note",
+          "content": "**Research Note:** Potter, M. C., et al. (2014). Detecting meaning in RSVP at 13 ms per picture. *Attention, Perception, & Psychophysics, 76*(2), 270–279.\n\n[PubMed](https://pubmed.ncbi.nlm.nih.gov/24374558/) | [MIT News](https://news.mit.edu/2014/in-the-blink-of-an-eye-0116)"
+        },
+        {
+          "id": "block-2-1-010",
+          "type": "callout",
+          "calloutType": "data-point",
+          "content": "**Data Point:** 13 ms image recognition — nearly 8x faster than the previous 100 ms estimate. The visual system processes meaning before conscious awareness.\n\n*Potter et al. (2014), MIT.*"
+        },
+        {
+          "id": "block-2-1-011",
+          "type": "text",
+          "content": "## What This Means for Learning Design\n\nIf the evidence is this clear — two channels, 6.5x retention improvement, 13 ms visual processing — why does most training still look like walls of text? Because organizations treat visuals as decoration — something added at the end to look polished. A stock photo here, a corporate logo there. But these are not the visuals that activate meaningful dual coding. A stock photo of smiling businesspeople does not create a second memory trace for a compliance procedure.\n\nEffective visual design means creating **relevant, explanatory visuals** that encode the same concept the text teaches through the visual channel — such as process diagrams that map steps, annotated illustrations showing spatial relationships, and comparison visuals placing options side by side. These trigger the dual-code advantage.\n\nRachel Okonkwo manages training at a financial services firm and is evaluating two vendor proposals. Vendor A delivers text modules with stock photos. Vendor B delivers the same content with custom diagrams and annotated process flows tied to each concept. The research is clear: Vendor B is not delivering better-looking content — they are delivering content the brain will encode more deeply and retrieve more reliably. That is a measurable difference."
+        },
+        {
+          "id": "block-2-1-012",
+          "type": "reflection",
+          "placement": "after-section",
+          "sectionId": "block-2-1-011",
+          "title": "Lab Reflection: Your Own Training Library",
+          "content": "Think about the last training module you either built, reviewed, or completed.",
+          "entryChoice": {
+            "prompt": "How much of that training paired key concepts with meaningful, explanatory visuals (not decorative stock photos)?",
+            "options": [
+              {"id": "a", "label": "Almost none — it was mostly text", "followUp": "Based on the Picture Superiority Effect, the retention rate for that content is likely near 10% after three days. A single relevant diagram per key concept could push that toward 65%. The gap between what was spent and what was retained is enormous."},
+              {"id": "b", "label": "Some stock photos, but they didn't illustrate concepts", "followUp": "Stock photos of smiling businesspeople do not trigger dual coding. They are seductive details — decorative images that consume visual channel bandwidth without creating a second memory trace for the actual content. The visual channel was active but wasted."},
+              {"id": "c", "label": "A few meaningful diagrams or process visuals", "followUp": "Those diagrams are likely the sections with the highest retention. The research predicts that learners remember the visually-supported concepts 6.5 times better than the text-only sections. The question is: why were only a few concepts given this advantage?"},
+              {"id": "d", "label": "Most concepts had relevant, explanatory visuals", "followUp": "That training was applying dual coding whether the designers knew the theory or not. The prediction: retention and application rates for that program are significantly above average. This is what evidence-based design looks like in practice."}
+            ]
+          },
+          "openEndedPrompt": "Now identify one specific section of a training you have seen where a meaningful visual could replace or supplement text-heavy content. What concept was being taught, and what visual would activate the second channel?"
+        },
+        {
+          "id": "block-2-1-013",
+          "type": "knowledge-check",
+          "placement": "end-of-lesson",
+          "title": "Analysis Check: Dual Coding Theory",
+          "prompt": "According to Paivio's Dual Coding Theory, why does combining a relevant diagram with a written explanation produce better learning outcomes than the written explanation alone?",
+          "options": [
+            {
+              "label": "The diagram makes the content more visually appealing, which increases motivation to read",
+              "correct": false,
+              "feedback": "Not quite. While visual appeal can affect motivation, the Dual Coding advantage is about memory architecture, not aesthetics. Consider what happens in the brain when both channels process the same concept."
+            },
+            {
+              "label": "Both the verbal and visual processing systems encode the concept simultaneously, creating two retrievable memory traces instead of one",
+              "correct": true,
+              "feedback": "Correct. The research confirms that when both the verbal system (logogens) and the visual system (imagens) encode the same concept, referential connections form between the two representations. This creates a richer, more retrievable memory — the dual-code advantage that Paivio documented across decades of research."
+            },
+            {
+              "label": "Diagrams contain more information than text, so learners absorb more data per minute",
+              "correct": false,
+              "feedback": "Not quite. The advantage is not about information density — it is about how the brain encodes. Two separate memory systems processing the same concept creates redundancy in memory storage, not just more data."
+            },
+            {
+              "label": "Visual processing is easier than reading, so diagrams reduce the total effort required",
+              "correct": false,
+              "feedback": "Not quite. The benefit is not about reducing effort — it is about creating two independent memory traces through two distinct processing channels. Both channels do real cognitive work."
+            }
+          ],
+          "correctAnswer": 1,
+          "explanation": "The research confirms that when both the verbal system (logogens) and the visual system (imagens) encode the same concept, referential connections form between the two representations. This creates a richer, more retrievable memory — the dual-code advantage that Paivio documented across decades of research."
+        },
+        {
+          "id": "block-2-1-014",
+          "type": "knowledge-check",
+          "placement": "end-of-lesson",
+          "title": "Analysis Check: Picture Superiority Effect",
+          "prompt": "John Medina's synthesis of the Picture Superiority Effect research shows that adding a relevant image to orally presented information increases three-day retention from approximately 10% to approximately 65%. What does this finding most directly imply for training design?",
+          "options": [
+            {
+              "label": "All text should be replaced with images to maximize retention",
+              "correct": false,
+              "feedback": "Not quite. The research shows that the combination of verbal information plus relevant visuals produces the strongest retention — not visuals alone. The dual-code advantage requires both channels working together."
+            },
+            {
+              "label": "Stock photography should be added to every training page to boost engagement",
+              "correct": false,
+              "feedback": "Not quite. The Picture Superiority Effect depends on *relevant* images that encode the same concept the text teaches. Decorative or generic stock photos do not create a meaningful second memory trace for the learning content."
+            },
+            {
+              "label": "Every key concept should be supported by a relevant visual that encodes the same information through the visual channel",
+              "correct": true,
+              "feedback": "Correct. The evidence reveals that the 10% to 65% improvement depends on the image being relevant — meaning it encodes the same concept through the visual channel. This is what triggers the dual-code advantage. Decorative images do not produce this effect. Explanatory diagrams, annotated illustrations, and conceptual visuals do."
+            },
+            {
+              "label": "Training should be delivered entirely through video since video contains both audio and visuals",
+              "correct": false,
+              "feedback": "Not quite. While video contains both channels, the Picture Superiority Effect is specifically about relevant, concept-aligned visuals. A talking-head video provides audio but may not provide meaningful visual encoding of the concepts being taught."
+            }
+          ],
+          "correctAnswer": 2,
+          "explanation": "The evidence reveals that the 10% to 65% improvement depends on the image being relevant — meaning it encodes the same concept through the visual channel. This is what triggers the dual-code advantage. Decorative images do not produce this effect. Explanatory diagrams, annotated illustrations, and conceptual visuals do."
+        },
+        {
+          "id": "block-2-1-015",
+          "type": "key-takeaway",
+          "content": "Paivio's Dual Coding Theory (1971, 1986) establishes that the brain processes information through two distinct channels: verbal (logogens) and visual (imagens)\n\nWhen both channels encode the same concept, referential connections create a dual-code advantage — two memory traces instead of one\n\nThe Picture Superiority Effect shows retention jumps from ~10% to ~65% when relevant images accompany verbal information (Medina, Brain Rules)\n\nMIT research (Potter et al., 2014) demonstrates the brain identifies complex visual scenes in as little as 13 milliseconds — visual processing is extraordinarily fast\n\nEffective learning design requires relevant, explanatory visuals — not decorative stock photos — to trigger meaningful dual coding"
+        }
+      ]
+    },
+    {
+      "lessonId": "lesson-2-2",
+      "title": "The Overload Trap",
+      "description": "Observation 2.2 — Why the brain has a processing bottleneck, how poor design overwhelms it, and what the research says about removing the noise so learning can happen.",
+      "duration": 6,
+      "objectives": [
+        "Define the three types of cognitive load: intrinsic, extraneous, and germane",
+        "Explain how poor design increases extraneous load at the expense of germane processing",
+        "Apply Mayer's Coherence and Signaling principles to identify design problems"
+      ],
+      "contentBlocks": [
+        {
+          "id": "block-2-2-hero",
+          "type": "hero-banner",
+          "imagePrompt": "Syd Mead inspired futurism, industrial design illustration, marker rendering style, precise perspective. A professional researcher stands in a Design Lab observation chamber, looking at three large suspended glass specimen cylinders arranged in a row. The left cylinder glows steady teal (#00B4D8) and contains a tightly organized crystalline structure labeled 'Intrinsic.' The center cylinder pulses with chaotic red-amber sparks and contains a tangled, noisy mass of jagged shapes labeled 'Extraneous.' The right cylinder glows warm amber (#F7A325) and contains a growing, branching neural network structure labeled 'Germane.' Above the cylinders, a holographic gauge shows a horizontal bar nearly full, representing limited working memory capacity. Chrome observation rails, curved glass control surfaces, golden hour cityscape through floor-to-ceiling windows. Deep charcoal (#1A1A2E) environment.",
+          "imageRatio": "21:9",
+          "overlayText": "Observation 2.2 — The Overload Trap"
+        },
+        {
+          "id": "block-2-2-001",
+          "type": "text",
+          "content": "## The Bottleneck You Cannot Avoid\n\nIn the previous observation, you discovered that the brain has two processing channels. Now for the constraint that changes everything: both channels have a hard limit on how much they can handle at any moment.\n\nYour working memory — the mental workspace for holding and manipulating new information — holds roughly four to seven chunks of novel information at a time, fading within about 20 seconds without rehearsal. All new learning must pass through this bottleneck.\n\nIn 1988, John Sweller published *Cognitive Load During Problem Solving: Effects on Learning* in *Cognitive Science* (Vol. 12, Issue 2, pp. 257-285), arguing that instructional design either respects or overwhelms this limited working memory. He called it **Cognitive Load Theory**, and it has become one of the most influential frameworks in instructional design.\n\nThe core insight: working memory capacity is fixed, but how that capacity gets *used* is not. Consider this: two training modules can cover identical content yet produce vastly different learning outcomes based solely on how information is structured. The way information is structured and presented determines whether working memory is spent on learning or wasted fighting bad design. Sweller identified three types of load competing for this limited resource."
+        },
+        {
+          "id": "block-2-2-002",
+          "type": "callout",
+          "calloutType": "research-note",
+          "content": "**Research Note:** Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. *Cognitive Science, 12*(2), 257-285.\n\n[Wiley Online Library](https://onlinelibrary.wiley.com/doi/abs/10.1207/s15516709cog1202_4) | [PsycNET](https://psycnet.apa.org/record/1989-15124-001)"
+        },
+        {
+          "id": "block-2-2-003",
+          "type": "text",
+          "content": "## The Three Loads: A Working Memory Budget\n\nSweller's framework divides working memory costs into three categories.\n\n**Intrinsic cognitive load** comes from the material's inherent complexity. Compound interest has higher intrinsic load than shape identification. It is determined by material complexity and learner prior knowledge, and can be managed through sequencing and scaffolding.\n\n**Extraneous cognitive load** is caused by *how* material is presented. Think about a training screen cluttered with sidebars, stock photos, and decorative borders — all of these steal working memory without contributing to learning. Extraneous load is waste, entirely under the designer's control.\n\n**Germane cognitive load** is the processing devoted to building understanding — forming schemas, making connections, integrating new knowledge. This is the productive load. This is learning.\n\nThe critical relationship: these three loads share one fixed pool. When extraneous load goes up, germane load must go down. Most training fails not because the content is too hard (intrinsic), but because the design is too noisy (extraneous), leaving nothing for actual learning (germane)."
+        },
+        {
+          "id": "block-2-2-004",
+          "type": "infographic",
+          "placement": "after-section",
+          "sectionId": "block-2-2-003",
+          "title": "The Cognitive Load Balance — Three Loads, One Budget",
+          "description": "A visual model showing working memory as a fixed-capacity container divided among three types of cognitive load. Intrinsic load (teal) represents material complexity. Extraneous load (coral/red) represents design-caused waste. Germane load (amber/gold) represents productive learning. When extraneous load expands, germane load shrinks — illustrated by a see-saw or squeeze effect.",
+          "imagePrompt": "Syd Mead inspired futurism, industrial design illustration. A floating holographic data panel against deep charcoal (#1A1A2E) background. The panel displays a horizontal capacity bar labeled 'Working Memory Capacity' at the top. Below it, three stacked sections fill the bar: the bottom section in teal (#00B4D8) labeled 'Intrinsic Load — Material Complexity' stays fixed. The middle section in coral (#E63946) labeled 'Extraneous Load — Design Waste' is shown in two states side by side — one small (good design) and one expanded (bad design). The top section in amber (#F7A325) labeled 'Germane Load — Actual Learning' correspondingly shrinks when extraneous load expands. Arrows and labels show the inverse relationship. Clean holographic glow, marker rendering style, precise linework.",
+          "imageRatio": "16:9"
+        },
+        {
+          "id": "block-2-2-005",
+          "type": "text",
+          "content": "## The Overload Trap in Action\n\nMarcus Chen, VP of People Operations at a startup, remembers very little from the corporate training he has taken. Consider his last compliance module: the screen is packed with legal text, a sidebar of 'fun facts,' a stock photo of a gavel, twelve navigation buttons, and background music. Every one of those elements costs working memory. The legal text carries genuine intrinsic load — the content is inherently complex. But the sidebar, stock photo, music, and twelve-button navigation are all extraneous — burning limited cognitive budget on noise. By the time his working memory gets to the actual legal concepts, the budget is nearly exhausted.\n\nNow picture the same content redesigned: one concept per screen, clear headings, a single relevant decision-tree diagram, minimal navigation. Same intrinsic load, but extraneous load has been slashed — and all that freed-up working memory is now available for germane processing. That is the difference design makes. Not aesthetics. Architecture."
+        },
+        {
+          "id": "block-2-2-006",
+          "type": "callout",
+          "calloutType": "notice-this",
+          "content": "**Notice This:** This page uses generous white space, one concept per section, and no decorative images. Every visual element ties directly to the content. The layout minimizes extraneous load so germane processing can focus on understanding Cognitive Load Theory — for example, the course practices what it teaches by applying these very principles to the page you are reading."
+        },
+        {
+          "id": "block-2-2-007",
+          "type": "text",
+          "content": "## Mayer's Coherence Principle — Cut the Noise\n\nIf Sweller built the theory, Richard Mayer built the playbook. Mayer, a professor of psychology at UC Santa Barbara, spent decades running controlled experiments testing specific design decisions against learning outcomes. The **Coherence Principle** states: people learn more deeply from multimedia messages when extraneous material is excluded rather than included.\n\nThis covers three categories supported by experimental evidence: irrelevant words and pictures, irrelevant sounds and music, and unneeded symbols. Mayer calls these attention-grabbing but off-target additions **seductive details** — for instance, fun anecdotes, mood-setting stock photos, and atmospheric soundtracks. They feel engaging but the research shows they hurt learning.\n\nThe median effect size in *Multimedia Learning* (Cambridge University Press, 2009) is **d = 0.97** — a large effect by any standard in educational research. That means learners in the clean-design condition outperformed approximately 83% of those in the cluttered condition on tests of understanding and transfer."
+        },
+        {
+          "id": "block-2-2-008",
+          "type": "callout",
+          "calloutType": "data-point",
+          "content": "**Data Point:** Coherence Principle: d = 0.97. Clean design outperformed cluttered design for ~83% of learners.\n\n*Mayer, R. E. (2009). Multimedia Learning (2nd ed.). Cambridge University Press.* [Cambridge University Press](https://www.cambridge.org/core/books/multimedia-learning/7A62F072A71289E1E262980CB026A3F9)"
+        },
+        {
+          "id": "block-2-2-009",
+          "type": "text",
+          "content": "## Mayer's Signaling Principle — Guide the Eye\n\nEven when content is relevant, learners struggle if they cannot tell what to focus on. The **Signaling Principle** (also called Cueing) states that people learn better when cues highlight the organization of essential material — headings, bold text, arrows, numbering, color coding.\n\nSchneider, Beege, Nebel, and Rey (2018) published a meta-analysis in *Educational Research Review* covering 103 studies and 12,201 participants. Signaling improved retention (**g = 0.53**) and transfer (g = 0.33). Mayer's own framework reports approximately d = 0.46.\n\nThese are small design decisions — adding a heading, bolding a key term, placing an arrow — that cost almost nothing yet produce measurable learning gains. In practice, this means that even a single well-placed heading or bolded key term can redirect cognitive resources from navigation to comprehension. Elena Vasquez can evaluate any training proposal with a simple checklist: clear headings, distinguished key terms, labeled diagrams, visual hierarchy. Where these are missing, learners spend working memory on navigation instead of learning."
+        },
+        {
+          "id": "block-2-2-010",
+          "type": "callout",
+          "calloutType": "research-note",
+          "content": "**Research Note:** Schneider, S., et al. (2018). A meta-analysis of how signaling affects learning with media. *Educational Research Review, 23*, 1-24. 103 studies, N = 12,201.\n\n[ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S1747938X17300581)"
+        },
+        {
+          "id": "block-2-2-011",
+          "type": "callout",
+          "calloutType": "data-point",
+          "content": "**Data Point:** Signaling: g = 0.53 retention, g = 0.33 transfer across 103 studies. Small design changes, measurable impact.\n\n*Schneider, Beege, Nebel, & Rey (2018), Educational Research Review.*"
+        },
+        {
+          "id": "block-2-2-012",
+          "type": "interactive",
+          "placement": "after-section",
+          "sectionId": "block-2-2-011",
+          "component": "before-after-comparison",
+          "title": "Lab Specimen: Spot the Extraneous Load",
+          "description": "Compare two versions of the same training content. The 'Before' version contains multiple sources of extraneous cognitive load. The 'After' version applies the Coherence and Signaling principles. Identify the specific design elements that changed and connect each change to the research.",
+          "beforeContent": {
+            "title": "Version A — Before Redesign",
+            "description": "A training screen on medication dosage calculation. The screen features: a dense paragraph of text with no headings or bold keywords; a sidebar with 'Did You Know?' trivia about the history of pharmacology; a stock photo of a smiling pharmacist unrelated to the calculation; background with a subtle pattern texture; eight navigation buttons across the top; a decorative border with pill-shaped graphics; small font size with minimal line spacing.",
+            "imagePrompt": "Syd Mead inspired futurism, industrial design illustration. A suspended glass specimen cylinder in a chrome lab environment. Inside the cylinder, a holographic training screen floats, deliberately cluttered: dense text blocks with no visual hierarchy, a sidebar panel with distracting trivia, a generic stock photo thumbnail, decorative border elements, an overcrowded navigation bar with too many buttons, and a textured background. The cylinder has a small label reading 'Specimen A — Before.' Teal (#00B4D8) holographic glow, deep charcoal (#1A1A2E) environment."
+          },
+          "afterContent": {
+            "title": "Version B — After Redesign",
+            "description": "The same medication dosage calculation content, redesigned: clear heading identifying the concept; key terms in bold; a step-by-step annotated diagram showing the calculation process; generous white space between sections; no sidebar, no stock photo, no decorative border; minimal navigation (just Back, Next, and Progress); readable font size with comfortable line spacing.",
+            "imagePrompt": "Syd Mead inspired futurism, industrial design illustration. A suspended glass specimen cylinder in a chrome lab environment. Inside the cylinder, a holographic training screen floats, clean and organized: a clear heading at the top, bold key terms in the text, a well-labeled step-by-step diagram with arrows showing the calculation flow, generous white space, minimal navigation with just two buttons, and no decorative elements. The cylinder has a small label reading 'Specimen B — After.' Amber (#F7A325) holographic glow, deep charcoal (#1A1A2E) environment."
+          },
+          "analysisQuestions": [
+            "Identify at least three sources of extraneous cognitive load in Version A that were removed in Version B.",
+            "Which specific change demonstrates the Coherence Principle — removing seductive details?",
+            "Which specific changes demonstrate the Signaling Principle — adding cues to highlight organization?",
+            "Estimate how much working memory is freed up for germane processing in Version B compared to Version A."
+          ]
+        },
+        {
+          "id": "block-2-2-013",
+          "type": "text",
+          "content": "## Putting the Pieces Together — Design as Cognitive Architecture\n\nFrom Observation 2.1, you know the brain processes information through two channels and that activating both with relevant content creates stronger memory traces. From this observation, you know both channels share a limited working memory budget divided among intrinsic, extraneous, and germane load.\n\nDual Coding Theory tells you to use both channels. Cognitive Load Theory tells you to use them *wisely* — filling them with relevant content (germane load) rather than noise (extraneous load). Mayer's Coherence Principle (d = 0.97) says remove anything that does not support the learning objective. His Signaling Principle (g = 0.53) says add cues that highlight structure and key points.\n\nThis is what we mean when we say design is not decoration. Design is cognitive architecture. Every layout decision, visual element, and navigation choice either adds to or subtracts from the learner's ability to process and remember content. Imagine a screen where every element earns its place versus one cluttered with decorative noise — the research quantifies exactly how much that difference matters. The effect sizes are not trivial — d = 0.97 for coherence and g = 0.53 for signaling translate directly into whether learners remember what they learned.\n\nDavid Kim, the instructional designer, now has research-backed vocabulary. When a stakeholder asks why decorative stock photos should be removed or why headings need to be clearer, he can say: 'Mayer's research shows removing extraneous material produces d = 0.97 on learning outcomes, and adding organizational cues improves retention by g = 0.53. This is not an aesthetic choice — it is a cognitive architecture decision.'"
+        },
+        {
+          "id": "block-2-2-014",
+          "type": "exercise",
+          "placement": "after-section",
+          "sectionId": "block-2-2-013",
+          "title": "Lab Exercise: The Extraneous Load Audit",
+          "content": "Choose a piece of training content you have access to — something you have built, managed, or recently completed as a learner. Conduct a quick extraneous load audit using the following checklist:\n\n**Coherence Check:**\n- Are there decorative images that do not directly illustrate or explain a concept? (Extraneous)\n- Is there background music or ambient sound? (Extraneous)\n- Are there 'fun facts,' sidebars, or anecdotes that do not support the learning objective? (Seductive details)\n- Are there design elements (borders, textures, animations) that serve no instructional purpose? (Extraneous)\n\n**Signaling Check:**\n- Do headings clearly describe the content of each section? (Signal)\n- Are key terms visually distinguished through bold, color, or size? (Signal)\n- Do diagrams use labels, arrows, or numbering to guide attention? (Signal)\n- Is there a clear visual hierarchy — can you tell where to look first, second, third? (Signal)\n\nFor each extraneous element you find, estimate how much working memory it costs. For each missing signal, estimate how much working memory learners spend figuring out the organization on their own.\n\nThis is the lens you now have. Use it.",
+          "exerciseType": "self-directed-audit"
+        },
+        {
+          "id": "block-2-2-015",
+          "type": "knowledge-check",
+          "placement": "end-of-lesson",
+          "title": "Analysis Check: Cognitive Load in Practice",
+          "prompt": "A training module includes a paragraph explaining a safety procedure, a 'Did You Know?' sidebar with interesting historical facts about workplace safety, a stock photo of a hard hat, and background music. According to Cognitive Load Theory, what is the most likely effect on learning?",
+          "options": [
+            {
+              "label": "The extra elements increase engagement, which compensates for any cognitive load",
+              "correct": false,
+              "feedback": "Not quite. The research shows the opposite: seductive details and extraneous elements reduce learning outcomes even when they feel engaging. The d = 0.97 effect size for the Coherence Principle demonstrates that removing these elements significantly improves learning."
+            },
+            {
+              "label": "The sidebar, stock photo, and music create extraneous cognitive load that reduces the working memory available for understanding the safety procedure",
+              "correct": true,
+              "feedback": "Correct. The evidence confirms that the sidebar (seductive details), stock photo (irrelevant visual), and background music (irrelevant auditory input) all create extraneous cognitive load. Since working memory is fixed, every resource spent processing these elements is unavailable for germane processing — actually understanding the safety procedure. Mayer's Coherence Principle (d = 0.97) demonstrates this with a large effect size."
+            },
+            {
+              "label": "The elements have no effect because working memory can handle unlimited visual information",
+              "correct": false,
+              "feedback": "Not quite. Working memory has well-documented capacity limits — roughly four to seven chunks of novel information. Sweller's Cognitive Load Theory is built on this constraint. Every extraneous element competes for these limited resources."
+            },
+            {
+              "label": "Only the background music is a problem because it interferes with reading; the other elements are fine",
+              "correct": false,
+              "feedback": "Not quite. Mayer's Coherence Principle identifies three types of extraneous material: irrelevant words and pictures, irrelevant sounds and music, and unneeded symbols. All three categories in this example — the sidebar, the stock photo, and the music — create extraneous load."
+            }
+          ],
+          "correctAnswer": 1,
+          "explanation": "The sidebar (seductive details), stock photo (irrelevant visual), and background music (irrelevant auditory input) all create extraneous cognitive load. Since working memory is fixed, every resource spent processing these elements is unavailable for germane processing — actually understanding the safety procedure. Mayer's Coherence Principle (d = 0.97) demonstrates this with a large effect size."
+        },
+        {
+          "id": "block-2-2-016",
+          "type": "knowledge-check",
+          "placement": "end-of-lesson",
+          "title": "Analysis Check: Signaling Principle Application",
+          "prompt": "Elena Vasquez is reviewing two vendor proposals. Vendor A includes detailed content with dense paragraphs, no headings, and no visual hierarchy. Vendor B covers the same content but uses clear headings, bold key terms, and numbered steps in diagrams. Based on Mayer's Signaling Principle, which vendor's design is more likely to produce better learning outcomes, and why?",
+          "options": [
+            {
+              "label": "Vendor A, because learners who work harder to find information remember it better",
+              "correct": false,
+              "feedback": "Not quite. This describes a common misconception. The difficulty of navigating a poorly organized layout is extraneous load — not the kind of productive difficulty that builds understanding. The signaling research (g = 0.53 for retention) shows that reducing this navigation burden improves learning."
+            },
+            {
+              "label": "Vendor B, because signaling cues (headings, bold text, numbered steps) reduce the cognitive effort spent figuring out organization, freeing working memory for germane processing",
+              "correct": true,
+              "feedback": "Correct. The research confirms that signaling cues direct attention to relevant content and reveal organizational structure, reducing the extraneous load of 'figuring out what is important.' Schneider et al.'s 2018 meta-analysis of 103 studies showed that signaling improves retention (g = 0.53) and transfer (g = 0.33). Vendor B's design choices are not cosmetic — they are evidence-based cognitive architecture decisions."
+            },
+            {
+              "label": "Neither — the content is the same, so design differences do not affect learning outcomes",
+              "correct": false,
+              "feedback": "Not quite. This is exactly the assumption that Cognitive Load Theory challenges. Same content presented with different design produces measurably different learning outcomes because design determines how working memory resources are allocated across intrinsic, extraneous, and germane load."
+            },
+            {
+              "label": "Vendor B, because it looks more professional and learners trust professional-looking content",
+              "correct": false,
+              "feedback": "While aesthetics can affect trust, the Signaling Principle is about cognition, not appearance. The benefit comes from reducing the cognitive work of figuring out organization — not from looking polished. The effect is measured in learning outcomes, not perception."
+            }
+          ],
+          "correctAnswer": 1,
+          "explanation": "Signaling cues direct attention to relevant content and reveal organizational structure, reducing the extraneous load of figuring out what is important. Schneider et al.'s 2018 meta-analysis of 103 studies showed that signaling improves retention (g = 0.53) and transfer (g = 0.33). Vendor B's design choices are not cosmetic — they are evidence-based cognitive architecture decisions."
+        },
+        {
+          "id": "block-2-2-017",
+          "type": "reflection",
+          "placement": "after-section",
+          "sectionId": "block-2-2-016",
+          "title": "Study 2 Closing Reflection",
+          "content": "You have now examined the cognitive science that explains why design is not decoration — it is a direct input to how your brain processes, encodes, and retrieves information.\n\nDual Coding Theory shows you that two channels are better than one. Cognitive Load Theory shows you that those channels have hard limits. And Mayer's principles give you specific, evidence-based rules for respecting those limits.",
+          "entryChoice": {
+            "prompt": "Which concept from Study 2 will most change how you evaluate training going forward?",
+            "options": [
+              {"id": "a", "label": "Dual Coding — using both channels", "followUp": "You now have a concrete lens: for every key concept in a training, ask 'Is this activating both channels?' If the answer is no, the research predicts roughly 10% retention after three days instead of 65%. That single question transforms every design review."},
+              {"id": "b", "label": "Cognitive Load — the three-load budget", "followUp": "You now see every design element as a budget allocation. Decorative images, cluttered navigation, background music — each one costs working memory that could go to actual learning. The question 'Is this intrinsic, extraneous, or germane?' is now your diagnostic tool."},
+              {"id": "c", "label": "Coherence Principle — cut the noise", "followUp": "With d = 0.97, the Coherence Principle is one of the strongest effects in educational research. You now have the data to say: 'Removing this decorative element will improve learning outcomes for 83% of learners.' That is not opinion — it is evidence."},
+              {"id": "d", "label": "Signaling Principle — guide the eye", "followUp": "Small design decisions with measurable impact — g = 0.53 for retention across 103 studies. Adding a heading, bolding a key term, placing an arrow. You now know these are not cosmetic choices but cognitive architecture decisions with documented effect sizes."}
+            ]
+          },
+          "openEndedPrompt": "In one sentence, describe how you will apply this insight the next time you evaluate or build training."
+        },
+        {
+          "id": "block-2-2-018",
+          "type": "key-takeaway",
+          "content": "Sweller's Cognitive Load Theory (1988) identifies three types of load competing for limited working memory: intrinsic (material complexity), extraneous (design waste), and germane (actual learning)\n\nExtraneous and germane load have an inverse relationship — suppose design waste goes up, then learning capacity must go down\n\nMayer's Coherence Principle (d = 0.97): removing extraneous material produces a large, replicable improvement in learning outcomes\n\nMayer's Signaling Principle (g = 0.53 retention, g = 0.33 transfer): adding organizational cues like headings, bold text, and arrows improves learning at almost zero cost\n\nDesign is cognitive architecture — every layout decision, visual element, and navigation choice either adds to or subtracts from the learner's ability to process and remember content"
+        }
+      ]
+    }
+  ]
+}

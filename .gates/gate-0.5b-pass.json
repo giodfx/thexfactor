@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "timestamp": "2026-02-10T13:49:11.814Z",
+  "checks": [
+    {
+      "name": "Experience Design File",
+      "status": "PASS",
+      "message": "experience-design.json exists"
+    },
+    {
+      "name": "Experience Metaphor",
+      "status": "PASS",
+      "message": "Defined: \"The Design Lab\""
+    },
+    {
+      "name": "Tone and Voice",
+      "status": "PASS",
+      "message": "Complete: Knowledgeable peer and research guide — not a lecturer, not a salesperson | Formality 3 | 10th grade"
+    },
+    {
+      "name": "Terminology Substitutions",
+      "status": "PASS",
+      "message": "12 substitution rules defined"
+    },
+    {
+      "name": "Content Language Guidelines",
+      "status": "PASS",
+      "message": "Content language guidelines defined"
+    },
+    {
+      "name": "Visual Style Guide",
+      "status": "PASS",
+      "message": "Visual style guide defined"
+    }
+  ],
+  "summary": "PASS"
+}

@@ -1,0 +1,631 @@
+{
+  "projectId": "TheXFactor",
+  "courseTitle": "The X-Factor: Why Design Is the Missing Piece in Learning",
+  "analyzedAt": "2026-02-10T17:00:00.000Z",
+  "summary": {
+    "totalLessons": 8,
+    "mediaItems": {
+      "images": 13,
+      "videos": 0,
+      "audio": 8,
+      "animations": 4,
+      "interactive": 25
+    },
+    "estimatedEffort": {
+      "hours": 85,
+      "cost": "$2,500-4,000"
+    },
+    "priorityBreakdown": {
+      "high": 32,
+      "medium": 14,
+      "low": 4
+    }
+  },
+  "lessonPlans": [
+    {
+      "lessonId": "lesson-1-1",
+      "lessonTitle": "The Training Paradox",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Visual anchor — empty training room symbolizing the paradox of investment without engagement",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-1-1-hero",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          },
+          {
+            "type": "conceptual",
+            "priority": "high",
+            "rationale": "Before/after design comparison — visceral demonstration of design's impact on the same content",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-1-1-conceptual",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          }
+        ],
+        "videos": [],
+        "audio": [
+          {
+            "type": "narration",
+            "priority": "medium",
+            "rationale": "Accessibility — full lesson narration via TTS for screen reader users and auditory learners",
+            "content": "Auto-generated from lesson text",
+            "effort": "1 hour (TTS generation + review)"
+          }
+        ],
+        "animations": [
+          {
+            "type": "data-visualization",
+            "priority": "medium",
+            "rationale": "Animated counter showing $98B investment figure and 12% application rate — the core paradox. Abstract number reveal, no charts.",
+            "effort": "2 hours"
+          }
+        ],
+        "interactive": [
+          {
+            "type": "accordion",
+            "priority": "high",
+            "rationale": "Expandable stats reveal for The Effectiveness Gap data points",
+            "existingPlan": "interactive-specs.json#lesson-1-1-accordio-0",
+            "status": "spec-ready",
+            "effort": "2-3 hours"
+          },
+          {
+            "type": "drag-drop",
+            "priority": "high",
+            "rationale": "Categorization: symptoms vs root causes of training failure",
+            "existingPlan": "interactive-specs.json#lesson-1-1-dragdro-1",
+            "status": "spec-ready",
+            "effort": "3-4 hours"
+          },
+          {
+            "type": "spectrum-continuum",
+            "priority": "high",
+            "rationale": "Self-assessment spectrum: where does your organization's training fall on the effectiveness scale",
+            "existingPlan": "interactive-specs.json#lesson-1-1-spectrum-2",
+            "status": "spec-ready",
+            "effort": "2-3 hours"
+          },
+          {
+            "type": "reflection",
+            "priority": "high",
+            "rationale": "Hybrid forced-choice reflection on abandoned training experience (already in Phase 1 content)",
+            "status": "implemented",
+            "effort": "0 (already built)"
+          }
+        ]
+      },
+      "totalEffort": "10-13 hours",
+      "estimatedCost": "$300-500"
+    },
+    {
+      "lessonId": "lesson-2-1",
+      "lessonTitle": "Two Channels, One Brain",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Neuroscience researcher with brain model — dual channel concept visualized through teal/amber lighting",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-2-1-hero",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          },
+          {
+            "type": "conceptual",
+            "priority": "high",
+            "rationale": "10% vs 65% retention metaphor — sparse vs rich visual composition",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-2-1-conceptual",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          }
+        ],
+        "videos": [],
+        "audio": [
+          {
+            "type": "narration",
+            "priority": "medium",
+            "rationale": "Accessibility — full lesson narration via TTS",
+            "effort": "1 hour"
+          }
+        ],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "hot-spot",
+            "priority": "high",
+            "rationale": "Explore dual coding diagram — click on verbal and visual channels to see how they interact",
+            "existingPlan": "interactive-opportunities.json#lesson-2-1",
+            "status": "opportunity-identified",
+            "effort": "3-4 hours"
+          },
+          {
+            "type": "reflection",
+            "priority": "high",
+            "rationale": "Hybrid forced-choice reflection on visual usage in recent training (already in Phase 1 content)",
+            "status": "implemented",
+            "effort": "0 (already built)"
+          }
+        ]
+      },
+      "totalEffort": "5-6 hours",
+      "estimatedCost": "$150-250"
+    },
+    {
+      "lessonId": "lesson-2-2",
+      "lessonTitle": "The Overload Trap",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Professional experiencing cognitive overload — visual metaphor for extraneous load",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-2-2-hero",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          }
+        ],
+        "videos": [],
+        "audio": [
+          {
+            "type": "narration",
+            "priority": "medium",
+            "rationale": "Accessibility — full lesson narration via TTS",
+            "effort": "1 hour"
+          }
+        ],
+        "animations": [
+          {
+            "type": "data-visualization",
+            "priority": "medium",
+            "rationale": "Animated cognitive load balance — three loads dynamically adjusting as design changes. Abstract bars of light shifting in intensity.",
+            "effort": "3 hours"
+          }
+        ],
+        "interactive": [
+          {
+            "type": "before-after-comparison",
+            "priority": "high",
+            "rationale": "Lab Specimen: Identify extraneous load in design comparison (already in Phase 1 content as interactive block)",
+            "status": "implemented",
+            "effort": "0 (already built)"
+          },
+          {
+            "type": "hot-spot",
+            "priority": "high",
+            "rationale": "Interactive cognitive load diagram — click regions to see which design choices increase/decrease each load type",
+            "existingPlan": "interactive-opportunities.json#lesson-2-2",
+            "status": "opportunity-identified",
+            "effort": "3-4 hours"
+          },
+          {
+            "type": "reflection",
+            "priority": "high",
+            "rationale": "Hybrid forced-choice reflection mapping to Study 2 concepts (already in Phase 1 content)",
+            "status": "implemented",
+            "effort": "0 (already built)"
+          }
+        ]
+      },
+      "totalEffort": "7-9 hours",
+      "estimatedCost": "$200-350"
+    },
+    {
+      "lessonId": "lesson-3-1",
+      "lessonTitle": "What You See Is What You Learn",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Creative director at design wall — typography, color, and visual hierarchy as cognitive tools",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-3-1-hero",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          },
+          {
+            "type": "conceptual",
+            "priority": "high",
+            "rationale": "Color theory demonstration — color swatches arranged to show cognitive effects of color on memory",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-3-1-conceptual",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          }
+        ],
+        "videos": [],
+        "audio": [
+          {
+            "type": "narration",
+            "priority": "medium",
+            "rationale": "Accessibility — full lesson narration via TTS",
+            "effort": "1 hour"
+          }
+        ],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "design-comparison",
+            "priority": "high",
+            "rationale": "Lab Specimen: Same content, different typography (already in Phase 1 content as interactive block)",
+            "status": "implemented",
+            "effort": "0 (already built)"
+          },
+          {
+            "type": "spectrum-continuum",
+            "priority": "high",
+            "rationale": "Rate visual design quality on a spectrum from cluttered to clean",
+            "existingPlan": "interactive-specs.json#lesson-3-1-spectrum-8",
+            "status": "spec-ready",
+            "effort": "2-3 hours"
+          },
+          {
+            "type": "hot-spot",
+            "priority": "high",
+            "rationale": "Click regions of a design layout to identify hierarchy, white space, and color system choices",
+            "existingPlan": "interactive-opportunities.json#lesson-3-1",
+            "status": "opportunity-identified",
+            "effort": "3-4 hours"
+          }
+        ]
+      },
+      "totalEffort": "7-8 hours",
+      "estimatedCost": "$200-300"
+    },
+    {
+      "lessonId": "lesson-3-2",
+      "lessonTitle": "The Power of Metaphor",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Iceberg art installation — visible tip vs massive hidden structure as metaphor for metaphor's power",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-3-2-hero",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          },
+          {
+            "type": "conceptual",
+            "priority": "high",
+            "rationale": "Transformation visualization — plain grid morphing into immersive themed environment",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-3-2-conceptual",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          }
+        ],
+        "videos": [],
+        "audio": [
+          {
+            "type": "narration",
+            "priority": "medium",
+            "rationale": "Accessibility — full lesson narration via TTS",
+            "effort": "1 hour"
+          }
+        ],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "metaphor-analysis",
+            "priority": "high",
+            "rationale": "Lab Exercise: Match topics to best-fit metaphors (already in Phase 1 content as interactive block)",
+            "status": "implemented",
+            "effort": "0 (already built)"
+          },
+          {
+            "type": "hot-spot",
+            "priority": "high",
+            "rationale": "Explore how The Design Lab metaphor maps to course elements (researcher=student, study=module, etc.)",
+            "existingPlan": "interactive-opportunities.json#lesson-3-2",
+            "status": "opportunity-identified",
+            "effort": "3-4 hours"
+          }
+        ]
+      },
+      "totalEffort": "5-6 hours",
+      "estimatedCost": "$150-250"
+    },
+    {
+      "lessonId": "lesson-4-1",
+      "lessonTitle": "The Interactivity Gap",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Contrast between passive lecture setup and dynamic workshop space — the interactivity gap made visible",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-4-1-hero",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          }
+        ],
+        "videos": [],
+        "audio": [
+          {
+            "type": "narration",
+            "priority": "medium",
+            "rationale": "Accessibility — full lesson narration via TTS",
+            "effort": "1 hour"
+          }
+        ],
+        "animations": [],
+        "interactive": [
+          {
+            "type": "ccaf-analysis",
+            "priority": "high",
+            "rationale": "Lab Exercise: Evaluate interactions against CCAF model (already in Phase 1 content as interactive block)",
+            "status": "implemented",
+            "effort": "0 (already built)"
+          },
+          {
+            "type": "click-reveal-scenario",
+            "priority": "high",
+            "rationale": "Click through CCAF model components to reveal real-world examples and non-examples",
+            "existingPlan": "interactive-specs.json#lesson-4-1-clickre-15",
+            "status": "spec-ready",
+            "effort": "3-4 hours"
+          },
+          {
+            "type": "hot-spot",
+            "priority": "high",
+            "rationale": "Interactive diagram: click regions of a course interface to identify meaningful vs superficial interactivity",
+            "existingPlan": "interactive-opportunities.json#lesson-4-1",
+            "status": "opportunity-identified",
+            "effort": "3-4 hours"
+          }
+        ]
+      },
+      "totalEffort": "8-10 hours",
+      "estimatedCost": "$250-400"
+    },
+    {
+      "lessonId": "lesson-4-2",
+      "lessonTitle": "Designing Experiences, Not Slides",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Experience designer at touchscreen surface table — creating vs delivering learning",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-4-2-hero",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          },
+          {
+            "type": "conceptual",
+            "priority": "high",
+            "rationale": "Norman's three levels of design processing as sculptural triptych — visceral, behavioral, reflective",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-4-2-conceptual",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          }
+        ],
+        "videos": [],
+        "audio": [
+          {
+            "type": "narration",
+            "priority": "medium",
+            "rationale": "Accessibility — full lesson narration via TTS",
+            "effort": "1 hour"
+          }
+        ],
+        "animations": [
+          {
+            "type": "concept-illustration",
+            "priority": "medium",
+            "rationale": "Animated transition from content-centered to learner-centered design — shifting from static slides to immersive experience. Abstract morphing shapes.",
+            "effort": "2 hours"
+          }
+        ],
+        "interactive": [
+          {
+            "type": "experience-evaluation",
+            "priority": "high",
+            "rationale": "Lab Exercise: Rate two course designs (already in Phase 1 content as interactive block)",
+            "status": "implemented",
+            "effort": "0 (already built)"
+          },
+          {
+            "type": "click-reveal-scenario",
+            "priority": "high",
+            "rationale": "Click through Norman's three design levels with real training examples at each level",
+            "existingPlan": "interactive-specs.json#lesson-4-2-clickre-19",
+            "status": "spec-ready",
+            "effort": "3-4 hours"
+          },
+          {
+            "type": "comparison-table",
+            "priority": "high",
+            "rationale": "Side-by-side: content-centered vs experience-centered design across multiple dimensions",
+            "existingPlan": "interactive-opportunities.json#lesson-4-2",
+            "status": "opportunity-identified",
+            "effort": "2-3 hours"
+          },
+          {
+            "type": "toggle-layer",
+            "priority": "medium",
+            "rationale": "Progressive detail view: toggle between basic and advanced emotional design principles",
+            "existingPlan": "interactive-opportunities.json#lesson-4-2",
+            "status": "opportunity-identified",
+            "effort": "2-3 hours"
+          }
+        ]
+      },
+      "totalEffort": "11-14 hours",
+      "estimatedCost": "$350-500"
+    },
+    {
+      "lessonId": "lesson-5-1",
+      "lessonTitle": "The Numbers Don't Lie",
+      "mediaRecommendations": {
+        "images": [
+          {
+            "type": "hero",
+            "priority": "high",
+            "rationale": "Research director in data visualization environment — the evidence speaks through abstract light and energy",
+            "existingPlan": "qwen-optimized-prompts.json#lesson-5-1-hero",
+            "status": "planned",
+            "effort": "10 minutes (AI-generated)"
+          }
+        ],
+        "videos": [],
+        "audio": [
+          {
+            "type": "narration",
+            "priority": "medium",
+            "rationale": "Accessibility — full lesson narration via TTS. This is the capstone lesson; narration adds gravitas.",
+            "effort": "1.5 hours"
+          }
+        ],
+        "animations": [
+          {
+            "type": "data-visualization",
+            "priority": "high",
+            "rationale": "Animated completion rate spectrum — showing 20-30% baseline rising to 80-90% with design investment. Abstract ascending light forms, no readable numbers.",
+            "effort": "3 hours"
+          }
+        ],
+        "interactive": [
+          {
+            "type": "design-scorecard",
+            "priority": "high",
+            "rationale": "Capstone exercise: Design Quality Scorecard with 5 dimensions (already in Phase 1 content as interactive block)",
+            "status": "implemented",
+            "effort": "0 (already built)"
+          },
+          {
+            "type": "click-reveal-scenario",
+            "priority": "high",
+            "rationale": "Click to explore each of the 5 scorecard dimensions with research evidence backing each",
+            "existingPlan": "interactive-specs.json#lesson-5-1-clickre-23",
+            "status": "spec-ready",
+            "effort": "3-4 hours"
+          },
+          {
+            "type": "comparison-table",
+            "priority": "high",
+            "rationale": "Traditional vs design-invested training: completion rates, retention, ROI side by side",
+            "existingPlan": "interactive-opportunities.json#lesson-5-1",
+            "status": "opportunity-identified",
+            "effort": "2-3 hours"
+          },
+          {
+            "type": "toggle-layer",
+            "priority": "medium",
+            "rationale": "Progressive detail: toggle between executive summary and full research data for each ROI metric",
+            "existingPlan": "interactive-opportunities.json#lesson-5-1",
+            "status": "opportunity-identified",
+            "effort": "2-3 hours"
+          },
+          {
+            "type": "reflection",
+            "priority": "high",
+            "rationale": "Final hybrid forced-choice reflection with 3 prompts — scorecard gap, leadership pitch, action commitment (already in Phase 1)",
+            "status": "implemented",
+            "effort": "0 (already built)"
+          }
+        ]
+      },
+      "totalEffort": "12-15 hours",
+      "estimatedCost": "$400-600"
+    }
+  ],
+  "consolidatedPlan": {
+    "images": {
+      "toGenerate": 13,
+      "toReuse": 0,
+      "total": 13,
+      "effort": "2.5 hours (AI generation + review)",
+      "cost": "$4-7 (AI generation)"
+    },
+    "automatedVideos": {
+      "total": 8,
+      "scenesEstimate": "80-96 scenes across 8 lessons",
+      "effort": "4 hours (script generation + review)",
+      "cost": "$25-50 (AI image generation for scenes)",
+      "note": "Standard scene-based videos generated via video-script-writer. Every lesson gets an intro video compiled from AI-generated images with Ken Burns animation."
+    },
+    "professionalVideos": {
+      "total": 0,
+      "effort": "0",
+      "cost": "$0",
+      "rationale": "Course content is research-based and conceptual — does not require live-action demonstrations, physical procedures, or on-camera expert commentary. Scene-based automated videos are the appropriate format."
+    },
+    "audio": {
+      "lessons": 8,
+      "effort": "8.5 hours (TTS generation + quality review)",
+      "cost": "$0 (TTS) or $800-2400 (professional voiceover)",
+      "recommendation": "Start with TTS for MVP, upgrade to professional voiceover for production"
+    },
+    "animations": {
+      "total": 4,
+      "effort": "10 hours",
+      "cost": "$500-1500",
+      "types": [
+        "Data counter animation (Lesson 1-1: $98B investment paradox)",
+        "Cognitive load balance animation (Lesson 2-2: three loads shifting)",
+        "Content-to-experience morph (Lesson 4-2: slides becoming experiences)",
+        "Completion rate spectrum (Lesson 5-1: ascending success metrics)"
+      ]
+    },
+    "interactive": {
+      "alreadyImplemented": 8,
+      "specReady": 7,
+      "opportunitiesIdentified": 10,
+      "total": 25,
+      "effort": "50-65 hours (for new implementations)",
+      "cost": "$2500-6500 depending on complexity"
+    }
+  },
+  "recommendations": {
+    "minimumViableProduct": {
+      "images": "Generate all 13 AI images from qwen-optimized-prompts.json",
+      "videos": "Generate all 8 automated scene-based videos (standard feature)",
+      "audio": "TTS narration for all 8 lessons (accessibility compliance)",
+      "animations": "Skip for MVP — static infographics sufficient",
+      "interactive": "Use 8 already-implemented components + 7 spec-ready components (15 total)",
+      "totalEffort": "30-35 hours",
+      "totalCost": "$500-800"
+    },
+    "recommended": {
+      "images": "All 13 AI images + review/regenerate as needed",
+      "videos": "All 8 automated scene-based videos with quality review pass",
+      "audio": "TTS for MVP, professional voiceover upgrade as budget allows",
+      "animations": "2 highest-impact animations: completion rate spectrum (L5-1) and cognitive load balance (L2-2)",
+      "interactive": "15 MVP components + 5 highest-priority additional (hot-spots for key diagrams)",
+      "totalEffort": "55-65 hours",
+      "totalCost": "$2,000-3,000"
+    },
+    "fullProduction": {
+      "images": "All 13 AI images with multiple variant generation and A/B selection",
+      "videos": "All 8 automated videos + professional voiceover narration track",
+      "audio": "Professional voiceover for all 8 lessons with emotional delivery",
+      "animations": "All 4 data visualization animations with polished motion design",
+      "interactive": "All 25 interactive components fully implemented",
+      "totalEffort": "85-100 hours",
+      "totalCost": "$4,000-6,500"
+    }
+  },
+  "coordination": {
+    "note": "This plan coordinates across all media types identified in Phase 2",
+    "sources": [
+      "qwen-optimized-prompts.json (13 images planned)",
+      "interactive-opportunities.json (25 opportunities, 8 already implemented in Phase 1)",
+      "interactive-specs.json (7 implementation-ready specs)",
+      "video-scripts/ (8 automated scene-based videos in generation)"
+    ],
+    "conflicts": [],
+    "gaps": [
+      "Hot-spot and case-study component types lack spec generators — will need manual specification in Phase 4",
+      "Comparison-table and toggle-layer types also lack automated specs — manual design required",
+      "Audio accessibility layer not yet generated — recommend TTS pass after Phase 3 image generation"
+    ],
+    "metaDesignAlignment": [
+      "The course teaches cognitive load → media plan keeps layouts clean and uncluttered",
+      "The course teaches visual hierarchy → image prompts use deliberate teal/amber color system",
+      "The course teaches interactivity → 25 interactive components ensure active learning throughout",
+      "The course teaches emotional design → editorial photography style creates aspirational, warm aesthetic",
+      "The course IS the portfolio piece — every media choice must exemplify the principles taught"
+    ]
+  }
+}

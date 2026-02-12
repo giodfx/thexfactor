@@ -1,0 +1,215 @@
+{
+  "episodeId": "episode-1-1",
+  "title": "The Training Paradox",
+  "subtitle": "Why a $98 billion industry is failing to change behavior",
+  "basedOnLesson": "lesson-1-1",
+  "estimatedDuration": 480,
+  "metadata": {
+    "moduleId": "module-1",
+    "moduleTitle": "Study 1: The Hidden Problem",
+    "courseTitle": "The X-Factor: Why Design Is the Missing Piece in Learning",
+    "generatedFrom": "video-scripts + content-phase1"
+  },
+
+  "characters": [
+    {
+      "id": "host",
+      "name": "Alex",
+      "description": "Sharp, curious podcast host who makes complex research accessible. Asks the questions listeners are thinking and bridges between topics with genuine intellectual excitement.",
+      "voiceProfile": {
+        "mode": "clone",
+        "referenceAudioPath": "voices/FemaleJessica.mp3",
+        "defaultInstruction": "curious and engaging, conversational podcast host with intellectual energy"
+      }
+    },
+    {
+      "id": "expert",
+      "name": "Dr. Marcus",
+      "description": "Learning science researcher who presents evidence with authority and genuine passion. Cites studies precisely and draws powerful conclusions from the data.",
+      "voiceProfile": {
+        "mode": "clone",
+        "referenceAudioPath": "voices/MaleAmerican.mp3",
+        "defaultInstruction": "authoritative yet passionate, speaking from deep research expertise"
+      }
+    }
+  ],
+
+  "dialogue": [
+    {
+      "lineId": "001",
+      "characterId": "host",
+      "text": "Welcome to The X-Factor, where we dig into the research behind how people actually learn. I am Alex, and today we are kicking off with a question that honestly blew my mind when I first saw the numbers. Dr. Marcus, the corporate training industry spends how much every year?",
+      "instruction": "energized, welcoming, building anticipation with genuine curiosity",
+      "segmentType": "intro",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "002",
+      "characterId": "expert",
+      "text": "Ninety-eight billion dollars a year. Just in the United States. To put that in perspective, that figure exceeds the entire gross domestic product of more than one hundred and twenty countries. We are talking about more money than the GDP of nations like Kenya or Ethiopia. It is a staggering investment.",
+      "instruction": "authoritative, letting the scale of the number land with weight",
+      "segmentType": "teaching",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "003",
+      "characterId": "host",
+      "text": "Ninety-eight billion. More than the GDP of over a hundred and twenty countries. So the obvious question is, what are we getting for that investment? What does the research actually say?",
+      "instruction": "sharp follow-up, leaning in with intellectual urgency",
+      "segmentType": "question",
+      "silenceAfter": 500
+    },
+    {
+      "lineId": "004",
+      "characterId": "expert",
+      "text": "And that is where it gets uncomfortable. Harvard Business Review published a finding that only twelve percent of employees actually apply new skills they learn in training back on the job. Twelve percent. That means eighty-eight percent of that investment is essentially evaporating.",
+      "instruction": "measured but pointed, delivering the bad news with clinical precision",
+      "segmentType": "teaching",
+      "silenceAfter": 900
+    },
+    {
+      "lineId": "005",
+      "characterId": "host",
+      "text": "Twelve percent. I want to sit with that for a moment. If you had a machine in a factory that only worked twelve percent of the time, you would replace it immediately. But we have been pouring billions into training systems with that kind of return and just accepting it.",
+      "instruction": "genuinely struck, processing the absurdity out loud",
+      "segmentType": "reflection",
+      "silenceAfter": 700
+    },
+    {
+      "lineId": "006",
+      "characterId": "expert",
+      "text": "It gets worse. Brinkerhoff's research found that only fifteen percent of learners sustain any meaningful behavior change after training. And then there is Ebbinghaus. His forgetting curve research shows that learners forget between fifty and seventy percent of new information within just twenty-four hours. One day. Most of it is gone.",
+      "instruction": "building the case methodically, each data point delivered with gravity",
+      "segmentType": "teaching",
+      "silenceAfter": 900
+    },
+    {
+      "lineId": "007",
+      "characterId": "host",
+      "text": "Wait, fifty to seventy percent forgotten in twenty-four hours? So by the time someone goes home, sleeps, and comes back to work the next morning, most of what they learned has already faded?",
+      "instruction": "disbelief turning to clarity, making it concrete for the listener",
+      "segmentType": "question",
+      "silenceAfter": 500
+    },
+    {
+      "lineId": "008",
+      "characterId": "expert",
+      "text": "That is exactly right. And this is not a new finding. Ebbinghaus established this over a century ago. The science has been there. The problem is that most training programs are built as if the forgetting curve does not exist. They deliver information once and hope it sticks. Hope is not a learning strategy.",
+      "instruction": "frustrated passion breaking through, speaking a hard truth",
+      "segmentType": "teaching",
+      "silenceAfter": 800
+    },
+    {
+      "lineId": "009",
+      "characterId": "host",
+      "text": "So we have the forgetting problem. What about completion? Because I have heard that a lot of people do not even finish the training they start.",
+      "instruction": "bridging to the next data point, keeping momentum",
+      "segmentType": "transition",
+      "silenceAfter": 600
+    },
+    {
+      "lineId": "010",
+      "characterId": "expert",
+      "text": "You are right to bring that up. Average e-learning completion rates hover around twenty percent. One in five. So before we even get to the question of whether people remember what they learned, the majority are not finishing the experience in the first place.",
+      "instruction": "steady, matter-of-fact, letting the data speak",
+      "segmentType": "teaching",
+      "silenceAfter": 900
+    },
+    {
+      "lineId": "011",
+      "characterId": "host",
+      "text": "That paints a really clear picture. Low completion. Poor retention. And presumably, disengagement is the thread running through all of it. What does the research tell us about why people are tuning out?",
+      "instruction": "synthesizing the pattern, genuinely curious about causes",
+      "segmentType": "question",
+      "silenceAfter": 500
+    },
+    {
+      "lineId": "012",
+      "characterId": "expert",
+      "text": "Forty percent of learners cite poor user experience and boring content as their primary reasons for disengagement. Not that the topic was irrelevant. Not that they did not have time. They found the experience itself to be so poorly designed that they could not stay engaged. That is a design failure, not a learner failure.",
+      "instruction": "emphatic, shifting blame from the learner to the system with conviction",
+      "segmentType": "teaching",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "013",
+      "characterId": "host",
+      "text": "So we have this paradox. Enormous investment. Terrible results. Three symptoms screaming at us: low completion, poor retention, and disengagement. Now, Dr. Marcus, I imagine most organizations are not just sitting with this problem. What do they typically try to fix it?",
+      "instruction": "sharp summary, pivoting to solutions with skeptical energy",
+      "segmentType": "transition",
+      "silenceAfter": 600
+    },
+    {
+      "lineId": "014",
+      "characterId": "expert",
+      "text": "They reach for what I call the usual suspects. Better content. A new learning management system. Shorter courses, because the assumption is that people just do not have the attention span. And look, none of those are bad ideas in isolation. But they are treating symptoms, not the disease. You can put better content into a broken architecture and you will still get broken results.",
+      "instruction": "knowing, almost weary from seeing the same pattern repeated, then sharpening on the key insight",
+      "segmentType": "teaching",
+      "silenceAfter": 900
+    },
+    {
+      "lineId": "015",
+      "characterId": "host",
+      "text": "That phrase is really striking. Broken architecture. You are saying the problem is not what we are teaching. It is how the entire experience is structured?",
+      "instruction": "zeroing in, intellectually excited by the reframe",
+      "segmentType": "question",
+      "silenceAfter": 400
+    },
+    {
+      "lineId": "016",
+      "characterId": "expert",
+      "text": "Exactly. Think of design not as decoration, not as making things look pretty. Think of it as cognitive architecture. It is the structure that determines how information enters working memory, how it gets encoded, how it connects to what a learner already knows, and whether it can be retrieved when it matters. When that architecture is missing or poorly built, no amount of good content can compensate.",
+      "instruction": "passionate and precise, building the conceptual framework with authority",
+      "segmentType": "teaching",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "017",
+      "characterId": "host",
+      "text": "So design is not a surface-level concern. It is the variable that determines whether learning actually works. Is there research that quantifies that?",
+      "instruction": "pressing for evidence, wanting the proof",
+      "segmentType": "question",
+      "silenceAfter": 500
+    },
+    {
+      "lineId": "018",
+      "characterId": "expert",
+      "text": "There is. McKinsey found that organizations using research-based instructional design principles are four point one times more likely to achieve successful learning outcomes. Four point one times. That is not a marginal improvement. That is a fundamentally different category of result. And the key phrase there is research-based design. Not intuition. Not what looks good. Design grounded in how the brain actually processes and retains information.",
+      "instruction": "building to the climax of the argument, emphasizing the multiplier with controlled intensity",
+      "segmentType": "teaching",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "019",
+      "characterId": "host",
+      "text": "Four point one times more likely to succeed. That is extraordinary. So all of those symptoms we talked about, the low completion, the forgetting, the disengagement, the research is telling us that design is the overlooked variable that could address all of them.",
+      "instruction": "connecting the dots with genuine excitement, the picture coming together",
+      "segmentType": "reflection",
+      "silenceAfter": 700
+    },
+    {
+      "lineId": "020",
+      "characterId": "expert",
+      "text": "That is the training paradox in a nutshell. We have been spending ninety-eight billion dollars a year and getting twelve percent application rates, not because we lack good content or good intentions, but because we have ignored the one variable that the science says matters most. The design. The cognitive architecture. That is the X-Factor. And that is what this entire course is built to unpack.",
+      "instruction": "commanding, arriving at the thesis with conviction and quiet power",
+      "segmentType": "teaching",
+      "silenceAfter": 1000
+    },
+    {
+      "lineId": "021",
+      "characterId": "host",
+      "text": "I love that framing. The X-Factor is not better content or newer technology. It is the design science underneath everything. Dr. Marcus, in the episodes ahead, we are going to dig into exactly what that science says. I cannot wait to get into it.",
+      "instruction": "warm, energized, looking forward with genuine enthusiasm",
+      "segmentType": "reflection",
+      "silenceAfter": 800
+    },
+    {
+      "lineId": "022",
+      "characterId": "host",
+      "text": "That is it for this episode of The X-Factor. If these numbers surprised you the way they surprised me, share this with someone who builds training. Next time, we are going inside the brain itself to look at how it processes information through two very different channels. Until then, keep questioning the design. That is where the answers are.",
+      "instruction": "warm sign-off, energized and forward-looking",
+      "segmentType": "outro",
+      "silenceAfter": 1100
+    }
+  ]
+}

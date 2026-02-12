@@ -1,0 +1,151 @@
+{
+  "lessonId": "lesson-1-1",
+  "videoTitle": "The Training Paradox",
+  "totalDuration": 185,
+  "sceneCount": 12,
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "heading": "Welcome to The Design Lab",
+      "bullets": [],
+      "narration": "Welcome to The Design Lab. You are now a researcher investigating why training fails. Organizations worldwide pour billions into learning programs, yet the results rarely match the effort. Courses launch with optimism, engagement drops within weeks, and six months later, barely anyone recalls what they learned. Something is hiding in plain sight. Let us find it.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An African American male researcher in his 30s with warm dark skin and short dark hair, wearing a navy blazer with white shirt. A vast translucent magnifying lens floats before him, and through it the viewer sees a constellation of glowing teal training modules slowly dimming and fading out one by one — amber filaments that once connected them fraying and dissolving like forgotten threads. His expression is focused and determined, eyes narrowed with investigative intent. A warm open workspace with frosted glass walls and tall windows filtering golden hour light. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered commanding composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "intro",
+      "duration": 15
+    },
+    {
+      "sceneNumber": 2,
+      "heading": "The Billion-Dollar Investment",
+      "bullets": [
+        "Total U.S. training spend reached ninety-eight billion in a single year",
+        "Average cost of twelve hundred fifty-four dollars per employee on direct learning",
+        "Cost per learning hour rose thirty-four percent year over year",
+        "Spending exceeds the annual GDP of over one hundred twenty countries"
+      ],
+      "narration": "Let us start with the facts. According to Training Magazine's 2024 Industry Report, total U.S. training expenditures reached ninety-eight billion dollars in a single year. That exceeds the GDP of over one hundred twenty countries. Organizations spent an average of twelve hundred fifty-four dollars per employee, while the cost per learning hour rose thirty-four percent. More money per hour, fewer hours delivered. That should raise immediate questions.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Hispanic Latino female data scientist in her 40s with warm brown skin and dark hair in a loose bun, wearing a teal blazer over cream top. Streams of luminous golden particles flow upward like rising currency — warm amber light ribbons cascading through the air in enormous volume, some fading and dissolving before reaching their destination, others scattering into fine mist, suggesting massive investment evaporating. Her expression is analytical and sobered, studying the flows with a critical eye. A softly-lit research laboratory with warm wood surfaces and architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 3,
+      "heading": "The Twelve Percent Reality",
+      "bullets": [
+        "Only twelve percent of employees apply skills from training programs",
+        "Eighty-eight out of every hundred learners change nothing about their work",
+        "Harvard Business Review documented this alarming application gap",
+        "The gap persists regardless of content quality or platform"
+      ],
+      "narration": "Now here is where it gets uncomfortable. Harvard Business Review reported that only twelve percent of employees apply new skills learned in L&D programs to their jobs. Think about that. For every hundred people who complete training, eighty-eight change absolutely nothing about how they work. Twelve percent. From a ninety-eight billion dollar industry.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An Asian American male evidence analyst in his 50s with warm skin and dark hair pulled back, wearing a charcoal blazer over teal shirt. A field of translucent humanoid silhouettes stretches behind him — a vast crowd rendered in cool silver-gray, nearly all of them static and dimming, while a tiny cluster near the front glows with warm amber and teal light, alive with visible energy, starkly outnumbered by the fading majority. His expression is grave and contemplative, brow furrowed as if confronting an uncomfortable truth. A warm analytics space with frosted glass walls, soft golden hour light spilling through tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 16
+    },
+    {
+      "sceneNumber": 4,
+      "heading": "Memory Fades Fast",
+      "bullets": [],
+      "narration": "Hermann Ebbinghaus first documented the forgetting curve in 1885. Murre and Dros successfully replicated it in 2015. The finding holds: people forget fifty to seventy percent of new information within twenty-four hours without reinforcement. Most of what your learners encounter simply vanishes. Not because they were not paying attention. Because the brain is designed this way.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Caucasian female cognitive scientist in her 60s with warm skin and silver-streaked hair, wearing a charcoal blazer over ivory blouse. A luminous arc of crystalline memory fragments rises from left to right — each fragment a small glowing prism of teal and amber light, vivid and sharp at the origin, but progressively cracking, dimming, and crumbling into fine translucent dust as the arc descends, the curve of forgetting rendered as beautiful dissolution. Her expression is reflective and knowing, a quiet understanding in her gaze. A modern research workspace with warm wood surfaces, frosted glass walls, architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Dynamic centered composition with diagonal energy. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "diagonal",
+      "duration": 15
+    },
+    {
+      "sceneNumber": 5,
+      "heading": "Brinkerhoff's Fifteen Percent",
+      "bullets": [
+        "Only fifteen percent of learners sustain behavior change after training",
+        "Professor emeritus Robert Brinkerhoff at Western Michigan University",
+        "Conventional e-learning averages roughly twenty percent completion",
+        "The pattern repeats across industries and organizations"
+      ],
+      "narration": "Robert Brinkerhoff, professor emeritus at Western Michigan University, estimates that only fifteen percent of learners make sustained behavior change after training. Meanwhile, conventional e-learning courses average roughly twenty percent completion. Fifteen percent behavior change. Twenty percent completion. From a ninety-eight billion dollar investment. If any other business function delivered these numbers, it would be called a crisis.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A South Asian male training director in his 30s with warm brown skin and dark hair with silver at temples, wearing a crisp white shirt with sleeves rolled. A wide funnel of soft amber light narrows drastically — hundreds of tiny luminous orbs enter at the top, swirling with potential energy, but the funnel walls constrict harshly and only a thin trickle of glowing teal spheres emerges at the narrow bottom, the rest dissipating as faint gray wisps along the sides. His expression is troubled and resolute, jaw set with the weight of the evidence. A warm design studio with soft wood furniture, frosted glass partitions, and tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 16
+    },
+    {
+      "sceneNumber": 6,
+      "heading": "Three Persistent Symptoms",
+      "bullets": [
+        "Low completion rates averaging twenty percent across the industry",
+        "Rapid memory decay erasing most content within days",
+        "Nearly sixty percent of employees want to learn but disengage",
+        "Forty percent cite poor experience and boring content as the barrier"
+      ],
+      "narration": "Three symptoms show up so consistently that most L&D professionals have accepted them as normal. Low completion rates, averaging around twenty percent. Rapid retention decay, with the majority of content lost within days. And persistent disengagement, even though nearly sixty percent of employees express interest in upskilling. Forty percent cite poor user experience and boring content as the obstacle. The learners are telling us what is wrong.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Middle Eastern female learning strategist in her 40s with warm olive skin and dark hair pulled back, wearing a navy blazer over cream top. Three translucent floating panels hang in the air like diagnostic screens — the first shows a luminous progress bar that barely fills before fading, the second shows a web of teal knowledge nodes unraveling and going dark, and the third shows a warm amber human silhouette reaching upward toward content that drifts just out of grasp behind a dull gray barrier. Her expression is earnest and alert, as though listening to what the data is telling her. A warm gallery-like space with soft ambient lighting and frosted glass walls. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 17
+    },
+    {
+      "sceneNumber": 7,
+      "heading": "Usual Explanations Fall Short",
+      "bullets": [
+        "Content quality is often adequate but outcomes remain poor",
+        "Employees are willing to learn when given a reason to engage",
+        "Platform changes address infrastructure, not the root cause",
+        "Shorter courses can be just as poorly designed as longer ones"
+      ],
+      "narration": "When organizations notice these symptoms, they reach for familiar fixes. Better content. But the content is often already adequate. Resistant learners. But LinkedIn found that learners who set career goals engage four times more. A new platform. But that just changes infrastructure. Shorter courses. But a five-minute course can be just as poorly designed as a five-hour one. None of these explanations hold up under scrutiny.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A multiracial male instructional designer in his 50s with warm skin tones and curly dark hair, wearing a dark blazer with cream shirt. Four translucent remedy bottles float around him, each glowing faintly — one labeled-free amber vessel pours content that splashes and scatters without effect, another holds a miniature platform structure that shifts shape but changes nothing beneath it, a third compresses down to a tiny size yet retains the same murky interior, and the fourth cracks open to reveal eager teal sparks trapped behind invisible walls. His expression is skeptical and perceptive, one eyebrow slightly raised. A warm open workspace with frosted glass walls and tall windows filtering golden hour light. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Dynamic centered composition with diagonal energy. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "diagonal",
+      "duration": 15
+    },
+    {
+      "sceneNumber": 8,
+      "heading": "The Overlooked Variable",
+      "bullets": [
+        "Content is sound, learners are willing, technology is capable",
+        "One variable sits at the center of every training experience",
+        "Design controls how the brain processes and encodes information",
+        "Sweller and Mayer identified principles that govern this architecture"
+      ],
+      "narration": "If content is sound, learners are willing, and technology is capable, what is left? One variable sits at the center of every training experience yet rarely receives scrutiny: design. Not design as decoration. Design as cognitive architecture. The structure, visual hierarchy, pacing, and interactivity that determine whether a brain can process, encode, and retrieve information. Sweller's Cognitive Load Theory and Mayer's multimedia principles demonstrate that design directly controls learning outcomes.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An African American female design researcher in her 60s with warm dark skin and natural silver hair, wearing a teal blazer over white top. A translucent architectural blueprint of the human mind floats before her — layered cross-sections of luminous cognitive pathways rendered in teal and amber, with structural beams of light representing visual hierarchy, rhythmic pacing shown as evenly spaced glowing nodes, and interactivity rendered as branching decision pathways that illuminate when touched. Her expression is illuminated with discovery, eyes wide with the clarity of finding the hidden variable. A softly-lit research laboratory with warm wood surfaces and architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on LEFT SIDE of frame. RIGHT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-left",
+      "duration": 18
+    },
+    {
+      "sceneNumber": 9,
+      "heading": "Design Is Cognitive Architecture",
+      "bullets": [],
+      "narration": "Design is not a nice-to-have. It is the mechanism through which learning either happens or fails. Cluttered layouts, walls of text, passive click-through interactions. These consume the brain's processing capacity before learning can begin. A screen dense with unstructured information forces working memory to sort and prioritize, leaving nothing for actual encoding. Design is the architecture of how information flows into a human brain.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Hispanic Latino male cognitive scientist in his 30s with warm brown skin and dark hair swept back, wearing a charcoal blazer over white shirt. Two contrasting streams of information flow toward a luminous brain-shaped vessel — from one side, a chaotic torrent of dense overlapping particles in muddy gray floods inward, overwhelming the vessel's capacity and causing it to flicker and dim, while from the other side, a clean, structured flow of well-spaced teal and amber light droplets enters smoothly, each finding its place in an elegant lattice within. His expression is intense and purposeful, gesturing toward the structured flow with conviction. A warm analytics space with frosted glass walls, soft golden hour light spilling through tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject on RIGHT SIDE with diagonal visual flow. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "diagonal-badge",
+      "duration": 12
+    },
+    {
+      "sceneNumber": 10,
+      "heading": "The Research Speaks Clearly",
+      "bullets": [
+        "Companies applying research-based design are four point one times more likely to succeed",
+        "Effective capability building delivers two point two times the financial benefits",
+        "Completion rates reach eighty percent with deliberate instructional design",
+        "McKinsey confirms design is the differentiator in transformation outcomes"
+      ],
+      "narration": "McKinsey's research on capability building found that when organizations apply research-based design principles, active learning, spaced reinforcement, and experiential practice, they are four point one times more likely to succeed in their transformations and derive two point two times the financial benefits. Completion rates jump from twenty percent to eighty percent with deliberate instructional design. The evidence does not whisper. It shouts.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. An Asian American female analyst in her 40s with warm skin and dark hair in a low bun, wearing a charcoal blazer over white blouse. A dramatic upward surge of luminous energy — a small dim baseline of cool gray light at the bottom erupts into a towering column of radiant amber and teal, multiplying in brightness and density as it ascends, with branching arms of light reaching outward like a flourishing tree, each branch tipped with glowing crystalline nodes representing transformed outcomes. Her expression is confident and vindicated, a slight forward lean conveying the force of evidence. A modern research workspace with warm wood surfaces, frosted glass walls, architectural plants. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Subject positioned on RIGHT SIDE of frame. LEFT HALF kept relatively clear for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "split-right",
+      "duration": 16
+    },
+    {
+      "sceneNumber": 11,
+      "heading": "Design Is the X-Factor",
+      "bullets": [],
+      "narration": "The question is not whether design matters. The research has settled that. The question is why so few organizations are paying attention. Across the studies ahead, you will investigate the cognitive science, examine specific design principles, discover why active design succeeds where passive content fails, and build an evidence base you can apply to your own work. Design is the X-Factor. And you are about to prove it.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A Caucasian male researcher in his 50s with warm skin and brown hair, wearing a navy blazer with white shirt. A luminous X-shaped nexus of intersecting light beams floats at the center of the scene — one beam of warm amber represents the science of learning, the other of deep teal represents the craft of design, and where they cross a brilliant starburst radiates outward, sending cascading waves of combined light that illuminate previously dark corners of the space, revealing hidden pathways and connections. His expression is galvanized and forward-looking, eyes bright with purpose and the thrill of discovery ahead. A warm design studio with soft wood furniture, frosted glass partitions, and tall windows. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "quote-floating",
+      "duration": 14
+    },
+    {
+      "sceneNumber": 12,
+      "heading": "Your Investigation Begins",
+      "bullets": [],
+      "narration": "In the next study, you will examine how specific cognitive load principles translate into measurable differences in learner retention. We move from the problem identified here to the mechanisms that explain it. Keep your observations sharp. The Design Lab is just getting started.",
+      "visualDescription": "Painterly digital illustration with semi-realistic detail, soft brushwork textures, warm cinematic golden hour lighting. A South Asian female learning strategist in her 60s with warm brown skin and dark hair in a loose braid, wearing a teal blazer over cream top. A glowing doorway of amber light opens before her, and beyond it a branching corridor of illuminated research pathways extends into depth — each branch lined with floating teal orbs representing cognitive load principles waiting to be examined, the nearest orbs sharp and detailed, the distant ones softly luminous with promise, the whole space suggesting a vast investigation just beginning. Her expression is poised and expectant, stepping forward with quiet authority and anticipation. A warm gallery-like space with soft ambient lighting and frosted glass walls. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered empowering composition with forward momentum. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "template": "final",
+      "duration": 13
+    }
+  ]
+}

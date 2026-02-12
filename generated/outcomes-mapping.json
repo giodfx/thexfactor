@@ -1,0 +1,254 @@
+{
+  "courseId": "TheXFactor-2026",
+  "description": "Maps course-level learning outcomes to modules and lessons for The X-Factor: Why Design Is the Missing Piece in Learning",
+  "generatedAt": "2026-02-10T14:00:00.000Z",
+
+  "courseLearningOutcomes": [
+    {
+      "id": "CLO-1",
+      "outcome": "Explain how the brain processes visual information and why design directly affects learning",
+      "bloomsLevel": "Understand",
+      "primaryModules": ["module-2"],
+      "reinforcedIn": ["module-3", "module-4"],
+      "assessedIn": ["quiz-2-1", "final-assessment"],
+      "lessons": {
+        "introduced": "lesson-2-1",
+        "practiced": ["lesson-2-2", "lesson-3-1"],
+        "mastered": "lesson-5-1"
+      }
+    },
+    {
+      "id": "CLO-2",
+      "outcome": "Identify the visual design principles that reduce cognitive load and improve retention",
+      "bloomsLevel": "Apply",
+      "primaryModules": ["module-3"],
+      "reinforcedIn": ["module-2", "module-5"],
+      "assessedIn": ["quiz-3-1", "final-assessment"],
+      "lessons": {
+        "introduced": "lesson-2-2",
+        "practiced": ["lesson-3-1", "lesson-3-2"],
+        "mastered": "lesson-5-1"
+      }
+    },
+    {
+      "id": "CLO-3",
+      "outcome": "Describe how themed metaphors and analogies create deeper comprehension",
+      "bloomsLevel": "Understand",
+      "primaryModules": ["module-3"],
+      "reinforcedIn": ["module-4"],
+      "assessedIn": ["quiz-3-1", "final-assessment"],
+      "lessons": {
+        "introduced": "lesson-3-2",
+        "practiced": ["lesson-4-2"],
+        "mastered": "lesson-5-1"
+      }
+    },
+    {
+      "id": "CLO-4",
+      "outcome": "Distinguish between passive content delivery and meaningful interactivity",
+      "bloomsLevel": "Analyze",
+      "primaryModules": ["module-4"],
+      "reinforcedIn": ["module-5"],
+      "assessedIn": ["quiz-4-1", "final-assessment"],
+      "lessons": {
+        "introduced": "lesson-4-1",
+        "practiced": ["lesson-4-2"],
+        "mastered": "lesson-5-1"
+      }
+    },
+    {
+      "id": "CLO-5",
+      "outcome": "Recognize the measurable business impact of well-designed training",
+      "bloomsLevel": "Evaluate",
+      "primaryModules": ["module-1", "module-5"],
+      "reinforcedIn": ["module-4"],
+      "assessedIn": ["quiz-5-1", "final-assessment"],
+      "lessons": {
+        "introduced": "lesson-1-1",
+        "practiced": ["lesson-4-1", "lesson-5-1"],
+        "mastered": "lesson-5-1"
+      }
+    },
+    {
+      "id": "CLO-6",
+      "outcome": "Evaluate learning content through the lens of evidence-based design principles",
+      "bloomsLevel": "Evaluate",
+      "primaryModules": ["module-5"],
+      "reinforcedIn": ["module-2", "module-3", "module-4"],
+      "assessedIn": ["quiz-5-1", "final-assessment"],
+      "lessons": {
+        "introduced": "lesson-1-1",
+        "practiced": ["lesson-3-1", "lesson-4-2"],
+        "mastered": "lesson-5-1"
+      }
+    }
+  ],
+
+  "moduleLearningOutcomes": [
+    {
+      "moduleId": "module-1",
+      "moduleLOs": [
+        {
+          "id": "MLO-1-1",
+          "outcome": "Recognize the scale of the training effectiveness gap",
+          "supportsCLOs": ["CLO-5"],
+          "assessedIn": "quiz-1-1"
+        },
+        {
+          "id": "MLO-1-2",
+          "outcome": "Identify design as the primary and overlooked driver of training outcomes",
+          "supportsCLOs": ["CLO-5", "CLO-6"],
+          "assessedIn": "quiz-1-1"
+        }
+      ]
+    },
+    {
+      "moduleId": "module-2",
+      "moduleLOs": [
+        {
+          "id": "MLO-2-1",
+          "outcome": "Explain how visual and verbal information is processed through dual channels",
+          "supportsCLOs": ["CLO-1"],
+          "assessedIn": "quiz-2-1"
+        },
+        {
+          "id": "MLO-2-2",
+          "outcome": "Describe the three types of cognitive load and how design controls extraneous load",
+          "supportsCLOs": ["CLO-1", "CLO-2"],
+          "assessedIn": "quiz-2-1"
+        },
+        {
+          "id": "MLO-2-3",
+          "outcome": "Apply Mayer's key multimedia principles to evaluate training design",
+          "supportsCLOs": ["CLO-2", "CLO-6"],
+          "assessedIn": "quiz-2-1"
+        }
+      ]
+    },
+    {
+      "moduleId": "module-3",
+      "moduleLOs": [
+        {
+          "id": "MLO-3-1",
+          "outcome": "Identify how typography, white space, color, and visual hierarchy each affect learning",
+          "supportsCLOs": ["CLO-2"],
+          "assessedIn": "quiz-3-1"
+        },
+        {
+          "id": "MLO-3-2",
+          "outcome": "Explain the research behind color's effect on memory and attention",
+          "supportsCLOs": ["CLO-1", "CLO-2"],
+          "assessedIn": "quiz-3-1"
+        },
+        {
+          "id": "MLO-3-3",
+          "outcome": "Describe how themed metaphors create coherent mental models that improve retention",
+          "supportsCLOs": ["CLO-3"],
+          "assessedIn": "quiz-3-1"
+        }
+      ]
+    },
+    {
+      "moduleId": "module-4",
+      "moduleLOs": [
+        {
+          "id": "MLO-4-1",
+          "outcome": "Quantify the learning difference between active and passive instruction",
+          "supportsCLOs": ["CLO-4"],
+          "assessedIn": "quiz-4-1"
+        },
+        {
+          "id": "MLO-4-2",
+          "outcome": "Explain the CCAF model for meaningful interactivity",
+          "supportsCLOs": ["CLO-4", "CLO-6"],
+          "assessedIn": "quiz-4-1"
+        },
+        {
+          "id": "MLO-4-3",
+          "outcome": "Describe how emotional design affects cognitive processing and motivation",
+          "supportsCLOs": ["CLO-1", "CLO-4"],
+          "assessedIn": "quiz-4-1"
+        }
+      ]
+    },
+    {
+      "moduleId": "module-5",
+      "moduleLOs": [
+        {
+          "id": "MLO-5-1",
+          "outcome": "Cite specific data on the ROI of well-designed training",
+          "supportsCLOs": ["CLO-5"],
+          "assessedIn": "quiz-5-1"
+        },
+        {
+          "id": "MLO-5-2",
+          "outcome": "Articulate the business cost of poor design",
+          "supportsCLOs": ["CLO-5"],
+          "assessedIn": "quiz-5-1"
+        },
+        {
+          "id": "MLO-5-3",
+          "outcome": "Apply evidence-based criteria to evaluate training design quality",
+          "supportsCLOs": ["CLO-6"],
+          "assessedIn": ["quiz-5-1", "final-assessment"]
+        }
+      ]
+    }
+  ],
+
+  "assessmentAlignment": {
+    "finalAssessment": {
+      "id": "final-assessment",
+      "title": "Final Findings: The X-Factor Assessment",
+      "questionCount": 15,
+      "passingScore": 70,
+      "closCovered": ["CLO-1", "CLO-2", "CLO-3", "CLO-4", "CLO-5", "CLO-6"],
+      "questionDistribution": {
+        "CLO-1": 3,
+        "CLO-2": 3,
+        "CLO-3": 2,
+        "CLO-4": 2,
+        "CLO-5": 2,
+        "CLO-6": 3
+      }
+    },
+    "analysisChecks": [
+      {
+        "id": "quiz-1-1",
+        "module": "module-1",
+        "closCovered": ["CLO-5"]
+      },
+      {
+        "id": "quiz-2-1",
+        "module": "module-2",
+        "closCovered": ["CLO-1", "CLO-2"]
+      },
+      {
+        "id": "quiz-3-1",
+        "module": "module-3",
+        "closCovered": ["CLO-2", "CLO-3"]
+      },
+      {
+        "id": "quiz-4-1",
+        "module": "module-4",
+        "closCovered": ["CLO-4"]
+      },
+      {
+        "id": "quiz-5-1",
+        "module": "module-5",
+        "closCovered": ["CLO-5", "CLO-6"]
+      }
+    ]
+  },
+
+  "progressionMap": {
+    "description": "How outcomes build across the research program",
+    "flow": [
+      "Study 1 → Establishes the PROBLEM (CLO-5 introduced: business impact is real)",
+      "Study 2 → Explains the SCIENCE (CLO-1: how the brain processes; CLO-2 introduced: design principles)",
+      "Study 3 → Demonstrates the TOOLS (CLO-2 deepened: specific principles; CLO-3: metaphor power)",
+      "Study 4 → Shows the DIFFERENCE (CLO-4: active vs passive; emotional design amplifies all prior CLOs)",
+      "Study 5 → Proves the CASE (CLO-5 mastered: business evidence; CLO-6 mastered: evaluation framework)"
+    ]
+  }
+}

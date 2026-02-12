@@ -1,0 +1,33 @@
+# Output folder (HTML/media delivered via Cloudflare R2, not GitHub)
+output/
+
+# Media assets (delivered via Cloudflare R2)
+media/
+
+# Design mockup images (reference only, not for visualizer)
+designideas/
+
+# Node modules if any
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+nul
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+*.backup
+
+# Build artifacts
+dist/
+build/

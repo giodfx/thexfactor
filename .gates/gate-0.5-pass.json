@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "timestamp": "2026-02-10T12:11:32.080Z",
+  "checks": [
+    {
+      "name": "Strategy File",
+      "status": "PASS",
+      "message": "Found strategy with sourceType: new-development"
+    },
+    {
+      "name": "Ingestion Requirement",
+      "status": "PASS",
+      "message": "No ingestion required for sourceType: new-development"
+    },
+    {
+      "name": "Reviewer Slug",
+      "status": "PASS",
+      "message": "reviewerSlug: \"the-x-factor\" — R2 uploads will match visualizer"
+    }
+  ],
+  "summary": "PASS"
+}

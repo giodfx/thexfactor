@@ -1,0 +1,540 @@
+{
+  "id": "blueprint-TheXFactor-2026",
+  "projectId": "TheXFactor",
+  "createdAt": "2026-02-10",
+  "version": "1.0",
+
+  "projectMeta": {
+    "trainingType": "professional-development",
+    "trainingTypePreset": "skills-development",
+    "contentFormat": "standard",
+    "primaryLanguage": "en",
+    "localizationRequired": false,
+    "targetLanguages": []
+  },
+
+  "targetAudience": {
+    "jobRoles": [
+      "L&D Directors and Managers",
+      "Instructional Designers",
+      "Training Managers",
+      "HR and People Operations Leaders",
+      "Corporate Decision-Makers"
+    ],
+    "departments": [
+      "Learning & Development",
+      "Human Resources",
+      "People Operations",
+      "Talent Development"
+    ],
+    "jobLevel": "all",
+    "priorKnowledge": "none"
+  },
+
+  "competencyFramework": {
+    "enabled": false,
+    "frameworkName": "",
+    "mappings": []
+  },
+
+  "courseStructure": {
+    "id": "course-TheXFactor",
+    "title": "The X-Factor: Why Design Is the Missing Piece in Learning",
+    "description": "A research-based course exploring the science behind why visual and experience design transforms training from forgettable to effective. Through five studies in The Design Lab, researchers examine evidence from cognitive science, visual design research, and industry data to understand design's measurable impact on learning outcomes.",
+    "totalDuration": "55-65 minutes",
+    "learningOutcomes": [
+      "Explain how the brain processes visual information and why design directly affects learning",
+      "Identify the visual design principles that reduce cognitive load and improve retention",
+      "Describe how themed metaphors and analogies create deeper comprehension",
+      "Distinguish between passive content delivery and meaningful interactivity",
+      "Recognize the measurable business impact of well-designed training",
+      "Evaluate learning content through the lens of evidence-based design principles"
+    ],
+
+    "modules": [
+      {
+        "id": "module-1",
+        "weekNumber": 0,
+        "title": "Study 1: The Hidden Problem",
+        "description": "The Briefing — Setting the context for the investigation. Billions are spent on training each year, yet most of it fails to produce results. Why? The answer is hiding in plain sight.",
+        "duration": "8-10 minutes",
+        "learningOutcomes": [
+          "Recognize the scale of the training effectiveness gap",
+          "Identify design as the primary — and overlooked — driver of training outcomes"
+        ],
+
+        "lessons": [
+          {
+            "id": "lesson-1-1",
+            "title": "The Training Paradox",
+            "duration": 8,
+            "objectives": [
+              "Quantify the gap between training investment and training effectiveness",
+              "Identify completion rates, retention failures, and engagement deficits as symptoms of a design problem",
+              "Reframe design from 'making things look nice' to 'cognitive architecture that determines learning outcomes'"
+            ],
+            "contentBlocks": [
+              {
+                "type": "text",
+                "id": "text-1-1-1",
+                "title": "Welcome to The Design Lab — the briefing"
+              },
+              {
+                "type": "infographic",
+                "id": "info-1-1-1",
+                "title": "The Training Investment Gap — data visualization"
+              },
+              {
+                "type": "text",
+                "id": "text-1-1-2",
+                "title": "The symptoms: low completion, poor retention, disengagement"
+              },
+              {
+                "type": "image",
+                "id": "img-1-1-1",
+                "title": "Before/after comparison — same content, different design"
+              },
+              {
+                "type": "text",
+                "id": "text-1-1-3",
+                "title": "Reframing design as cognitive architecture"
+              },
+              {
+                "type": "interactive",
+                "id": "int-1-1-1",
+                "component": "reflection-prompt",
+                "title": "Self-assessment: Think about a training you didn't finish — why?"
+              },
+              {
+                "type": "assessment",
+                "id": "quiz-1-1",
+                "title": "Analysis Check: Study 1"
+              }
+            ]
+          }
+        ]
+      },
+
+      {
+        "id": "module-2",
+        "weekNumber": 1,
+        "title": "Study 2: How the Brain Learns",
+        "description": "The cognitive science foundations — understanding why design is not decoration but a direct input to how the brain encodes, processes, and retrieves information.",
+        "duration": "12-14 minutes",
+        "learningOutcomes": [
+          "Explain how visual and verbal information is processed through dual channels",
+          "Describe the three types of cognitive load and how design controls extraneous load",
+          "Apply Mayer's key multimedia principles to evaluate training design"
+        ],
+
+        "lessons": [
+          {
+            "id": "lesson-2-1",
+            "title": "Two Channels, One Brain",
+            "duration": 6,
+            "objectives": [
+              "Explain Paivio's Dual Coding Theory and its implication for learning design",
+              "Describe the Picture Superiority Effect and quantify its impact (10% vs. 65% retention)",
+              "Articulate why combining words and visuals creates stronger memory encoding than either alone"
+            ],
+            "contentBlocks": [
+              {
+                "type": "text",
+                "id": "text-2-1-1",
+                "title": "The dual-channel brain — Paivio's discovery"
+              },
+              {
+                "type": "infographic",
+                "id": "info-2-1-1",
+                "title": "Dual Coding visualization — verbal and visual channels"
+              },
+              {
+                "type": "text",
+                "id": "text-2-1-2",
+                "title": "The Picture Superiority Effect — Medina's data"
+              },
+              {
+                "type": "image",
+                "id": "img-2-1-1",
+                "title": "10% vs 65% retention data visualization"
+              },
+              {
+                "type": "text",
+                "id": "text-2-1-3",
+                "title": "Implications for training design"
+              }
+            ]
+          },
+          {
+            "id": "lesson-2-2",
+            "title": "The Overload Trap",
+            "duration": 6,
+            "objectives": [
+              "Define the three types of cognitive load: intrinsic, extraneous, and germane",
+              "Explain how poor design increases extraneous load at the expense of germane processing",
+              "Apply Mayer's Coherence and Signaling principles to identify design problems"
+            ],
+            "contentBlocks": [
+              {
+                "type": "text",
+                "id": "text-2-2-1",
+                "title": "Sweller's Cognitive Load Theory — the three loads"
+              },
+              {
+                "type": "infographic",
+                "id": "info-2-2-1",
+                "title": "The Cognitive Load Balance — visual model"
+              },
+              {
+                "type": "text",
+                "id": "text-2-2-2",
+                "title": "Mayer's principles — Coherence (d=0.97) and Signaling (d=0.38)"
+              },
+              {
+                "type": "interactive",
+                "id": "int-2-2-1",
+                "component": "before-after-comparison",
+                "title": "Lab Specimen: Identify the extraneous load in this design"
+              },
+              {
+                "type": "text",
+                "id": "text-2-2-3",
+                "title": "Meta-moment: notice this course's own layout"
+              },
+              {
+                "type": "assessment",
+                "id": "quiz-2-1",
+                "title": "Analysis Check: Study 2"
+              }
+            ]
+          }
+        ]
+      },
+
+      {
+        "id": "module-3",
+        "weekNumber": 2,
+        "title": "Study 3: The Design Principles That Matter",
+        "description": "From theory to practice — examining the specific visual design elements that research proves make a measurable difference in learning outcomes.",
+        "duration": "14-16 minutes",
+        "learningOutcomes": [
+          "Identify how typography, white space, color, and visual hierarchy each affect learning",
+          "Explain the research behind color's effect on memory and attention",
+          "Describe how themed metaphors create coherent mental models that improve retention"
+        ],
+
+        "lessons": [
+          {
+            "id": "lesson-3-1",
+            "title": "What You See Is What You Learn",
+            "duration": 8,
+            "objectives": [
+              "Explain how typography and visual hierarchy guide attention and reduce processing effort",
+              "Quantify white space's impact on comprehension (Wichita State: +20%)",
+              "Describe color's role in memory encoding and attention (Dzulkifli & Mustafar research)",
+              "Recognize the Aesthetic-Usability Effect (Tractinsky) and its implication for perceived learning quality"
+            ],
+            "contentBlocks": [
+              {
+                "type": "text",
+                "id": "text-3-1-1",
+                "title": "Typography and visual hierarchy — guiding the eye"
+              },
+              {
+                "type": "interactive",
+                "id": "int-3-1-1",
+                "component": "design-comparison",
+                "title": "Lab Specimen: Same content, different typography — which is easier to process?"
+              },
+              {
+                "type": "text",
+                "id": "text-3-1-2",
+                "title": "White space — the most undervalued design element"
+              },
+              {
+                "type": "infographic",
+                "id": "info-3-1-1",
+                "title": "White space research data — comprehension and preference"
+              },
+              {
+                "type": "text",
+                "id": "text-3-1-3",
+                "title": "Color theory for learning — not aesthetics, cognition"
+              },
+              {
+                "type": "image",
+                "id": "img-3-1-1",
+                "title": "Color and memory research visualization"
+              },
+              {
+                "type": "text",
+                "id": "text-3-1-4",
+                "title": "The Aesthetic-Usability Effect — beautiful IS usable"
+              },
+              {
+                "type": "text",
+                "id": "text-3-1-5",
+                "title": "Meta-moment: notice the color system in this course"
+              }
+            ]
+          },
+          {
+            "id": "lesson-3-2",
+            "title": "The Power of Metaphor",
+            "duration": 7,
+            "objectives": [
+              "Explain Lakoff and Johnson's Conceptual Metaphor Theory and how it applies to learning",
+              "Describe how themed analogies create coherent conceptual frameworks that reduce cognitive load",
+              "Recognize how a consistent metaphor (like the iceberg or fire academy) transforms course engagement",
+              "Connect metaphor-driven design to schema theory and its learning benefits"
+            ],
+            "contentBlocks": [
+              {
+                "type": "text",
+                "id": "text-3-2-1",
+                "title": "Metaphor is not decoration — it's how the brain works"
+              },
+              {
+                "type": "text",
+                "id": "text-3-2-2",
+                "title": "Lakoff and Johnson: Conceptual Metaphor Theory"
+              },
+              {
+                "type": "image",
+                "id": "img-3-2-1",
+                "title": "Case study visualization — how a single metaphor transforms a course"
+              },
+              {
+                "type": "text",
+                "id": "text-3-2-3",
+                "title": "The schema connection — ready-made mental models"
+              },
+              {
+                "type": "interactive",
+                "id": "int-3-2-1",
+                "component": "metaphor-analysis",
+                "title": "Lab Exercise: Given this topic, which metaphor best supports comprehension?"
+              },
+              {
+                "type": "text",
+                "id": "text-3-2-4",
+                "title": "Meta-moment: you are in The Design Lab right now"
+              },
+              {
+                "type": "assessment",
+                "id": "quiz-3-1",
+                "title": "Analysis Check: Study 3"
+              }
+            ]
+          }
+        ]
+      },
+
+      {
+        "id": "module-4",
+        "weekNumber": 3,
+        "title": "Study 4: From Watching to Doing",
+        "description": "Why passive content fails and active design transforms learning. The research on interactivity, emotional design, and what it means to create an experience rather than a presentation.",
+        "duration": "14-16 minutes",
+        "learningOutcomes": [
+          "Quantify the learning difference between active and passive instruction",
+          "Explain the CCAF model for meaningful interactivity",
+          "Describe how emotional design (Plass, Norman) affects cognitive processing and motivation"
+        ],
+
+        "lessons": [
+          {
+            "id": "lesson-4-1",
+            "title": "The Interactivity Gap",
+            "duration": 8,
+            "objectives": [
+              "Quantify active learning's impact: CMU research showing 54% higher test scores",
+              "Distinguish between meaningful interactivity and superficial clicking",
+              "Describe Allen's CCAF model: Context, Challenge, Activity, Feedback",
+              "Explain the Harvard/PNAS finding: learners feel they learn less in active environments but actually learn more"
+            ],
+            "contentBlocks": [
+              {
+                "type": "text",
+                "id": "text-4-1-1",
+                "title": "The passive learning crisis — clicking Next is not learning"
+              },
+              {
+                "type": "infographic",
+                "id": "info-4-1-1",
+                "title": "Active vs. Passive learning outcomes — CMU data"
+              },
+              {
+                "type": "text",
+                "id": "text-4-1-2",
+                "title": "Allen's CCAF model — what real interactivity looks like"
+              },
+              {
+                "type": "interactive",
+                "id": "int-4-1-1",
+                "component": "ccaf-analysis",
+                "title": "Lab Exercise: Evaluate these interactions — which ones are truly CCAF?"
+              },
+              {
+                "type": "text",
+                "id": "text-4-1-3",
+                "title": "The feeling paradox — why good design feels effortless"
+              },
+              {
+                "type": "text",
+                "id": "text-4-1-4",
+                "title": "Harvard/PNAS study: actual learning vs. feeling of learning"
+              }
+            ]
+          },
+          {
+            "id": "lesson-4-2",
+            "title": "Designing Experiences, Not Slides",
+            "duration": 7,
+            "objectives": [
+              "Explain Plass's emotional design research and how positive affect enhances learning",
+              "Describe Norman's argument: 'Attractive things work better' and its cognitive basis",
+              "Articulate how personalization and learner-centered design improve outcomes",
+              "Connect all Module 4 concepts to the principle of creating a learning experience"
+            ],
+            "contentBlocks": [
+              {
+                "type": "text",
+                "id": "text-4-2-1",
+                "title": "Emotional design — feelings drive cognition"
+              },
+              {
+                "type": "text",
+                "id": "text-4-2-2",
+                "title": "Plass research: warm colors and shapes enhance retention and transfer"
+              },
+              {
+                "type": "image",
+                "id": "img-4-2-1",
+                "title": "Norman's three levels of design processing"
+              },
+              {
+                "type": "text",
+                "id": "text-4-2-3",
+                "title": "Don Norman: attractive things work better — the cognitive science"
+              },
+              {
+                "type": "text",
+                "id": "text-4-2-4",
+                "title": "Learner-centered design — from content delivery to experience creation"
+              },
+              {
+                "type": "interactive",
+                "id": "int-4-2-1",
+                "component": "experience-evaluation",
+                "title": "Lab Exercise: Rate these two course designs — content, slides, or experience?"
+              },
+              {
+                "type": "assessment",
+                "id": "quiz-4-1",
+                "title": "Analysis Check: Study 4"
+              }
+            ]
+          }
+        ]
+      },
+
+      {
+        "id": "module-5",
+        "weekNumber": 4,
+        "title": "Study 5: The Evidence",
+        "description": "The Findings — synthesizing all research into a clear, data-driven case for design's impact. Completion rates, retention, ROI, and the cost of ignoring design.",
+        "duration": "10-12 minutes",
+        "learningOutcomes": [
+          "Cite specific data on the ROI of well-designed training",
+          "Articulate the business cost of poor design",
+          "Apply evidence-based criteria to evaluate training design quality"
+        ],
+
+        "lessons": [
+          {
+            "id": "lesson-5-1",
+            "title": "The Numbers Don't Lie",
+            "duration": 10,
+            "objectives": [
+              "Present the completion rate data: 20% baseline to 90% with design investment",
+              "Quantify the ROI: Forrester's $100:$1 UX return, AT&T case study (250% ROI)",
+              "Calculate the cost of poor design: wasted spend, lost productivity, failed compliance",
+              "Synthesize all research into a practical evaluation framework for training design quality"
+            ],
+            "contentBlocks": [
+              {
+                "type": "text",
+                "id": "text-5-1-1",
+                "title": "Completion rates — the most visible metric of design quality"
+              },
+              {
+                "type": "infographic",
+                "id": "info-5-1-1",
+                "title": "Completion rate spectrum — data visualization from industry research"
+              },
+              {
+                "type": "text",
+                "id": "text-5-1-2",
+                "title": "The ROI of design — Forrester, AT&T, and industry benchmarks"
+              },
+              {
+                "type": "infographic",
+                "id": "info-5-1-2",
+                "title": "ROI data visualization — investment vs. return"
+              },
+              {
+                "type": "text",
+                "id": "text-5-1-3",
+                "title": "The cost of inaction — what poor design actually costs"
+              },
+              {
+                "type": "text",
+                "id": "text-5-1-4",
+                "title": "Your evaluation framework — putting it all together"
+              },
+              {
+                "type": "interactive",
+                "id": "int-5-1-1",
+                "component": "design-scorecard",
+                "title": "Lab Exercise: Score a training design using the evidence-based framework"
+              },
+              {
+                "type": "text",
+                "id": "text-5-1-5",
+                "title": "Final reflection — what will you do differently?"
+              },
+              {
+                "type": "assessment",
+                "id": "quiz-5-1",
+                "title": "Final Analysis: Comprehensive Findings Assessment"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+
+    "finalAssessment": {
+      "id": "final-assessment",
+      "title": "Final Findings: The X-Factor Assessment",
+      "description": "Comprehensive assessment covering cognitive science foundations, design principles, interactivity research, and business impact data. Tests the ability to apply evidence-based reasoning to evaluate training design quality.",
+      "questionCount": 15,
+      "passingScore": 70
+    }
+  },
+
+  "metadata": {
+    "phase": "0-blueprint",
+    "status": "draft",
+    "notes": [
+      "New development — no source material to preserve",
+      "All content AI-generated from academic research",
+      "Course must exemplify its own design principles (meta-design requirement)",
+      "8 lessons across 5 modules (Studies), ~60 minutes total",
+      "Interactive elements are genuine analysis exercises, not just multiple choice",
+      "Data visualizations are a primary content type — the research IS the visual content",
+      "Each Study ends with an Analysis Check testing evidence interpretation"
+    ]
+  }
+}

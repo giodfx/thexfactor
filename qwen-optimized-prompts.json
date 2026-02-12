@@ -1,0 +1,220 @@
+{
+  "visualTheme": "The Design Lab — Loish-Inspired Painterly Illustration",
+  "styleGuide": {
+    "colorPalette": ["#1A1A2E", "#00B4D8", "#F7A325"],
+    "mood": "Loish-inspired illustration, warm painterly brushwork, flowing curves, soft gradients, character-focused composition with personality, warm skin tones, soft cyan and amber holographic glow",
+    "style": "loish-painterly",
+    "model": "z-image",
+    "resolution": "1920x800",
+    "format": "16:9 landscape"
+  },
+  "diversityMetrics": {
+    "configSource": "project-config.json",
+    "allowedDemographics": ["African American", "Hispanic Latino", "Asian American", "Caucasian", "South Asian", "Middle Eastern", "multiracial"],
+    "genders": ["female", "male"],
+    "ageRanges": ["30s", "40s", "50s", "60s"],
+    "rotationApplied": true
+  },
+  "prompts": [
+    {
+      "lessonId": "lesson-1-1",
+      "lessonTitle": "The Training Paradox",
+      "imageType": "hero",
+      "template": "intro",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. A modern corporate training space sits completely empty, rendered in soft warm tones. Rows of sleek chairs face a large dark display panel on the far wall, inactive and waiting. Golden hour light spills through tall frosted glass windows, casting long amber shadows across the vacant polished floor. The room is beautifully designed — soft teal accent lighting along the ceiling, warm wood surfaces, a potted plant in the corner. A single notebook sits abandoned on one chair. Floating above the empty stations, translucent design elements drift like fading fireflies — hints of what learning could be. The emptiness tells the story: billions invested, nobody engaged. Soft fog diffuses the warm light sources. Diverse corporate environment suggesting inclusive global workplace. Flowing curves, soft gradients, atmospheric depth. Warm amber and soft cyan glow. Centered composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": true,
+        "subjectPosition": "CENTER"
+      },
+      "priority": "high"
+    },
+    {
+      "lessonId": "lesson-1-1",
+      "lessonTitle": "The Training Paradox",
+      "imageType": "conceptual",
+      "blockId": "img-1-1-1",
+      "template": "split-left",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. A Hispanic Latino female instructional designer in her 30s with warm brown skin and dark hair pulled back, wearing a teal blazer over a cream top, positioned on the LEFT SIDE of frame. She examines two floating translucent panels side by side — one showing a cluttered chaotic swirl of overlapping shapes in muddy grays, the other showing the same content redesigned with clean flowing forms, generous breathing room, and purposeful teal and amber accents glowing softly. Her right hand reaches toward the clean design, fingers trailing soft light. Thoughtful expression shifting to understanding. Warm open workspace with frosted glass walls, golden hour light filtering through tall windows beyond. Soft fog in the background. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. RIGHT HALF kept empty for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": true,
+        "subjectPosition": "LEFT"
+      },
+      "priority": "high"
+    },
+    {
+      "lessonId": "lesson-2-1",
+      "lessonTitle": "Two Channels, One Brain",
+      "imageType": "hero",
+      "template": "intro",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. An African American male neuroscience researcher in his 40s with warm dark skin, wearing a crisp white shirt with sleeves rolled to the elbows, standing in a softly-lit research laboratory. He cradles a translucent glowing brain model that catches dramatic teal and amber light from luminous orbs floating gently above like bioluminescent creatures. Behind him, a wall of frosted glass displays abstract neural pathway visualizations — flowing luminous streams splitting into two distinct ribbons, one cool cyan, one warm amber, representing dual processing channels. His expression is focused and analytical, examining the model with quiet intensity. Clean minimal lab with warm wood surfaces and architectural plants. Soft fog diffuses the ceiling light. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": true,
+        "subjectPosition": "CENTER"
+      },
+      "priority": "high"
+    },
+    {
+      "lessonId": "lesson-2-1",
+      "lessonTitle": "Two Channels, One Brain",
+      "imageType": "conceptual",
+      "blockId": "img-2-1-1",
+      "template": "split-right",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. A dramatic visual metaphor for memory retention, positioned on the right side of the composition. On one side, a small scattered cluster of dim, fading translucent orbs barely glowing like dying embers — sparse and lonely, representing weak single-channel memory. On the other side, a rich constellation of vivid luminous spheres in teal, amber, and violet arranged in a beautiful dimensional pattern — interconnected by soft flowing energy ribbons, drifting like luminous jellyfish, representing strong dual-channel memory. The contrast between sparse fading orbs and rich vivid constellation is striking. Warm display surface with soft ambient lighting. Warm amber glow from above, cool teal from below. Soft fog diffuses the light. Flowing curves, soft gradients, atmospheric depth. Warm cyan and amber holographic glow. LEFT HALF kept empty for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": false,
+        "subjectPosition": "RIGHT"
+      },
+      "priority": "high"
+    },
+    {
+      "lessonId": "lesson-2-2",
+      "lessonTitle": "The Overload Trap",
+      "imageType": "hero",
+      "template": "intro",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. An Asian American female professional in her 50s with warm skin tones and dark hair with silver streaks, wearing a teal blazer over a cream top, seated at a modern workstation. Multiple floating translucent panels surround her showing competing streams of abstract luminous patterns — overlapping shapes, cascading soft light ribbons, pulsing notification orbs drifting like glowing pollen. She presses her fingertips to her temples with eyes gently narrowed, a quiet gesture of mental strain from information overload. The translucent displays crowd in from all sides like encroaching fog. Warm open workspace with frosted glass walls. The environment transitions from warm focus in the center to increasingly soft blurred edges representing narrowing attention. Soft fog diffuses warm ceiling lights. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, dramatic warm amber and cool teal glow. Centered composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": true,
+        "subjectPosition": "CENTER"
+      },
+      "priority": "high"
+    },
+    {
+      "lessonId": "lesson-3-1",
+      "lessonTitle": "What You See Is What You Learn",
+      "imageType": "hero",
+      "template": "intro",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. A Caucasian male creative director in his 60s with silver-streaked hair and warm skin, wearing a charcoal blazer over a dark teal shirt, standing at a large frosted glass wall. The wall displays floating design specimens — abstract colorful geometric shapes drifting like luminous sea creatures, color swatches in teal amber and coral spinning slowly, compositional grids rendered as soft flowing light patterns. He holds a glowing teal stylus, tracing connections between the floating elements, leaving trails of soft light. The workspace is warm and inviting — soft wood surfaces, a single amber desk lamp creating pools of golden illumination, an architectural plant. Tall frosted windows show a blurred cityscape at golden hour. Soft fog in the air. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": true,
+        "subjectPosition": "CENTER"
+      },
+      "priority": "high"
+    },
+    {
+      "lessonId": "lesson-3-1",
+      "lessonTitle": "What You See Is What You Learn",
+      "imageType": "conceptual",
+      "blockId": "img-3-1-1",
+      "template": "split-left",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. A South Asian female designer in her 30s with warm brown skin and dark hair in a loose braid, wearing a teal blazer over a cream top, positioned on the left side of the frame. She arranges floating translucent color study panels on a warm white display surface. Vivid holographic color swatches in teal, amber, coral, and deep charcoal drift in deliberate groupings — some clustered for harmony, others in high-contrast pairs, glowing softly like stained glass fragments. Her hands guide a teal swatch next to a warm amber one, soft light trailing from her fingertips. Focused creative expression. Warm design studio with soft wood furniture, architectural plants, tall frosted windows. Gentle golden light from above. Soft fog in the background. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber glow. RIGHT HALF kept empty for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": true,
+        "subjectPosition": "LEFT"
+      },
+      "priority": "high"
+    },
+    {
+      "lessonId": "lesson-3-2",
+      "lessonTitle": "The Power of Metaphor",
+      "imageType": "hero",
+      "template": "intro",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. A large translucent iceberg sculpture floats in a warm, softly-lit gallery space. The visible peak is small and refined, glowing with cool teal light. The massive structure beneath is revealed through a transparent base showing layers of beautiful complexity — flowing luminous streams, interconnected glowing nodes, dimensional depth — all in warm amber transitioning from teal at the top, like a living organism of light. A Middle Eastern male curator in his 40s with warm olive skin and dark hair, wearing a charcoal blazer, stands beside it, gesturing toward the hidden layers with open palm and a look of quiet wonder. The metaphor is tangible — what you see on the surface is only a fraction. Dramatic warm gallery lighting with soft spots. Soft fog diffuses through the space. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": true,
+        "subjectPosition": "CENTER"
+      },
+      "priority": "high"
+    },
+    {
+      "lessonId": "lesson-3-2",
+      "lessonTitle": "The Power of Metaphor",
+      "imageType": "conceptual",
+      "blockId": "img-3-2-1",
+      "template": "split-right",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. Positioned on the right side of the frame, a multiracial female learning designer in her 50s with warm skin tones and curly dark hair, wearing a navy blazer over a cream top, stands before a large floating mood board. The mood board shows a transformation — on one side, a plain geometric grid of dim translucent shapes in neutral grays, lifeless and flat. On the other side, the same structure blooming into a rich immersive environment alive with flowing teal, amber, and deep warm energy creating depth and dimension, like a garden coming to life. She traces the transformation arc with her finger, soft light following her touch. Modern creative workspace with exposed beams, warm industrial lighting, architectural plants. Soft fog in the air. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber glow. LEFT HALF kept empty for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": true,
+        "subjectPosition": "RIGHT"
+      },
+      "priority": "high"
+    },
+    {
+      "lessonId": "lesson-4-1",
+      "lessonTitle": "The Interactivity Gap",
+      "imageType": "hero",
+      "template": "intro",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. An African American male training facilitator in his 60s with warm dark skin and close-cropped silver hair, wearing a navy blazer over a light blue shirt, standing energetically between two distinct zones in a modern learning space. On one side behind him, a passive zone with dim static displays flickering weakly — lifeless, cold blue-gray tones, empty chairs. On the other side, a dynamic active zone alive with floating translucent interactive elements, warm amber energy ribbons, collaborative workstations glowing with inviting soft light. He stands at the dividing line between the two worlds, right hand gesturing toward the active space with gentle conviction. Strong warm directional lighting emphasizes the contrast between cold passive and warm active zones. Soft fog diffuses the ceiling lights. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": true,
+        "subjectPosition": "CENTER"
+      },
+      "priority": "high"
+    },
+    {
+      "lessonId": "lesson-4-2",
+      "lessonTitle": "Designing Experiences, Not Slides",
+      "imageType": "hero",
+      "template": "intro",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. A Hispanic Latino female experience designer in her 30s with warm brown skin and dark hair in a loose bun, wearing a teal blazer over a cream top, working at a large surface table in a warm design studio. Her hands actively shape a three-dimensional translucent course prototype floating above the table — moving luminous elements, sculpting flowing energy pathways in teal, amber, and pearl white that drift and swirl like living things. Around her, the studio features translucent prototyping orbs floating gently, soft material samples, and abstract journey flows on frosted glass walls. Her expression is one of creative flow — deeply engaged, eyes bright. Warm amber light from hovering soft orbs creates an intimate focused atmosphere. Soft fog in the air. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": true,
+        "subjectPosition": "CENTER"
+      },
+      "priority": "high"
+    },
+    {
+      "lessonId": "lesson-4-2",
+      "lessonTitle": "Designing Experiences, Not Slides",
+      "imageType": "conceptual",
+      "blockId": "img-4-2-1",
+      "template": "split-left",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. Three elegant display pedestals arranged LEFT to RIGHT on a warm surface, each representing a different level of engagement with design. The first pedestal holds a raw, unfinished geometric form in dim neutral gray — visceral, immediate, rough. The second holds a refined functional form in clean teal — practical, smooth, usable. The third holds a beautiful emotionally resonant piece radiating warm amber and gold light outward like a small sun — reflective, meaningful, alive. Each successive pedestal glows more intensely, the light spreading like ripples in water. A South Asian male design researcher in his 60s with warm brown skin and silver hair, wearing a charcoal blazer, positioned on the LEFT SIDE of frame, examines the progression with hand thoughtfully near his chin. Warm gallery-quality lighting with soft spots. Soft fog diffuses the ambient glow. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber glow. RIGHT HALF kept empty for overlay. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": true,
+        "subjectPosition": "LEFT"
+      },
+      "priority": "high"
+    },
+    {
+      "lessonId": "lesson-5-1",
+      "lessonTitle": "The Numbers Don't Lie",
+      "imageType": "hero",
+      "template": "intro",
+      "model": "z-image",
+      "qwenPrompt": "Loish-inspired illustration, warm painterly brushwork. A Middle Eastern female research director in her 30s with warm olive skin and dark hair pulled back, wearing a navy blazer over a cream top, standing in a softly-lit analytics space. She is surrounded by floating translucent displays showing abstract luminous patterns — rising curves rendered as flowing light ribbons in teal and amber, constellation-like cluster patterns connected by soft glowing threads, and warm gradient signatures suggesting zones of impact. The displays drift like luminous sea creatures around her. She stands confidently with arms crossed, looking directly forward with quiet authority. The space is atmospheric with the floating displays providing the primary warm illumination in teal and amber, soft fog diffusing through the room. Polished warm floor reflects the soft light patterns. Flowing curves, soft gradients, character-focused composition with personality. Warm skin tones, soft cyan and amber holographic glow. Centered composition. ABSOLUTELY NO TEXT, NO WORDS, NO LETTERS, NO LABELS, NO NUMBERS.",
+      "specifications": {
+        "textFree": true,
+        "traumaInformed": false,
+        "diverseRepresentation": true,
+        "subjectPosition": "CENTER"
+      },
+      "priority": "high"
+    }
+  ]
+}

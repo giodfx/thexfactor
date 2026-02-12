@@ -1,0 +1,636 @@
+{
+  "projectPath": "clients/z-custom/TheXFactor",
+  "analyzedAt": "2026-02-10T16:22:29.926Z",
+  "totalLessons": 8,
+  "lessonsWithOpportunities": 8,
+  "totalOpportunities": 25,
+  "lessonAnalyses": [
+    {
+      "lessonId": "lesson-1-1",
+      "lessonTitle": "The Training Paradox",
+      "currentInteractivity": [
+        "reflection",
+        "knowledge-check",
+        "knowledge-check",
+        "exercise",
+        "knowledge-check"
+      ],
+      "opportunities": [
+        {
+          "type": "accordion",
+          "title": "Expandable Content: The Training Paradox",
+          "description": "Navigate detailed content from \"The Training Paradox\" using expandable/collapsible sections",
+          "learningObjective": "Apply concepts from \"The Training Paradox\" through interactive accordion activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Accordion component",
+            "State management for expand/collapse"
+          ],
+          "contentNeeds": [
+            "List items as titles",
+            "Detailed descriptions for each item"
+          ]
+        },
+        {
+          "type": "drag-drop",
+          "title": "Categorization Activity: The Training Paradox",
+          "description": "Categorize or match key concepts from \"The Training Paradox\" using drag-and-drop interaction",
+          "learningObjective": "Apply concepts from \"The Training Paradox\" through interactive drag-drop activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "3-4 hours",
+          "technicalRequirements": [
+            "Drag-drop interface",
+            "Validation logic"
+          ],
+          "contentNeeds": [
+            "Items to categorize",
+            "Category definitions",
+            "Feedback for correct/incorrect"
+          ]
+        },
+        {
+          "type": "spectrum-continuum",
+          "title": "Interactive Spectrum: The Training Paradox",
+          "description": "Visualize scales and ranges from \"The Training Paradox\" with interactive spectrum",
+          "learningObjective": "Apply concepts from \"The Training Paradox\" through interactive spectrum-continuum activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "3-4 hours",
+          "technicalRequirements": [
+            "Spectrum visualization component",
+            "Interactive markers",
+            "Hover descriptions"
+          ],
+          "contentNeeds": [
+            "Spectrum endpoints",
+            "Points along spectrum",
+            "Descriptions for each point"
+          ]
+        },
+        {
+          "type": "hot-spot",
+          "title": "Interactive Explorer: The Training Paradox",
+          "description": "Explore an interactive diagram or framework from \"The Training Paradox\" by clicking regions",
+          "learningObjective": "Apply concepts from \"The Training Paradox\" through interactive hot-spot activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Image mapping",
+            "Modal/popup system"
+          ],
+          "contentNeeds": [
+            "Base diagram/image",
+            "Detailed descriptions for each region"
+          ]
+        }
+      ],
+      "recommendedPriority": "high",
+      "notes": [
+        "Multiple interactive opportunities available",
+        "Prioritize based on learning impact and development time"
+      ]
+    },
+    {
+      "lessonId": "lesson-2-1",
+      "lessonTitle": "Two Channels, One Brain",
+      "currentInteractivity": [
+        "infographic",
+        "reflection",
+        "knowledge-check",
+        "knowledge-check"
+      ],
+      "opportunities": [
+        {
+          "type": "hot-spot",
+          "title": "Interactive Explorer: Two Channels, One Brain",
+          "description": "Explore an interactive diagram or framework from \"Two Channels, One Brain\" by clicking regions",
+          "learningObjective": "Apply concepts from \"Two Channels, One Brain\" through interactive hot-spot activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Image mapping",
+            "Modal/popup system"
+          ],
+          "contentNeeds": [
+            "Base diagram/image",
+            "Detailed descriptions for each region"
+          ]
+        },
+        {
+          "type": "case-study",
+          "title": "Case Analysis: Two Channels, One Brain",
+          "description": "Analyze a realistic case study applying frameworks from \"Two Channels, One Brain\"",
+          "learningObjective": "Apply concepts from \"Two Channels, One Brain\" through interactive case-study activity",
+          "complexity": "medium",
+          "priority": "high",
+          "estimatedDevelopmentTime": "6-8 hours",
+          "technicalRequirements": [
+            "Case presentation system",
+            "Analysis tools",
+            "Feedback mechanism"
+          ],
+          "contentNeeds": [
+            "Detailed case narratives",
+            "Analysis prompts",
+            "Expert interpretations"
+          ]
+        }
+      ],
+      "recommendedPriority": "high",
+      "notes": []
+    },
+    {
+      "lessonId": "lesson-2-2",
+      "lessonTitle": "The Overload Trap",
+      "currentInteractivity": [
+        "infographic",
+        "interactive",
+        "exercise",
+        "knowledge-check",
+        "knowledge-check",
+        "reflection"
+      ],
+      "opportunities": [
+        {
+          "type": "hot-spot",
+          "title": "Interactive Explorer: The Overload Trap",
+          "description": "Explore an interactive diagram or framework from \"The Overload Trap\" by clicking regions",
+          "learningObjective": "Apply concepts from \"The Overload Trap\" through interactive hot-spot activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Image mapping",
+            "Modal/popup system"
+          ],
+          "contentNeeds": [
+            "Base diagram/image",
+            "Detailed descriptions for each region"
+          ]
+        },
+        {
+          "type": "case-study",
+          "title": "Case Analysis: The Overload Trap",
+          "description": "Analyze a realistic case study applying frameworks from \"The Overload Trap\"",
+          "learningObjective": "Apply concepts from \"The Overload Trap\" through interactive case-study activity",
+          "complexity": "medium",
+          "priority": "high",
+          "estimatedDevelopmentTime": "6-8 hours",
+          "technicalRequirements": [
+            "Case presentation system",
+            "Analysis tools",
+            "Feedback mechanism"
+          ],
+          "contentNeeds": [
+            "Detailed case narratives",
+            "Analysis prompts",
+            "Expert interpretations"
+          ]
+        }
+      ],
+      "recommendedPriority": "high",
+      "notes": []
+    },
+    {
+      "lessonId": "lesson-3-1",
+      "lessonTitle": "What You See Is What You Learn",
+      "currentInteractivity": [
+        "interactive",
+        "infographic",
+        "knowledge-check",
+        "knowledge-check"
+      ],
+      "opportunities": [
+        {
+          "type": "spectrum-continuum",
+          "title": "Interactive Spectrum: What You See Is What You Learn",
+          "description": "Visualize scales and ranges from \"What You See Is What You Learn\" with interactive spectrum",
+          "learningObjective": "Apply concepts from \"What You See Is What You Learn\" through interactive spectrum-continuum activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "3-4 hours",
+          "technicalRequirements": [
+            "Spectrum visualization component",
+            "Interactive markers",
+            "Hover descriptions"
+          ],
+          "contentNeeds": [
+            "Spectrum endpoints",
+            "Points along spectrum",
+            "Descriptions for each point"
+          ]
+        },
+        {
+          "type": "comparison-table",
+          "title": "Comparison Table: What You See Is What You Learn",
+          "description": "Compare and contrast key concepts from \"What You See Is What You Learn\" side by side",
+          "learningObjective": "Apply concepts from \"What You See Is What You Learn\" through interactive comparison-table activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "3-4 hours",
+          "technicalRequirements": [
+            "Table component",
+            "Interactive columns/rows",
+            "Highlight/filter functionality"
+          ],
+          "contentNeeds": [
+            "Items to compare",
+            "Comparison criteria",
+            "Data for each cell"
+          ]
+        },
+        {
+          "type": "hot-spot",
+          "title": "Interactive Explorer: What You See Is What You Learn",
+          "description": "Explore an interactive diagram or framework from \"What You See Is What You Learn\" by clicking regions",
+          "learningObjective": "Apply concepts from \"What You See Is What You Learn\" through interactive hot-spot activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Image mapping",
+            "Modal/popup system"
+          ],
+          "contentNeeds": [
+            "Base diagram/image",
+            "Detailed descriptions for each region"
+          ]
+        },
+        {
+          "type": "case-study",
+          "title": "Case Analysis: What You See Is What You Learn",
+          "description": "Analyze a realistic case study applying frameworks from \"What You See Is What You Learn\"",
+          "learningObjective": "Apply concepts from \"What You See Is What You Learn\" through interactive case-study activity",
+          "complexity": "medium",
+          "priority": "high",
+          "estimatedDevelopmentTime": "6-8 hours",
+          "technicalRequirements": [
+            "Case presentation system",
+            "Analysis tools",
+            "Feedback mechanism"
+          ],
+          "contentNeeds": [
+            "Detailed case narratives",
+            "Analysis prompts",
+            "Expert interpretations"
+          ]
+        }
+      ],
+      "recommendedPriority": "high",
+      "notes": [
+        "Multiple interactive opportunities available",
+        "Prioritize based on learning impact and development time"
+      ]
+    },
+    {
+      "lessonId": "lesson-3-2",
+      "lessonTitle": "The Power of Metaphor",
+      "currentInteractivity": [
+        "infographic",
+        "interactive",
+        "knowledge-check",
+        "knowledge-check"
+      ],
+      "opportunities": [
+        {
+          "type": "hot-spot",
+          "title": "Interactive Explorer: The Power of Metaphor",
+          "description": "Explore an interactive diagram or framework from \"The Power of Metaphor\" by clicking regions",
+          "learningObjective": "Apply concepts from \"The Power of Metaphor\" through interactive hot-spot activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Image mapping",
+            "Modal/popup system"
+          ],
+          "contentNeeds": [
+            "Base diagram/image",
+            "Detailed descriptions for each region"
+          ]
+        },
+        {
+          "type": "case-study",
+          "title": "Case Analysis: The Power of Metaphor",
+          "description": "Analyze a realistic case study applying frameworks from \"The Power of Metaphor\"",
+          "learningObjective": "Apply concepts from \"The Power of Metaphor\" through interactive case-study activity",
+          "complexity": "medium",
+          "priority": "high",
+          "estimatedDevelopmentTime": "6-8 hours",
+          "technicalRequirements": [
+            "Case presentation system",
+            "Analysis tools",
+            "Feedback mechanism"
+          ],
+          "contentNeeds": [
+            "Detailed case narratives",
+            "Analysis prompts",
+            "Expert interpretations"
+          ]
+        }
+      ],
+      "recommendedPriority": "high",
+      "notes": []
+    },
+    {
+      "lessonId": "lesson-4-1",
+      "lessonTitle": "The Interactivity Gap",
+      "currentInteractivity": [
+        "audio-narration",
+        "interactive",
+        "knowledge-check",
+        "knowledge-check"
+      ],
+      "opportunities": [
+        {
+          "type": "hot-spot",
+          "title": "Interactive Explorer: The Interactivity Gap",
+          "description": "Explore an interactive diagram or framework from \"The Interactivity Gap\" by clicking regions",
+          "learningObjective": "Apply concepts from \"The Interactivity Gap\" through interactive hot-spot activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Image mapping",
+            "Modal/popup system"
+          ],
+          "contentNeeds": [
+            "Base diagram/image",
+            "Detailed descriptions for each region"
+          ]
+        },
+        {
+          "type": "click-reveal-scenario",
+          "title": "Click-Reveal Scenario: The Interactivity Gap",
+          "description": "Explore response strategies and outcomes from \"The Interactivity Gap\" in a simplified scenario format",
+          "learningObjective": "Apply concepts from \"The Interactivity Gap\" through interactive click-reveal-scenario activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Click-reveal component",
+            "Sequential reveal logic"
+          ],
+          "contentNeeds": [
+            "Scenario description",
+            "Response options",
+            "Outcome descriptions"
+          ]
+        },
+        {
+          "type": "case-study",
+          "title": "Case Analysis: The Interactivity Gap",
+          "description": "Analyze a realistic case study applying frameworks from \"The Interactivity Gap\"",
+          "learningObjective": "Apply concepts from \"The Interactivity Gap\" through interactive case-study activity",
+          "complexity": "medium",
+          "priority": "high",
+          "estimatedDevelopmentTime": "6-8 hours",
+          "technicalRequirements": [
+            "Case presentation system",
+            "Analysis tools",
+            "Feedback mechanism"
+          ],
+          "contentNeeds": [
+            "Detailed case narratives",
+            "Analysis prompts",
+            "Expert interpretations"
+          ]
+        }
+      ],
+      "recommendedPriority": "high",
+      "notes": [
+        "Multiple interactive opportunities available",
+        "Prioritize based on learning impact and development time"
+      ]
+    },
+    {
+      "lessonId": "lesson-4-2",
+      "lessonTitle": "Designing Experiences, Not Slides",
+      "currentInteractivity": [
+        "audio-narration",
+        "interactive",
+        "knowledge-check",
+        "knowledge-check"
+      ],
+      "opportunities": [
+        {
+          "type": "comparison-table",
+          "title": "Comparison Table: Designing Experiences, Not Slides",
+          "description": "Compare and contrast key concepts from \"Designing Experiences, Not Slides\" side by side",
+          "learningObjective": "Apply concepts from \"Designing Experiences, Not Slides\" through interactive comparison-table activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "3-4 hours",
+          "technicalRequirements": [
+            "Table component",
+            "Interactive columns/rows",
+            "Highlight/filter functionality"
+          ],
+          "contentNeeds": [
+            "Items to compare",
+            "Comparison criteria",
+            "Data for each cell"
+          ]
+        },
+        {
+          "type": "hot-spot",
+          "title": "Interactive Explorer: Designing Experiences, Not Slides",
+          "description": "Explore an interactive diagram or framework from \"Designing Experiences, Not Slides\" by clicking regions",
+          "learningObjective": "Apply concepts from \"Designing Experiences, Not Slides\" through interactive hot-spot activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Image mapping",
+            "Modal/popup system"
+          ],
+          "contentNeeds": [
+            "Base diagram/image",
+            "Detailed descriptions for each region"
+          ]
+        },
+        {
+          "type": "click-reveal-scenario",
+          "title": "Click-Reveal Scenario: Designing Experiences, Not Slides",
+          "description": "Explore response strategies and outcomes from \"Designing Experiences, Not Slides\" in a simplified scenario format",
+          "learningObjective": "Apply concepts from \"Designing Experiences, Not Slides\" through interactive click-reveal-scenario activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Click-reveal component",
+            "Sequential reveal logic"
+          ],
+          "contentNeeds": [
+            "Scenario description",
+            "Response options",
+            "Outcome descriptions"
+          ]
+        },
+        {
+          "type": "toggle-layer",
+          "title": "Progressive Detail View: Designing Experiences, Not Slides",
+          "description": "Progressively reveal additional details from \"Designing Experiences, Not Slides\" without overwhelming the initial view",
+          "learningObjective": "Apply concepts from \"Designing Experiences, Not Slides\" through interactive toggle-layer activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Toggle component",
+            "Layer state management",
+            "Smooth transitions"
+          ],
+          "contentNeeds": [
+            "Base content",
+            "Additional layer content",
+            "Toggle triggers"
+          ]
+        }
+      ],
+      "recommendedPriority": "high",
+      "notes": [
+        "Multiple interactive opportunities available",
+        "Prioritize based on learning impact and development time"
+      ]
+    },
+    {
+      "lessonId": "lesson-5-1",
+      "lessonTitle": "The Numbers Don't Lie",
+      "currentInteractivity": [
+        "infographic",
+        "infographic",
+        "interactive-placeholder",
+        "knowledge-check",
+        "knowledge-check",
+        "interactive-placeholder",
+        "assessment"
+      ],
+      "opportunities": [
+        {
+          "type": "comparison-table",
+          "title": "Comparison Table: The Numbers Don't Lie",
+          "description": "Compare and contrast key concepts from \"The Numbers Don't Lie\" side by side",
+          "learningObjective": "Apply concepts from \"The Numbers Don't Lie\" through interactive comparison-table activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "3-4 hours",
+          "technicalRequirements": [
+            "Table component",
+            "Interactive columns/rows",
+            "Highlight/filter functionality"
+          ],
+          "contentNeeds": [
+            "Items to compare",
+            "Comparison criteria",
+            "Data for each cell"
+          ]
+        },
+        {
+          "type": "hot-spot",
+          "title": "Interactive Explorer: The Numbers Don't Lie",
+          "description": "Explore an interactive diagram or framework from \"The Numbers Don't Lie\" by clicking regions",
+          "learningObjective": "Apply concepts from \"The Numbers Don't Lie\" through interactive hot-spot activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Image mapping",
+            "Modal/popup system"
+          ],
+          "contentNeeds": [
+            "Base diagram/image",
+            "Detailed descriptions for each region"
+          ]
+        },
+        {
+          "type": "click-reveal-scenario",
+          "title": "Click-Reveal Scenario: The Numbers Don't Lie",
+          "description": "Explore response strategies and outcomes from \"The Numbers Don't Lie\" in a simplified scenario format",
+          "learningObjective": "Apply concepts from \"The Numbers Don't Lie\" through interactive click-reveal-scenario activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Click-reveal component",
+            "Sequential reveal logic"
+          ],
+          "contentNeeds": [
+            "Scenario description",
+            "Response options",
+            "Outcome descriptions"
+          ]
+        },
+        {
+          "type": "toggle-layer",
+          "title": "Progressive Detail View: The Numbers Don't Lie",
+          "description": "Progressively reveal additional details from \"The Numbers Don't Lie\" without overwhelming the initial view",
+          "learningObjective": "Apply concepts from \"The Numbers Don't Lie\" through interactive toggle-layer activity",
+          "complexity": "low",
+          "priority": "high",
+          "estimatedDevelopmentTime": "2-3 hours",
+          "technicalRequirements": [
+            "Toggle component",
+            "Layer state management",
+            "Smooth transitions"
+          ],
+          "contentNeeds": [
+            "Base content",
+            "Additional layer content",
+            "Toggle triggers"
+          ]
+        }
+      ],
+      "recommendedPriority": "high",
+      "notes": [
+        "Multiple interactive opportunities available",
+        "Prioritize based on learning impact and development time"
+      ]
+    }
+  ],
+  "summary": {
+    "byType": {
+      "accordion": 1,
+      "drag-drop": 1,
+      "spectrum-continuum": 2,
+      "hot-spot": 8,
+      "case-study": 5,
+      "comparison-table": 3,
+      "click-reveal-scenario": 3,
+      "toggle-layer": 2
+    },
+    "byPriority": {
+      "high": 25
+    },
+    "byComplexity": {
+      "low": 20,
+      "medium": 5
+    }
+  },
+  "recommendations": [
+    "Phase 1 includes basic knowledge-checks and reflections (✓)",
+    "Phase 2 identifies opportunities for ADVANCED interactivity based on content analysis:",
+    "",
+    "**Development Approach:**",
+    "1. Implement high-priority, LOW-complexity items first (quick wins)",
+    "2. Add visual LOW-complexity components where content supports them",
+    "3. Build 1-2 MEDIUM-complexity items for critical content (case studies)",
+    "4. Consider HIGH-complexity items ONLY for core learning objectives",
+    "5. Use click-reveal scenarios instead of branching scenarios for faster development",
+    "6. Test and iterate based on learner feedback",
+    "",
+    "**Detected Opportunity Types:**",
+    "- hot-spot: 8 lessons",
+    "- case-study: 5 lessons",
+    "- comparison-table: 3 lessons",
+    "- click-reveal-scenario: 3 lessons",
+    "- spectrum-continuum: 2 lessons",
+    "- toggle-layer: 2 lessons",
+    "- accordion: 1 lessons",
+    "- drag-drop: 1 lessons"
+  ]
+}
